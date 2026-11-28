@@ -50,17 +50,6 @@ export type GearCategory = {
   picks: GearPick[];
 };
 
-export const SPECIES_LABEL: Record<Species, string> = {
-  dog: "Dogs",
-  cat: "Cats",
-  both: "Dogs & cats",
-};
-
-export const MERCHANT_LABEL: Record<Merchant, string> = {
-  chewy: "Chewy",
-  amazon: "Amazon",
-};
-
 /** All gear categories, in hub display order. */
 export const getGearCategories = cachedByLocale((locale: Locale): GearCategory[] =>
   loadCollection("gear", gearEntrySchema, gearTextSchema, locale)

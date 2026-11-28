@@ -180,19 +180,51 @@ against the hotline's official website, and put that page in `source`.
 
 ## Translations
 
-The site is English-only today, and multi-language support is the next big
-step. The plan:
+PawCompass is available in English and Brazilian Portuguese (`pt-BR`).
+English keeps the plain URLs (`/foods/chocolate`), and every other language
+gets a prefix (`/pt-br/foods/chocolate`). Visitors are sent to their
+browser's language automatically, and the footer switcher lets them change
+it (the choice is remembered in a cookie).
 
-- A translation is a `<locale>.json` file next to `en.json`, for example
-  `content/foods/chocolate/es.json`, with the same fields.
-- Entries without a translation fall back to English.
-- The tests already validate any translation file you add, and check that it
-  covers the same checklist items and gear picks as the English one.
-- English URLs will stay as they are. Other languages will get a prefix, like
-  `/es/foods/chocolate`.
+There are two kinds of text to translate:
 
-If you would like to help translate, open an issue so we can coordinate before
-the language switcher ships.
+| What                                                    | Where                                                          |
+| ------------------------------------------------------- | -------------------------------------------------------------- |
+| Interface text (menus, buttons, page copy, calculators) | `content/ui/<locale>.json`                                     |
+| Content entries (foods, plants, checklists, gear)       | `content/<collection>/<slug>/<locale>.json`, next to `en.json` |
+
+Rules for translators:
+
+- **Never change a verdict.** Verdicts live only in `entry.json`; translation
+  files hold text. Translate meaning exactly, without softening or
+  strengthening a warning.
+- **Keep every `{placeholder}`** (like `{name}`) exactly as it is. The tests
+  check this.
+- **Check names locally.** Use the names owners in that country actually
+  search for, especially for plants. A plant translation may add an `aka`
+  field with local names, even when English has none.
+- **Hotlines depend on the country, not the language.** Do not add a poison
+  hotline number unless you have checked it on the official website (see
+  [Poison hotlines](#poison-hotlines)).
+- An entry without a translation falls back to English, so you can translate
+  a few entries at a time.
+
+`npm test` checks that every `content/ui/<locale>.json` has exactly the
+English keys and placeholders, and that every content translation has the
+same fields and ids as its `en.json`.
+
+### Adding a new language
+
+1. Add the locale to `LOCALES` and `LOCALE_INFO` in
+   [`src/lib/i18n.ts`](src/lib/i18n.ts) (URL segment, label, flag). Add a flag
+   to [`src/components/Flag.tsx`](src/components/Flag.tsx) if needed.
+2. Copy `content/ui/en.json` to `content/ui/<locale>.json`, translate it, and
+   register it in [`src/lib/messages.ts`](src/lib/messages.ts).
+3. Map the browser language to it in `negotiateLocale` (same file as step 1)
+   and add a test case in `src/lib/i18n.test.ts`.
+4. Translate content entries as `<locale>.json` files.
+
+Please open an issue first so we can coordinate a new language.
 
 ## Code
 

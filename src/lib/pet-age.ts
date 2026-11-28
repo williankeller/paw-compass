@@ -5,12 +5,8 @@
 
 export type DogSize = "small" | "medium" | "large" | "giant";
 
-export const DOG_SIZES: { slug: DogSize; label: string; hint: string }[] = [
-  { slug: "small", label: "Small", hint: "under 20 lb" },
-  { slug: "medium", label: "Medium", hint: "20-50 lb" },
-  { slug: "large", label: "Large", hint: "50-90 lb" },
-  { slug: "giant", label: "Giant", hint: "over 90 lb" },
-];
+// Labels and weight hints live in content/ui/<locale>.json under petAge.sizes.
+export const DOG_SIZES: DogSize[] = ["small", "medium", "large", "giant"];
 
 const DOG_YEARLY: Record<DogSize, number> = {
   small: 4,
@@ -57,15 +53,6 @@ export function catLifeStage(ageYears: number): Exclude<LifeStage, "puppy"> {
   return "geriatric";
 }
 
-export const LIFE_STAGE_LABEL: Record<LifeStage, string> = {
-  puppy: "Puppy",
-  kitten: "Kitten",
-  adult: "Adult",
-  mature: "Mature adult",
-  senior: "Senior",
-  geriatric: "Geriatric",
-};
-
 /** Whole-ish years from a birthdate string (YYYY-MM-DD), or null if invalid/future. */
 export function ageYearsFromBirthdate(birthdate: string, now: Date = new Date()): number | null {
   const d = new Date(`${birthdate}T00:00:00`);
@@ -73,11 +60,29 @@ export function ageYearsFromBirthdate(birthdate: string, now: Date = new Date())
   return (now.getTime() - d.getTime()) / (365.25 * 24 * 3600 * 1000);
 }
 
-/** "3 years, 4 months" style label from fractional years. */
-export function formatPetAge(ageYears: number): string {
+/** Whole years and leftover whole months, for "3 years, 4 months" labels. */
+export function splitPetAge(ageYears: number): { years: number; months: number } {
   const years = Math.floor(ageYears);
-  const months = Math.floor((ageYears - years) * 12);
-  if (years === 0) return months <= 1 ? "about 1 month" : `${months} months`;
-  const y = `${years} year${years === 1 ? "" : "s"}`;
-  return months > 0 ? `${y}, ${months} month${months === 1 ? "" : "s"}` : y;
+  return { years, months: Math.floor((ageYears - years) * 12) };
+}
+
+/** Age phrases from content/ui/<locale>.json (petAge.age). */
+export type AgeLabels = {
+  aboutOneMonth: string;
+  months: string;
+  year: string;
+  yearsPlural: string;
+  month: string;
+  yearsAndMonths: string;
+};
+
+/** "3 years, 4 months" style label from fractional years. */
+export function formatPetAge(ageYears: number, labels: AgeLabels): string {
+  const fill = (template: string, n: number) => template.replace("{n}", String(n));
+  const { years, months } = splitPetAge(ageYears);
+  if (years === 0) return months <= 1 ? labels.aboutOneMonth : fill(labels.months, months);
+  const y = fill(years === 1 ? labels.year : labels.yearsPlural, years);
+  if (months === 0) return y;
+  const m = fill(months === 1 ? labels.month : labels.months, months);
+  return labels.yearsAndMonths.replace("{years}", y).replace("{months}", m);
 }

@@ -1,13 +1,17 @@
 "use client";
 
-import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
+import Link from "@/components/LocaleLink";
+import { fmt } from "@/lib/i18n";
 import { readPets, type PetProfile } from "@/lib/pet-profiles";
+import { rich } from "@/lib/rich";
 import { addWeeks, scheduleFor } from "@/lib/vaccines";
-
-const fmt = new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", year: "numeric" });
+import { useI18n } from "./I18nProvider";
 
 export default function VaccineTimeline() {
+  const { locale, t } = useI18n();
+  const v = t.vaccines;
+  const date = new Intl.DateTimeFormat(locale, { month: "short", day: "numeric", year: "numeric" });
   const [pets, setPets] = useState<PetProfile[]>([]);
   const [species, setSpecies] = useState<"dog" | "cat">("dog");
   const [birthdate, setBirthdate] = useState("");
@@ -37,15 +41,15 @@ export default function VaccineTimeline() {
       const to = addWeeks(birth, ev.toWeeks);
       const status: "past" | "due" | "upcoming" =
         to < today ? "past" : from <= today ? "due" : "upcoming";
-      return { ...ev, from, to, status };
+      return { ...ev, ...v.events[species][ev.id], from, to, status };
     });
-  }, [species, birthdate]);
+  }, [species, birthdate, v]);
 
   return (
     <div className="tool-card">
       {pets.length > 0 && (
         <div className="mb-3">
-          <span className="form-label fw-semibold d-block">Your pets</span>
+          <span className="form-label fw-semibold d-block">{v.yourPets}</span>
           <div className="d-flex flex-wrap gap-2">
             {pets.map((p, i) => (
               <button
@@ -66,8 +70,8 @@ export default function VaccineTimeline() {
 
       <div className="row g-3 mb-4">
         <div className="col-12 col-sm-6">
-          <span className="form-label fw-semibold d-block">Species</span>
-          <div className="btn-group w-100" role="group" aria-label="Species">
+          <span className="form-label fw-semibold d-block">{v.species}</span>
+          <div className="btn-group w-100" role="group" aria-label={v.species}>
             <input
               type="radio"
               className="btn-check"
@@ -77,7 +81,7 @@ export default function VaccineTimeline() {
               onChange={() => setSpecies("dog")}
             />
             <label className="btn btn-outline-purple" htmlFor="vax-dog">
-              <span aria-hidden="true">🐶</span> Dog
+              <span aria-hidden="true">🐶</span> {t.petAge.dog}
             </label>
             <input
               type="radio"
@@ -88,13 +92,13 @@ export default function VaccineTimeline() {
               onChange={() => setSpecies("cat")}
             />
             <label className="btn btn-outline-purple" htmlFor="vax-cat">
-              <span aria-hidden="true">🐱</span> Cat
+              <span aria-hidden="true">🐱</span> {t.petAge.cat}
             </label>
           </div>
         </div>
         <div className="col-12 col-sm-6">
           <label className="form-label fw-semibold" htmlFor="vax-birthdate">
-            Birthday
+            {v.birthday}
           </label>
           <input
             id="vax-birthdate"
@@ -109,23 +113,22 @@ export default function VaccineTimeline() {
 
       {!timeline ? (
         <p className="text-muted mb-0">
-          Enter a birthday to see the personalized schedule, or{" "}
-          <Link href="/my-pets">save a pet</Link> and it fills in automatically.
+          {rich(v.empty, { link: <Link href="/my-pets">{v.emptyLink}</Link> })}
         </p>
       ) : (
         <ol className="vax-timeline">
           {timeline.map((ev) => (
-            <li key={ev.title} className={`vax-event vax-event--${ev.status}`}>
+            <li key={ev.id} className={`vax-event vax-event--${ev.status}`}>
               <div className="vax-event__marker" aria-hidden="true"></div>
               <div className="vax-event__body">
                 <div className="d-flex flex-wrap align-items-baseline justify-content-between gap-1">
                   <strong>{ev.title}</strong>
                   <span className="vax-event__date">
                     {ev.fromWeeks === ev.toWeeks
-                      ? `from ${fmt.format(ev.from)}`
-                      : `${fmt.format(ev.from)} - ${fmt.format(ev.to)}`}
-                    {ev.status === "past" && " · likely done"}
-                    {ev.status === "due" && " · due now"}
+                      ? fmt(v.from, { date: date.format(ev.from) })
+                      : `${date.format(ev.from)} - ${date.format(ev.to)}`}
+                    {ev.status === "past" && v.likelyDone}
+                    {ev.status === "due" && v.dueNow}
                   </span>
                 </div>
                 <ul className="mb-0 mt-1">
@@ -133,7 +136,7 @@ export default function VaccineTimeline() {
                     <li key={it}>{it}</li>
                   ))}
                 </ul>
-                {ev.note && <p className="text-muted small mb-0 mt-1">{ev.note}</p>}
+                {"note" in ev && ev.note && <p className="text-muted small mb-0 mt-1">{ev.note}</p>}
               </div>
             </li>
           ))}

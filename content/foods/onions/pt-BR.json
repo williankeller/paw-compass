@@ -1,0 +1,9 @@
+{
+  "name": "Cebolas",
+  "note": {
+    "dog": "Tóxica em todas as formas: crua, cozida, em pó e em restos de comida ou papinhas de bebê.",
+    "cat": "Tóxica, e os gatos são ainda mais sensíveis que os cães."
+  },
+  "symptoms": ["Fraqueza", "Gengivas pálidas", "Respiração acelerada", "Urina escura", "Vômito"],
+  "detail": "As cebolas (junto com toda a família allium: alho-poró, cebolinha, chalotas) danificam os glóbulos vermelhos e podem causar anemia dias depois da ingestão. Cebola em pó em sopas, caldos e temperos também conta, e é assim que acontece a maioria das exposições acidentais. Os gatos são especialmente sensíveis; uma pequena quantidade de comida temperada com cebola pode ser suficiente para fazer mal a eles."
+}

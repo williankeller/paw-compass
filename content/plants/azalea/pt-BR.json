@@ -1,0 +1,15 @@
+{
+  "name": "Azaleia e rododendro",
+  "note": {
+    "dog": "Poucas folhas podem intoxicar um cão: efeitos no coração e no sistema nervoso.",
+    "cat": "É igualmente perigosa para gatos."
+  },
+  "symptoms": [
+    "Salivação excessiva",
+    "Vômito",
+    "Fraqueza",
+    "Batimentos cardíacos lentos ou irregulares",
+    "Colapso"
+  ],
+  "detail": "Azaleias e rododendros contêm graianotoxinas, que afetam o coração e os nervos; comer até uma pequena quantidade de folhas basta para causar sinais graves. São comuns em jardins, então vale saber o que tem no seu quintal. Qualquer ingestão exige ligar para o veterinário imediatamente."
+}

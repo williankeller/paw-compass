@@ -1,0 +1,9 @@
+{
+  "name": "Hosta",
+  "note": {
+    "dog": "Saponinas causam vômito e diarreia em cães que mordiscam o jardim de sombra.",
+    "cat": "O mesmo desconforto gastrointestinal para gatos."
+  },
+  "symptoms": ["Vômito", "Diarreia", "Apatia"],
+  "detail": "A hosta, figurinha carimbada dos jardins de sombra, contém saponinas na planta toda, então pets que mordiscam as folhas acabam com o estômago irritado. Raramente é grave, mas para os reincidentes pode ser preciso cercar o canteiro. Ligue se o vômito não passar."
+}

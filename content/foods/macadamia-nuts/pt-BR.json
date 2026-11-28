@@ -1,0 +1,10 @@
+{
+  "name": "Nozes-macadâmia",
+  "short": "Macadâmias",
+  "note": {
+    "dog": "Tóxicas para cães; mesmo pequenas quantidades podem causar fraqueza e tremores.",
+    "cat": "Pouco documentadas em gatos. Evite: só a gordura alta já pode causar problemas gastrointestinais."
+  },
+  "symptoms": ["Fraqueza nas patas traseiras", "Vômito", "Tremores", "Febre", "Letargia"],
+  "detail": "As nozes-macadâmia causam uma síndrome característica em cães: fraqueza (principalmente nas patas traseiras), vômito, tremores e febre, geralmente em até 12 horas. O mecanismo é desconhecido e a sensibilidade varia. A maioria dos cães se recupera com tratamento de suporte, mas qualquer ingestão deve ser comunicada ao veterinário, e biscoitos ou mixes de castanhas com macadâmia muitas vezes também trazem chocolate."
+}

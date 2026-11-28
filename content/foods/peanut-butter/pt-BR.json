@@ -1,0 +1,12 @@
+{
+  "name": "Manteiga de amendoim",
+  "note": {
+    "dog": "Pode com moderação, mas SOMENTE se não tiver xilitol. Confira o rótulo toda vez.",
+    "cat": "Não é tóxica, mas é grudenta, gordurosa e fácil de engasgar. Os gatos não ganham nada com ela."
+  },
+  "symptoms": [
+    "Se contiver xilitol: fraqueza, colapso, convulsões",
+    "Caso contrário: mal-estar no estômago por excesso de gordura"
+  ],
+  "detail": "A manteiga de amendoim simples é um petisco adorado pelos cães e um bom jeito de dar comprimidos, e em pequenas quantidades não faz mal. A verificação essencial é a lista de ingredientes: um número cada vez maior de marcas usa xilitol, que é extremamente tóxico para cães. Ela também é muito calórica, então limite a uma lambida, não uma colherada, principalmente para pets pequenos ou acima do peso."
+}

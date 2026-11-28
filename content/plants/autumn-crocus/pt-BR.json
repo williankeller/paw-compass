@@ -1,0 +1,10 @@
+{
+  "name": "Cólquico",
+  "aka": "Açafrão-do-prado, Colchicum autumnale, autumn crocus, meadow saffron, naked lady",
+  "note": {
+    "dog": "Contém colchicina: problemas gastrointestinais graves e danos aos órgãos.",
+    "cat": "A mesma toxicidade grave vale para gatos."
+  },
+  "symptoms": ["Vômito intenso", "Diarreia com sangue", "Fraqueza", "Danos aos órgãos dias depois"],
+  "detail": "O cólquico contém colchicina, que causa sinais gastrointestinais graves seguidos de danos ao fígado, aos rins e à medula óssea, às vezes dias depois da ingestão. Os crocos de primavera são bem menos perigosos (só desconforto gastrointestinal), então saber qual você tem faz diferença. Na dúvida, trate como se fosse o perigoso."
+}

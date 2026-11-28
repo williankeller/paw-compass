@@ -1,0 +1,14 @@
+{
+  "name": "Abacate",
+  "note": {
+    "dog": "A polpa tem risco apenas leve, mas o caroço, a casca e o alto teor de gordura são perigos reais.",
+    "cat": "Risco leve. Os gatos raramente se interessam; não ofereça de propósito."
+  },
+  "symptoms": [
+    "Vômito",
+    "Diarreia",
+    "Pancreatite por refeições gordurosas",
+    "Engasgo ou obstrução pelo caroço"
+  ],
+  "detail": "O abacate contém persina, que é muito tóxica para aves, mas apenas levemente irritante para a maioria dos cães e gatos. Os perigos maiores são o caroço (do tamanho exato para causar engasgo e obstrução intestinal) e o alto teor de gordura da fruta, que pode desencadear pancreatite. Uma mordida roubada da polpa geralmente não causa problema; um caroço engolido exige ida ao veterinário."
+}

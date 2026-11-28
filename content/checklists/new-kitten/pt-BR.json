@@ -1,0 +1,77 @@
+{
+  "title": "Checklist do filhote de gato",
+  "intro": "O que deixar pronto antes de o filhote chegar, e as primeiras semanas organizadas. Marque os itens conforme avança: o progresso fica salvo neste navegador.",
+  "sections": {
+    "before-home": "Antes de ele chegar em casa",
+    "first-week": "Primeira semana",
+    "first-months": "Primeiros meses"
+  },
+  "items": {
+    "litter": {
+      "label": "Caixa de areia (sem tampa, de borda baixa) e areia",
+      "note": "A regra clássica é uma caixa por gato, mais uma extra. Filhotes precisam de bordas baixas."
+    },
+    "food": {
+      "label": "A ração que ele já comia, mais uma ração para filhotes",
+      "note": "Filhotes precisam de ração para filhotes, não de ração para adultos. Troque de marca aos poucos."
+    },
+    "bowls": {
+      "label": "Comedouro e bebedouro, longe da caixa de areia"
+    },
+    "carrier": {
+      "label": "Uma caixa de transporte rígida",
+      "note": "Deixe a caixa aberta em casa com uma manta dentro; uma caixa que só aparece na hora do veterinário vira uma armadilha."
+    },
+    "scratch": {
+      "label": "Arranhadores: um vertical e um horizontal",
+      "note": "Arranhar é obrigatório; o sofá é opcional."
+    },
+    "bed": {
+      "label": "Uma caminha quentinha ou um esconderijo"
+    },
+    "toys": {
+      "label": "Brinquedos de varinha e brinquedos para brincar sozinho",
+      "note": "Brincar com a varinha gasta a energia do filhote sem ensinar que as mãos são presas."
+    },
+    "kitten-proof": {
+      "label": "Deixe a casa segura para o filhote",
+      "note": "Barbantes, elásticos de cabelo e elásticos de borracha são emergências cirúrgicas esperando para acontecer. Confira suas plantas no nosso guia de plantas tóxicas, e nunca tenha lírios em uma casa com gato."
+    },
+    "safe-room": {
+      "label": "Comece por um cômodo tranquilo e depois amplie o território aos poucos"
+    },
+    "vet-visit": {
+      "label": "Marque a primeira consulta no veterinário",
+      "note": "Leve os documentos da adoção. Filhotes fazem o teste de FeLV/FIV e começam o esquema da FVRCP; veja nosso calendário de vacinas."
+    },
+    "handling": {
+      "label": "Manuseio delicado todos os dias: patas, orelhas, boca",
+      "note": "Facilita todo futuro corte de unhas e toda visita ao veterinário."
+    },
+    "litter-spot": {
+      "label": "Mostre onde fica a caixa de areia e mantenha sempre no mesmo lugar"
+    },
+    "microchip": {
+      "label": "Microchip e o cadastro dele",
+      "note": "Gatos de apartamento também escapam; gatos com microchip voltam para casa."
+    },
+    "vaccines": {
+      "label": "Complete o esquema de vacinas do filhote",
+      "note": "Normalmente três doses de FVRCP entre 6 e 16 semanas, mais raiva e FeLV. Acompanhe com nosso calendário de vacinas."
+    },
+    "spay-neuter": {
+      "label": "Agende a castração",
+      "note": "Costuma ser por volta dos 5 a 6 meses, antes do primeiro cio. O veterinário vai orientar."
+    },
+    "parasites": {
+      "label": "Defina com o veterinário a prevenção contra pulgas e outros parasitas"
+    },
+    "play-routine": {
+      "label": "Crie uma rotina diária de brincadeiras",
+      "note": "Duas ou três sessões curtas com a varinha por dia evitam as corridas malucas das 3 da manhã, quase sempre."
+    },
+    "insurance": {
+      "label": "Decida entre um plano de saúde pet ou uma reserva para o veterinário"
+    }
+  }
+}

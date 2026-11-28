@@ -6,26 +6,27 @@
 
 export type LifeFactor = {
   slug: string;
-  label: string;
   factor: number;
 };
 
+// Labels live in content/ui/<locale>.json under portions.factors.
+
 export const DOG_FACTORS: LifeFactor[] = [
-  { slug: "neutered", label: "Neutered adult", factor: 1.6 },
-  { slug: "intact", label: "Intact adult", factor: 1.8 },
-  { slug: "inactive", label: "Less active / prone to weight gain", factor: 1.3 },
-  { slug: "loss", label: "Weight loss plan", factor: 1.0 },
-  { slug: "active", label: "Very active / working", factor: 2.5 },
-  { slug: "puppy-young", label: "Puppy under 4 months", factor: 3.0 },
-  { slug: "puppy", label: "Puppy 4-12 months", factor: 2.0 },
+  { slug: "neutered", factor: 1.6 },
+  { slug: "intact", factor: 1.8 },
+  { slug: "inactive", factor: 1.3 },
+  { slug: "loss", factor: 1.0 },
+  { slug: "active", factor: 2.5 },
+  { slug: "puppy-young", factor: 3.0 },
+  { slug: "puppy", factor: 2.0 },
 ];
 
 export const CAT_FACTORS: LifeFactor[] = [
-  { slug: "neutered", label: "Neutered adult", factor: 1.2 },
-  { slug: "intact", label: "Intact adult", factor: 1.4 },
-  { slug: "inactive", label: "Indoor / prone to weight gain", factor: 1.0 },
-  { slug: "loss", label: "Weight loss plan", factor: 0.8 },
-  { slug: "kitten", label: "Kitten", factor: 2.5 },
+  { slug: "neutered", factor: 1.2 },
+  { slug: "intact", factor: 1.4 },
+  { slug: "inactive", factor: 1.0 },
+  { slug: "loss", factor: 0.8 },
+  { slug: "kitten", factor: 2.5 },
 ];
 
 export function restingEnergy(weightKg: number): number {

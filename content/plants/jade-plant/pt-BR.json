@@ -1,0 +1,10 @@
+{
+  "name": "Planta-jade",
+  "aka": "Árvore-da-amizade, Crassula ovata, crássula, jade plant, money plant",
+  "note": {
+    "dog": "Vômito e falta de coordenação; o mecanismo não é bem conhecido.",
+    "cat": "Os mesmos sinais em gatos: vômito e falta de equilíbrio."
+  },
+  "symptoms": ["Vômito", "Falta de coordenação", "Letargia"],
+  "detail": "A planta-jade quase sempre causa vômito e às vezes um andar cambaleante, como se o pet estivesse bêbado, mesmo que a toxina exata nunca tenha sido identificada. A maioria dos casos se resolve com tratamento de suporte. Um pet cambaleando sempre merece uma ligação para o veterinário, para descartar causas piores."
+}

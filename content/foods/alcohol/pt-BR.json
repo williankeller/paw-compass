@@ -1,0 +1,9 @@
+{
+  "name": "Álcool",
+  "note": {
+    "dog": "Tóxico. Os pets são afetados por quantidades muito menores do que as pessoas.",
+    "cat": "Tóxico. Mesmo uma pequena lambida de uma bebida forte é arriscada para um gato."
+  },
+  "symptoms": ["Cambaleio", "Vômito", "Respiração lenta", "Temperatura corporal baixa", "Colapso"],
+  "detail": "O álcool deprime o sistema nervoso de cães e gatos em doses que parecem insignificantes para as pessoas, e o tamanho pequeno do corpo deles não oferece nenhuma margem de segurança. A massa crua com fermento é uma fonte escondida: o fermento produz álcool dentro do estômago. Mantenha bebidas, sobremesas feitas com licor e massa crescendo fora do alcance."
+}

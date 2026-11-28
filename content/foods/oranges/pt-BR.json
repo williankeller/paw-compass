@@ -1,0 +1,12 @@
+{
+  "name": "Laranjas",
+  "note": {
+    "dog": "Um ou dois gomos de laranja descascada não fazem mal; a casca e a parte branca causam mal-estar no estômago.",
+    "cat": "Os óleos cítricos irritam os gatos, e a maioria dos gatos detesta cítricos de qualquer forma."
+  },
+  "symptoms": [
+    "Casca ou excesso: vômito, diarreia",
+    "Gatos expostos aos óleos: salivação excessiva, mal-estar no estômago"
+  ],
+  "detail": "Gomos de laranja descascada são seguros para cães em pequenas quantidades, embora o açúcar e a acidez peçam moderação. A casca, a parte branca e as sementes causam problemas gastrointestinais, e os óleos essenciais da casca dos cítricos são especialmente irritantes para gatos, que felizmente costumam evitar cítricos por conta própria. Evite suco: é só açúcar concentrado."
+}

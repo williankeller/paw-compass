@@ -1,0 +1,11 @@
+{
+  "name": "Salmão",
+  "note": {
+    "dog": "Salmão cozido e sem espinhas é saudável. Salmão cru pode carregar um parasita mortal para cães.",
+    "cat": "Salmão cozido é um bom petisco; ofereça só de vez em quando e sem tempero."
+  },
+  "symptoms": [
+    "Cru (cães): vômito, febre, linfonodos inchados aparecendo cerca de uma semana depois"
+  ],
+  "detail": "Salmão cozido e sem espinhas é um petisco saudável e rico em ômega-3 para cães e gatos. O salmão cru das águas do Noroeste Pacífico (Pacific Northwest) é outra história para os cães: ele pode carregar um parasita (trematódeo) infectado com o organismo que causa a doença do envenenamento por salmão (salmon poisoning disease), que é fatal sem tratamento. Cozinhe, tire as espinhas e evite salmão defumado ou curado (salgado demais)."
+}

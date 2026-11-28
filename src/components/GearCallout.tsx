@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/LocaleLink";
 
 // Inline callout that links a page (e.g. a checklist) into a gear category.
 export default function GearCallout({

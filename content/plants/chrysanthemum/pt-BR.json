@@ -1,0 +1,10 @@
+{
+  "name": "Crisântemo",
+  "aka": "Chrysanthemum, mums",
+  "note": {
+    "dog": "Piretrinas naturais: salivação, vômito e falta de equilíbrio em quantidade.",
+    "cat": "Gatos são mais sensíveis às piretrinas; mantenha os crisântemos longe."
+  },
+  "symptoms": ["Salivação excessiva", "Vômito", "Diarreia", "Falta de coordenação"],
+  "detail": "Os crisântemos contêm piretrinas naturais, da mesma família de compostos usada em inseticidas, e os gatos em especial têm dificuldade para metabolizá-las. Algumas pétalas mastigadas costumam causar salivação e estômago irritado; falta de equilíbrio é motivo para ligar para o veterinário. O arranjo de outono da varanda pode ficar acima da altura do focinho."
+}

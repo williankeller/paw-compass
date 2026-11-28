@@ -1,0 +1,15 @@
+{
+  "name": "Alho",
+  "note": {
+    "dog": "Tóxico. Mais concentrado que a cebola; pão de alho e temperos também contam.",
+    "cat": "Tóxico, e os gatos são mais sensíveis que os cães. Evite totalmente."
+  },
+  "symptoms": [
+    "Fraqueza",
+    "Gengivas pálidas",
+    "Batimentos cardíacos acelerados",
+    "Vômito",
+    "Colapso em casos graves"
+  ],
+  "detail": "O alho é da mesma família das cebolas (alliums) e é várias vezes mais concentrado. Ele danifica os glóbulos vermelhos, e os sinais podem demorar dias para aparecer, o que torna fácil não perceber a ligação. Apesar das crenças populares sobre alho contra pulgas, as fontes veterinárias são claras: ele não deve ser dado a cães ou gatos de nenhuma forma."
+}

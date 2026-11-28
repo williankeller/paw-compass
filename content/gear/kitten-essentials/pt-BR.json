@@ -1,0 +1,27 @@
+{
+  "title": "Essenciais para o filhote de gato",
+  "intro": "O que um filhote de gato realmente precisa nas primeiras semanas, e o motivo de cada item estar na lista. Direto do nosso checklist do filhote de gato.",
+  "picks": {
+    "litter-box-low": {
+      "name": "Caixa de areia sem tampa e de borda baixa",
+      "why": "Borda baixa para que um filhote pequeno consiga entrar. Conte com uma caixa por gato, mais uma extra.",
+      "relatedLabel": "Checklist do filhote de gato"
+    },
+    "carrier-hard": {
+      "name": "Caixa de transporte rígida",
+      "why": "Deixada aberta em casa com uma manta dentro, ela deixa de ser uma armadilha que só significa dia de veterinário."
+    },
+    "scratchers": {
+      "name": "Um arranhador firme",
+      "why": "Para um gato, arranhar não é opcional. Um arranhador alto e estável decide se o alvo vai ser o sofá."
+    },
+    "wand-toys": {
+      "name": "Brinquedos de varinha",
+      "why": "Gastam a energia do filhote sem ensinar que as suas mãos são presas."
+    },
+    "hideaway-bed": {
+      "name": "Uma caminha-toca quentinha",
+      "why": "Gatos se adaptam mais rápido a uma casa nova quando têm um cantinho coberto só deles."
+    }
+  }
+}

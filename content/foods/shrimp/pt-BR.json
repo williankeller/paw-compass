@@ -1,0 +1,9 @@
+{
+  "name": "Camarão",
+  "note": {
+    "dog": "Camarão cozido e sem tempero em pequenas quantidades não faz mal; retire a casca e o rabo.",
+    "cat": "Um camarão cozido e sem tempero é um petisco ocasional seguro."
+  },
+  "symptoms": ["Cascas ou rabos: engasgo ou irritação gastrointestinal", "Cru: risco de bactérias"],
+  "detail": "Camarão cozido e descascado é seguro em pequenas quantidades para cães e gatos, e os gatos são famosos por adorar. Sirva sem tempero: manteiga com alho e empanados estragam o petisco. Cascas e rabos podem causar engasgo e irritar o intestino, e frutos do mar crus trazem um risco de bactérias que dá para evitar."
+}

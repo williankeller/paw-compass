@@ -1,0 +1,611 @@
+{
+  "home": {
+    "metaDescription": "Veja quais alimentos são seguros para seu cachorro ou gato, converta a idade do pet para anos humanos e mantenha um perfil para cada companheiro. Ferramentas gratuitas, conferidas com fontes veterinárias.",
+    "title": "Respostas diretas para quem tem pet",
+    "subtitle": "Esse alimento é seguro? Quantos anos meu cachorro tem, de verdade? Respostas rápidas e honestas, conferidas com fontes veterinárias. Sem cadastro, sem enrolação.",
+    "ctaFoods": "Meu pet pode comer isso?",
+    "ctaAge": "Calculadora de idade",
+    "toolsTitle": "Respostas e ferramentas",
+    "toolsLead": "As perguntas que todo tutor pesquisa cedo ou tarde, respondidas e sempre atualizadas.",
+    "cards": {
+      "foods": {
+        "title": "Meu pet pode comer isso?",
+        "text": "Chocolate, uva, queijo e mais de 30 alimentos, com a resposta para cães e gatos."
+      },
+      "plants": {
+        "title": "Plantas tóxicas",
+        "text": "Plantas de casa e de jardim avaliadas para cães e gatos, com opções seguras para pets."
+      },
+      "chocolate": {
+        "title": "Calculadora de intoxicação por chocolate",
+        "text": "Seu cachorro comeu chocolate? Estime o risco e veja o que fazer."
+      },
+      "petAge": {
+        "title": "Calculadora de idade do pet",
+        "text": "Idade de cães e gatos em anos humanos, ajustada pelo porte, com as fases da vida."
+      },
+      "vaccines": {
+        "title": "Calendário de vacinas",
+        "text": "O calendário de vacinas do seu filhote, com datas reais a partir do nascimento."
+      },
+      "portions": {
+        "title": "Calculadora de porção de ração",
+        "text": "Calorias diárias pela fórmula veterinária, convertidas em gramas da sua ração."
+      }
+    },
+    "allGuidesLink": "Todos os guias e ferramentas",
+    "allGuidesSuffix": ", incluindo os checklists de filhote e os perfis dos seus pets.",
+    "dangerTitle": "Alimentos que cães não podem comer",
+    "dangerLead": "Os alimentos comuns mais perigosos. Toque em um para ver os sinais de alerta e o que fazer.",
+    "seeAllFoods": "Ver todos os alimentos"
+  },
+  "nav": {
+    "logoAlt": "Logo do PawCompass",
+    "foods": "Alimentos",
+    "plants": "Plantas",
+    "tools": "Ferramentas",
+    "gear": "Produtos",
+    "myPets": "Meus pets",
+    "chocolate": "Intoxicação por chocolate",
+    "petAge": "Calculadora de idade",
+    "portions": "Porção de ração",
+    "vaccines": "Calendário de vacinas",
+    "puppyChecklist": "Checklist do filhote de cachorro",
+    "kittenChecklist": "Checklist do filhote de gato",
+    "puppyEssentials": "Essenciais para filhotes de cachorro",
+    "kittenEssentials": "Essenciais para filhotes de gato",
+    "feeding": "Comedouros e alimentação",
+    "homeSafety": "Segurança em casa",
+    "allGuides": "Todos os guias e ferramentas",
+    "allGear": "Todas as indicações de produtos",
+    "toggleNav": "Abrir menu",
+    "close": "Fechar"
+  },
+  "footer": {
+    "tagline": "Respostas diretas e ferramentas simples para quem tem pet, conferidas com fontes veterinárias e sempre atualizadas.",
+    "about": "Sobre",
+    "guidesTools": "Guias e ferramentas",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "toolsHeading": "Ferramentas",
+    "canMyPetEat": "Meu pet pode comer isso?",
+    "toxicPlants": "Plantas tóxicas",
+    "gearPicks": "Indicações de produtos",
+    "disclaimer": "Conteúdo educativo, não substitui o veterinário. Na dúvida, consulte seu veterinário.",
+    "language": "Idioma"
+  },
+  "meta": {
+    "siteTitle": "PawCompass: respostas diretas e ferramentas para quem tem pet",
+    "siteDescription": "Respostas e ferramentas gratuitas sobre cuidados com pets: quais alimentos são seguros para cães e gatos, idade do pet em anos humanos e perfis para seus companheiros. Conferido com fontes veterinárias.",
+    "twitterDescription": "Quais alimentos são seguros para cães e gatos, idade do pet em anos humanos e mais. Conferido com fontes veterinárias."
+  },
+  "switcher": {
+    "label": "Escolha o idioma"
+  },
+  "common": {
+    "verdict": {
+      "safe": "Geralmente seguro",
+      "caution": "Com cuidado",
+      "danger": "Perigoso"
+    },
+    "dogs": "Cães",
+    "cats": "Gatos",
+    "home": "Início"
+  },
+  "finder": {
+    "searchLabel": "Buscar",
+    "empty": "Ainda não temos esse item. Na dúvida, mantenha longe do seu pet e pergunte ao seu veterinário."
+  },
+  "foods": {
+    "metaTitle": "Meu pet pode comer isso? Alimentos seguros para cães e gatos",
+    "metaDescription": "Descubra quais alimentos são seguros, arriscados ou perigosos para cães e gatos: chocolate, uva, queijo, manteiga de amendoim e mais, conferidos com fontes veterinárias.",
+    "title": "Meu pet pode comer isso?",
+    "lead": "Avaliação alimento por alimento para cães e gatos, propositalmente conservadora e conferida com a ASPCA, o Manual Veterinário Merck e as orientações da Pet Poison Helpline.",
+    "placeholder": "Busque um alimento, como chocolate ou melancia…",
+    "breadcrumb": "Meu pet pode comer isso?",
+    "detailTitle": "Cachorro pode comer {name}? E gato?",
+    "detailDescription": "{name} para cães: {dog}. Para gatos: {cat}. Sinais de alerta e o que fazer, conferido com fontes veterinárias.",
+    "faqDog": "Cachorro pode comer {name}?",
+    "faqCat": "Gato pode comer {name}?",
+    "notFound": "Alimento não encontrado",
+    "emergency": "Seu pet acabou de comer {name}?",
+    "emergencyLink": "Veja exatamente o que fazer agora.",
+    "signs": "Sinais de alerta",
+    "sources": "Fontes: orientações da ASPCA Animal Poison Control sobre alimentos humanos, Manual Veterinário Merck e Pet Poison Helpline. As avaliações são conservadoras de propósito: quando as evidências são fracas, escolhemos a classificação mais rigorosa.",
+    "more": "Mais alimentos",
+    "seeAll": "Ver todos os alimentos"
+  },
+  "plants": {
+    "metaTitle": "Plantas tóxicas e seguras para cães e gatos",
+    "metaDescription": "Veja quais plantas de casa e de jardim são perigosas para cães e gatos: lírios, jiboia, cica, costela-de-adão e mais, com alternativas seguras para pets. Conferido com a lista da ASPCA.",
+    "title": "Essa planta é segura para o seu pet?",
+    "lead": "Plantas de casa e de jardim avaliadas para cães e gatos com base na lista de plantas tóxicas da ASPCA. Conservador de propósito: na dúvida, classificamos de forma mais rigorosa.",
+    "lilyBefore": "Para quem tem gato: os ",
+    "lilyLink": "lírios",
+    "lilyAfter": " são um caso à parte. Até o pólen ou a água do vaso podem causar insuficiência renal fatal. Nunca tenha lírios em uma casa com gatos.",
+    "placeholder": "Busque uma planta, como jiboia ou costela-de-adão…",
+    "detailTitle": "A planta {name} é tóxica para cães ou gatos?",
+    "detailDescription": "{name} para cães: {dog}. Para gatos: {cat}. Sinais de alerta e o que fazer, conferido com a lista de plantas da ASPCA.",
+    "faqDog": "A planta {name} é tóxica para cães?",
+    "faqCat": "A planta {name} é tóxica para gatos?",
+    "notFound": "Planta não encontrada",
+    "alsoCalled": "Também conhecida como: {aka}",
+    "signs": "Sinais de alerta",
+    "sources": "Fontes: lista de plantas tóxicas e não tóxicas da ASPCA e Pet Poison Helpline. As avaliações são conservadoras de propósito: quando as evidências são fracas, escolhemos a classificação mais rigorosa.",
+    "more": "Mais plantas",
+    "seeAll": "Ver todas as plantas"
+  },
+  "emergency": {
+    "groupLabel": "O que fazer em uma emergência",
+    "callNow": "Não espere aparecerem sintomas. Ligue agora:",
+    "yourVet": "Seu veterinário, ou a",
+    "emergencyClinic": "clínica veterinária 24 horas mais próxima",
+    "hotlineRegion": "Nos Estados Unidos: ",
+    "hotlineNote": "Os centros de intoxicação dos EUA são atendidos por toxicologistas veterinários e passam ao seu veterinário um número de caso para o tratamento. Pode haver cobrança de consulta.",
+    "talkToVet": "Fale com um veterinário agora",
+    "adDisclosure": "{name}: {blurb}. Isto é um anúncio; o PawCompass pode receber uma comissão se você agendar, sem custo extra para você.",
+    "televetBlurb": "veterinários licenciados online, muitas vezes a partir de cerca de US$ 30 (somente nos EUA)",
+    "stillUnsure": "Ainda em dúvida? Falar com um veterinário é sempre um bom próximo passo: seu próprio veterinário ou um serviço de atendimento veterinário online pode ajudar a decidir se é preciso levar o pet à clínica.",
+    "alsoCall": "Nos Estados Unidos, em caso de possível intoxicação, você também pode ligar para {aspca} no {aspcaPhone} ou para {pph} no {pphPhone}.",
+    "disclaimer": "Estas são informações educativas gerais, não orientação veterinária. Na dúvida sobre o seu pet, pergunte ao seu veterinário.",
+    "actNow": "Se o seu pet acabou de comer algo perigoso, aja agora:",
+    "actNowBody": "ligue para o seu veterinário ou procure uma clínica veterinária 24 horas. Nos Estados Unidos: {aspca}, {aspcaPhone}, ou {pph}, {pphPhone} (pode haver cobrança)."
+  },
+  "chocolate": {
+    "weight": "Peso do cachorro",
+    "amount": "Quantidade ingerida (seu melhor palpite)",
+    "switchTo": "Mudar para {unit}",
+    "units": {
+      "kg": "quilos",
+      "lb": "libras",
+      "g": "gramas",
+      "oz": "onças"
+    },
+    "barHint": "Uma barra de chocolate comum tem cerca de 43 g (1,5 oz).",
+    "type": "Tipo de chocolate",
+    "typeHint": "Não tem certeza? Escolha a opção mais escura: é melhor a estimativa errar para o lado seguro.",
+    "dose": "~{dose} mg/kg de teobromina",
+    "types": {
+      "white": "Chocolate branco",
+      "milk": "Chocolate ao leite",
+      "dark": "Chocolate meio amargo ou amargo",
+      "baking": "Chocolate para culinária (sem açúcar)",
+      "cocoa": "Cacau em pó"
+    },
+    "risk": {
+      "minimal": {
+        "label": "Abaixo do limite habitual de sintomas",
+        "advice": "Esta dose está abaixo do nível que costuma causar sinais. Observe seu cachorro pelas próximas 12 horas e ligue para o veterinário se notar vômito, agitação ou qualquer coisa fora do normal, ou se a quantidade real puder ser maior do que a informada."
+      },
+      "mild": {
+        "label": "Risco leve",
+        "advice": "Nesta dose, podem ocorrer mal-estar no estômago e agitação. Por segurança, ligue para o seu veterinário: ele pode dizer se dá para observar em casa ou se é melhor levar o cachorro à clínica."
+      },
+      "moderate": {
+        "label": "Risco moderado",
+        "advice": "Nesta dose, sinais são prováveis: vômito, agitação, coração acelerado. Ligue agora para o seu veterinário: o tratamento precoce faz muita diferença."
+      },
+      "high": {
+        "label": "Risco alto",
+        "advice": "Esta é uma dose perigosa, com risco real de alterações no ritmo do coração. Procure seu veterinário ou uma clínica de emergência imediatamente: não espere aparecerem sintomas."
+      },
+      "emergency": {
+        "label": "Emergência",
+        "advice": "Esta dose pode causar convulsões e pode ser fatal. Vá agora para uma clínica veterinária de emergência e ligue para o veterinário no caminho."
+      }
+    }
+  },
+  "chocolateTool": {
+    "metaTitle": "Calculadora de intoxicação por chocolate para cães",
+    "metaDescription": "Meu cachorro comeu chocolate: é perigoso? Informe o peso do cachorro, o tipo e a quantidade de chocolate para estimar a dose de teobromina e o nível de risco, com os próximos passos.",
+    "title": "Calculadora de intoxicação por chocolate para cães",
+    "lead": "Estime o risco a partir do peso do cachorro, do tipo de chocolate e de quanto sumiu. A conta erra para o lado da cautela. Na dúvida, deixe a calculadora de lado e ligue para o veterinário.",
+    "guideLink": "Seu cachorro acabou de comer chocolate? Veja o guia passo a passo completo",
+    "guideSuffix": " com exatamente o que fazer agora.",
+    "howTitle": "Como funciona",
+    "how1": "O perigo do chocolate vem da teobromina (e de um pouco de cafeína), que os cães metabolizam muito devagar. Quanto mais escuro, mais teobromina por grama: o cacau em pó e o chocolate para culinária são muitas vezes mais fortes que o chocolate ao leite. Sinais leves costumam começar por volta de 20 mg por kg de peso, efeitos no coração por volta de 40 e convulsões por volta de 60. Por isso, a mesma barra de chocolate pode não causar nada em um labrador e ser uma emergência para um chihuahua.",
+    "how2": "A calculadora usa o valor mais alto das faixas publicadas de teobromina, então ela superestima de propósito, em vez de subestimar. Ela também não tem como saber se a embalagem, uvas-passas ({grapes}) ou macadâmias foram junto: conte ao veterinário tudo o que estava ao alcance.",
+    "grapesLink": "também tóxicas"
+  },
+  "dogAteChocolate": {
+    "metaTitle": "Meu cachorro comeu chocolate: o que fazer agora",
+    "metaDescription": "Seu cachorro comeu chocolate? Veja exatamente o que fazer, quanto é perigoso para o peso do seu cachorro, os sinais de alerta e quando é uma emergência. Com calculadora de risco gratuita.",
+    "title": "Meu cachorro comeu chocolate: o que fazer agora",
+    "lead": "Primeiro, mantenha a calma. A gravidade depende do tamanho do cachorro, do tipo de chocolate e de quanto ele comeu. Veja como descobrir rápido e o que fazer em seguida.",
+    "unwell": "Se o seu cachorro estiver passando mal agora, ligue para:",
+    "stepsTitle": "Faça isto agora, nesta ordem",
+    "steps": [
+      {
+        "strong": "Tire o chocolate do alcance",
+        "text": " e veja o que mais estava por perto. Guarde a embalagem."
+      },
+      {
+        "strong": "Anote três coisas:",
+        "text": " o tipo de chocolate (ao leite, meio amargo, para culinária, cacau em pó), mais ou menos quanto e a que horas."
+      },
+      {
+        "strong": "Estime o risco",
+        "text": " com a calculadora abaixo."
+      },
+      {
+        "strong": "Ligue para o seu veterinário",
+        "text": " se o resultado for qualquer coisa acima de mínimo, se você não souber a quantidade ou se havia outros ingredientes, como uva-passa ou xilitol."
+      },
+      {
+        "strong": "Não provoque o vômito",
+        "text": " a menos que um veterinário mande. Na hora errada, ou no cachorro errado, isso pode piorar a situação."
+      }
+    ],
+    "estimateTitle": "Estime o risco",
+    "whyTitle": "Por que o chocolate é perigoso para cães",
+    "why": "O chocolate contém teobromina e cafeína, estimulantes que os cães eliminam muito mais devagar do que as pessoas. Quanto mais escuro o chocolate, mais teobromina por grama: por isso, o cacau em pó e o chocolate para culinária são os mais perigosos, e o chocolate branco é o menos perigoso. Como o que importa é a dose, a mesma barra de chocolate pode ser inofensiva para um cachorro grande e uma emergência para um pequeno.",
+    "signsTitle": "Sinais de alerta",
+    "signs": [
+      "Vômito, diarreia, sede aumentada",
+      "Agitação, respiração ofegante, coração acelerado ou irregular",
+      "Tremores musculares",
+      "Convulsões (casos graves)"
+    ],
+    "signsTiming": "Os sinais costumam aparecer entre 6 e 12 horas depois e podem durar alguns dias. Não espere que apareçam: o tratamento precoce funciona melhor.",
+    "faqTitle": "Perguntas frequentes",
+    "faq": [
+      {
+        "q": "Quanto chocolate é tóxico para um cachorro?",
+        "a": "Depende do peso do cachorro e do tipo de chocolate. O chocolate mais escuro é muito mais perigoso: o chocolate para culinária e o cacau em pó têm muitas vezes mais teobromina do que o chocolate ao leite. Como referência aproximada, os problemas podem começar por volta de 20 mg de teobromina por kg de peso, então um cachorro pequeno pode ser afetado por uma quantidade que um cachorro grande nem sentiria. Use a calculadora acima com o peso do seu cachorro para ter uma estimativa."
+      },
+      {
+        "q": "Quais são os sintomas de intoxicação por chocolate em cães?",
+        "a": "Os primeiros sinais são vômito, diarreia, agitação e sede aumentada. Conforme a dose aumenta, podem aparecer coração acelerado, respiração ofegante, tremores e, em casos graves, convulsões. Os sinais costumam surgir entre 6 e 12 horas e podem durar dias, porque os cães eliminam a teobromina devagar."
+      },
+      {
+        "q": "Quanto tempo depois de comer chocolate o cachorro mostra sintomas?",
+        "a": "Normalmente entre 6 e 12 horas, mas pode ser antes com uma dose grande. Não espere os sintomas aparecerem para agir: o tratamento é mais eficaz quando começa cedo, de preferência antes dos sinais."
+      },
+      {
+        "q": "O que fazer se meu cachorro comeu chocolate?",
+        "a": "Anote o tipo de chocolate, mais ou menos quanto e quando. Estime o risco com a calculadora e depois ligue para o seu veterinário. Não tente fazer o cachorro vomitar, a menos que um veterinário mande. Guarde a embalagem: uva-passa, macadâmia e xilitol às vezes vêm no mesmo produto e também são tóxicos."
+      },
+      {
+        "q": "Um cachorro pode morrer por comer chocolate?",
+        "a": "Sim. Em casos graves, principalmente com chocolate amargo ou para culinária e com cães pequenos, a intoxicação por chocolate pode ser fatal, por alterações no ritmo do coração ou convulsões. A maioria dos cães se recupera bem quando tratada rapidamente, e é por isso que agir cedo faz tanta diferença."
+      }
+    ],
+    "related": "Fontes: ASPCA Animal Poison Control, Manual Veterinário Merck, Pet Poison Helpline. Veja também: {chocolate} e {foods}.",
+    "relatedChocolate": "chocolate é seguro para pets?",
+    "relatedFoods": "outros alimentos que cães e gatos devem evitar"
+  },
+  "petAge": {
+    "speciesLabel": "Espécie do pet",
+    "dog": "Cachorro",
+    "cat": "Gato",
+    "size": "Porte",
+    "sizes": {
+      "small": {
+        "label": "Pequeno",
+        "hint": "até 9 kg"
+      },
+      "medium": {
+        "label": "Médio",
+        "hint": "9 a 23 kg"
+      },
+      "large": {
+        "label": "Grande",
+        "hint": "23 a 41 kg"
+      },
+      "giant": {
+        "label": "Gigante",
+        "hint": "acima de 41 kg"
+      }
+    },
+    "years": "Anos",
+    "months": "Meses",
+    "humanYears": "anos humanos",
+    "lifeStage": "Fase da vida:",
+    "stages": {
+      "puppy": "Filhote",
+      "kitten": "Filhote",
+      "adult": "Adulto",
+      "mature": "Adulto maduro",
+      "senior": "Idoso",
+      "geriatric": "Geriátrico"
+    },
+    "age": {
+      "aboutOneMonth": "cerca de 1 mês",
+      "months": "{n} meses",
+      "year": "{n} ano",
+      "yearsPlural": "{n} anos",
+      "month": "{n} mês",
+      "yearsAndMonths": "{years} e {months}"
+    }
+  },
+  "petAgeTool": {
+    "metaTitle": "Calculadora de idade do pet: idade de cães e gatos em anos humanos",
+    "metaDescription": "Converta a idade do seu cachorro ou gato para anos humanos com uma fórmula veterinária ajustada pelo porte e veja a fase da vida, de filhote a idoso.",
+    "title": "Calculadora de idade do pet",
+    "lead": "A velha regra de que um ano de cachorro equivale a sete anos humanos está errada: os pets amadurecem rápido no começo e depois envelhecem num ritmo mais constante, que depende do porte. Esta calculadora usa a aproximação veterinária padrão.",
+    "howTitle": "Como funciona",
+    "how": "O primeiro ano de vida de um cachorro ou gato equivale a cerca de 15 anos humanos, e o segundo soma mais uns 9. Depois disso, cada ano vale cerca de 4 anos humanos para gatos e cães pequenos, chegando a uns 6 nas raças gigantes, e é por isso que cães grandes chegam à terceira idade mais cedo. É uma estimativa para pets saudáveis, não um diagnóstico.",
+    "track": "Quer acompanhar isso automaticamente? {link} com a data de nascimento e manteremos a idade sempre atualizada.",
+    "trackLink": "Salve seu pet"
+  },
+  "myPets": {
+    "emptyTitle": "Nenhum pet salvo ainda.",
+    "emptyText": "Adicione seu companheiro e mostraremos a idade e a fase da vida dele, além de preencher o calendário de vacinas. Os perfis ficam salvos apenas neste navegador.",
+    "old": "{age} de idade",
+    "human": "cerca de {n} em anos humanos ({stage})",
+    "edit": "Editar",
+    "remove": "Remover",
+    "toolsHint": "Seu primeiro cachorro ou gato salvo com data de nascimento também preenche o {vaccines}.",
+    "vaccinesLink": "calendário de vacinas",
+    "editTitle": "Editar {name}",
+    "addTitle": "Adicionar um pet",
+    "name": "Nome",
+    "namePlaceholder": "Thor",
+    "defaultName": "Meu pet",
+    "type": "Tipo",
+    "birthday": "Data de nascimento",
+    "birthdayHint": "(opcional, para acompanhar a idade)",
+    "size": "Porte",
+    "save": "Salvar alterações",
+    "add": "Adicionar pet",
+    "cancel": "Cancelar",
+    "types": {
+      "dog": "Cães",
+      "cat": "Gatos",
+      "bird": "Aves",
+      "fish": "Peixes",
+      "small": "Pequenos mamíferos",
+      "reptile": "Répteis"
+    }
+  },
+  "myPetsPage": {
+    "metaTitle": "Meus pets",
+    "metaDescription": "Salve o perfil dos seus pets: nome, espécie e data de nascimento. Veja a idade em anos humanos e a fase da vida, tudo salvo só no seu navegador.",
+    "title": "Meus pets",
+    "lead": "Os perfis ficam só neste navegador: sem conta, sem cadastro. Adicione a data de nascimento e acompanharemos a idade e a fase da vida."
+  },
+  "portions": {
+    "weight": "Peso",
+    "lifeStage": "Fase da vida e atividade",
+    "kcalPerCup": "Calorias da ração por xícara",
+    "kcalPerKg": "Calorias da ração por kg",
+    "optional": "(opcional, está na embalagem)",
+    "cupPlaceholder": "ex.: 380",
+    "kgPlaceholder": "ex.: 3800",
+    "cupHint": "Vem na embalagem como kcal/xícara, geralmente perto da tabela de alimentação.",
+    "kgHint": "Vem na embalagem como energia metabolizável, em kcal/kg.",
+    "kcalPerDay": "kcal por dia",
+    "cupsResult": "Cerca de {amount} da sua ração por dia, divididos entre as refeições.",
+    "cups": "{n} xícaras",
+    "grams": "{n} g",
+    "factors": {
+      "dog": {
+        "neutered": "Adulto castrado",
+        "intact": "Adulto não castrado",
+        "inactive": "Menos ativo / tende a engordar",
+        "loss": "Plano de emagrecimento",
+        "active": "Muito ativo / cão de trabalho",
+        "puppy-young": "Filhote com menos de 4 meses",
+        "puppy": "Filhote de 4 a 12 meses"
+      },
+      "cat": {
+        "neutered": "Adulto castrado",
+        "intact": "Adulto não castrado",
+        "inactive": "Gato de apartamento / tende a engordar",
+        "loss": "Plano de emagrecimento",
+        "kitten": "Filhote"
+      }
+    }
+  },
+  "portionsTool": {
+    "metaTitle": "Calculadora de porção de ração para cães e gatos",
+    "metaDescription": "Quanto meu cachorro ou gato deve comer por dia? Calcule as calorias diárias com a fórmula veterinária padrão (NER x fase da vida) e converta em gramas da sua ração.",
+    "title": "Quanto seu pet deve comer?",
+    "lead": "Um ponto de partida com a fórmula veterinária padrão, e não com os números generosos da embalagem. Ajuste a partir daqui de acordo com a condição corporal e deixe qualquer plano de emagrecimento com o seu veterinário.",
+    "howTitle": "Como funciona",
+    "how1": "O cálculo começa pela necessidade energética de repouso (NER = 70 x peso em kg elevado a 0,75), que é o que o pet gasta sem fazer nada. Esse valor é multiplicado por um fator da fase da vida: um cachorro adulto castrado precisa de cerca de 1,6 x NER, um filhote em crescimento de até 3 x, e um gato em dieta de apenas 0,8 x. As embalagens costumam recomendar mais do que isso: elas são escritas pensando nos pets mais ativos (e em vender ração).",
+    "how2": "Petiscos também contam: mantenha-os abaixo de 10% das calorias diárias. O teste honesto é a condição corporal, não o pote: você deve sentir as costelas com facilidade, mas não vê-las, e enxergar a cintura olhando de cima. Seu veterinário mostra como fazer em trinta segundos."
+  },
+  "vaccines": {
+    "yourPets": "Seus pets",
+    "species": "Espécie",
+    "birthday": "Data de nascimento",
+    "empty": "Informe a data de nascimento para ver o calendário personalizado, ou {link} e ele é preenchido automaticamente.",
+    "emptyLink": "salve um pet",
+    "from": "a partir de {date}",
+    "likelyDone": " · provavelmente já feita",
+    "dueNow": " · é agora",
+    "events": {
+      "dog": {
+        "first": {
+          "title": "Primeira consulta do filhote",
+          "items": ["DHPP dose 1 (cinomose, hepatite, parainfluenza, parvovirose)"],
+          "note": "É também a consulta de vermifugação e de avaliação geral de saúde."
+        },
+        "second": {
+          "title": "Segunda rodada",
+          "items": [
+            "DHPP dose 2",
+            "Leptospirose (geralmente recomendada)",
+            "Bordetella / tosse dos canis (se for a creche ou hotel)"
+          ]
+        },
+        "third": {
+          "title": "Terceira rodada + raiva",
+          "items": ["DHPP dose 3", "Raiva (exigida por lei)", "Reforço de leptospirose"],
+          "note": "A proteção completa chega cerca de duas semanas depois desta consulta."
+        },
+        "year": {
+          "title": "Reforços de um ano",
+          "items": ["Reforço de DHPP", "Reforço de raiva", "Lepto / Bordetella conforme orientação"]
+        },
+        "adult": {
+          "title": "Reforços na vida adulta",
+          "items": ["DHPP a cada 3 anos", "Raiva a cada 1 a 3 anos, conforme a legislação local"],
+          "note": "Seu veterinário pode ajustar com base em exames de titulação ou exigências locais."
+        }
+      },
+      "cat": {
+        "first": {
+          "title": "Primeira consulta do filhote",
+          "items": ["FVRCP dose 1 (rinotraqueíte, calicivirose, panleucopenia)"],
+          "note": "É também a consulta de vermifugação e de avaliação geral de saúde."
+        },
+        "second": {
+          "title": "Segunda rodada",
+          "items": ["FVRCP dose 2", "FeLV (recomendada para todos os filhotes)"]
+        },
+        "third": {
+          "title": "Terceira rodada + raiva",
+          "items": [
+            "FVRCP dose 3",
+            "Raiva (exigida por lei na maioria dos lugares)",
+            "Reforço de FeLV"
+          ]
+        },
+        "year": {
+          "title": "Reforços de um ano",
+          "items": ["Reforço de FVRCP", "Reforço de raiva", "FeLV para gatos com acesso à rua"]
+        },
+        "adult": {
+          "title": "Reforços na vida adulta",
+          "items": ["FVRCP a cada 3 anos", "Raiva a cada 1 a 3 anos, conforme a legislação local"],
+          "note": "Gatos que vivem só dentro de casa também precisam das vacinas essenciais."
+        }
+      }
+    }
+  },
+  "vaccinesTool": {
+    "metaTitle": "Calendário de vacinas de filhotes de cães e gatos, personalizado",
+    "metaDescription": "Quais vacinas meu filhote precisa e quando? Informe a data de nascimento para ver um calendário de vacinas personalizado, baseado nos protocolos padrão da AAHA e da AAFP: DHPP, FVRCP, raiva e mais.",
+    "title": "Calendário de vacinas",
+    "lead": "Informe a data de nascimento do seu pet e veja o calendário típico de vacinação com datas reais. Baseado nas diretrizes padrão da AAHA e da AAFP (associações veterinárias dos EUA); seu veterinário ajusta os detalhes, e a legislação local define as regras da vacina contra a raiva.",
+    "shortTitle": "Resumindo",
+    "short1": "Filhotes de cães e gatos recebem uma série de três rodadas de vacinas essenciais entre cerca de 6 e 16 semanas de vida (DHPP para cães, FVRCP para gatos), porque a imunidade que vem do leite materno some no seu próprio ritmo e a série cobre esse intervalo. A vacina contra a raiva vem por volta de 14 a 16 semanas e é exigida por lei. Os reforços vêm com um ano e depois seguem um ritmo de 1 a 3 anos na vida adulta. No Brasil, as vacinas para cães costumam ser vendidas como V8 ou V10, que cobrem as mesmas doenças do DHPP e outras.",
+    "short2": "As vacinas não essenciais (bordetella, leptospirose, doença de Lyme, FeLV para gatos com acesso à rua) dependem do estilo de vida: creche, trilhas, região. Essa conversa é com o seu veterinário, que sabe o que realmente está circulando na sua região."
+  },
+  "guides": {
+    "metaTitle": "Guias e ferramentas para pets",
+    "metaDescription": "Ferramentas e respostas gratuitas sobre cuidados com pets: alimentos e plantas seguros para cães e gatos, calculadoras de intoxicação por chocolate e de porção de ração, calendário de vacinas, checklists de filhote e perfis de pets.",
+    "title": "Guias e ferramentas",
+    "breadcrumb": "Guias",
+    "lead": "Respostas rápidas para as perguntas que todo tutor pesquisa no Google em algum momento, escritas para continuar valendo e conferidas com fontes veterinárias.",
+    "items": {
+      "foods": {
+        "title": "Meu pet pode comer isso?",
+        "text": "Avaliação de segurança alimento por alimento para cães e gatos, conferida com fontes veterinárias."
+      },
+      "plants": {
+        "title": "Plantas tóxicas",
+        "text": "Plantas de casa e de jardim avaliadas para cães e gatos, com opções seguras para pets."
+      },
+      "chocolate": {
+        "title": "Calculadora de intoxicação por chocolate",
+        "text": "Seu cachorro comeu chocolate? Estime o risco pelo peso, tipo e quantidade, com os próximos passos."
+      },
+      "petAge": {
+        "title": "Calculadora de idade do pet",
+        "text": "Converta a idade de cães e gatos em anos humanos, ajustada pelo porte, com as fases da vida."
+      },
+      "portions": {
+        "title": "Calculadora de porção de ração",
+        "text": "Calorias diárias pela fórmula veterinária padrão, convertidas em gramas da sua ração."
+      },
+      "vaccines": {
+        "title": "Calendário de vacinas",
+        "text": "Informe a data de nascimento e veja o calendário de vacinas do filhote com datas reais."
+      },
+      "puppy": {
+        "title": "Checklist do filhote de cachorro",
+        "text": "Itens, primeira semana, vacinas e socialização, com o progresso salvo no seu navegador."
+      },
+      "kitten": {
+        "title": "Checklist do filhote de gato",
+        "text": "Caixa de areia, primeira consulta e rotina de brincadeiras, com o progresso salvo no seu navegador."
+      },
+      "gear": {
+        "title": "Indicações de produtos",
+        "text": "O que comprar para um novo cachorro ou gato, da caixa de transporte aos comedouros, com o motivo de cada indicação."
+      },
+      "myPets": {
+        "title": "Meus pets",
+        "text": "Salve seus companheiros neste navegador: acompanhe a idade e personalize as ferramentas."
+      }
+    }
+  },
+  "checklist": {
+    "progressLabel": "Progresso do checklist",
+    "progress": "{done} de {total} concluídos"
+  },
+  "checklistPages": {
+    "notFound": "Checklist não encontrado",
+    "puppy": {
+      "metaTitle": "Checklist do filhote de cachorro: itens, primeira semana, primeiros meses",
+      "metaDescription": "Um checklist interativo para quem vai receber um filhote de cachorro: o que comprar antes de ele chegar, a primeira consulta, vacinas, janela de socialização e adestramento. O progresso fica salvo no seu navegador.",
+      "breadcrumb": "Checklist do filhote de cachorro",
+      "gearCallout": "Montando o enxoval? Veja nossas indicações de itens essenciais para filhotes de cachorro, com o motivo de cada uma."
+    },
+    "kitten": {
+      "metaTitle": "Checklist do filhote de gato: itens, primeira semana, primeiros meses",
+      "metaDescription": "Um checklist interativo para quem vai receber um filhote de gato: caixa de areia, o que comprar, a primeira consulta, vacinas e rotina de brincadeiras. O progresso fica salvo no seu navegador.",
+      "breadcrumb": "Checklist do filhote de gato",
+      "gearCallout": "Montando o enxoval? Veja nossas indicações de itens essenciais para filhotes de gato, com o motivo de cada uma."
+    }
+  },
+  "gear": {
+    "metaTitle": "Indicações de produtos para pets: o que comprar e por quê",
+    "metaDescription": "Uma lista simples dos itens que valem a pena para um novo cachorro ou gato, da caixa de transporte aos comedouros e itens de segurança em casa, com o motivo de cada um.",
+    "title": "Indicações de produtos",
+    "lead": "Os itens que nós realmente compraríamos para um novo cachorro ou gato, agrupados por necessidade. Cada indicação está aqui por um motivo, não por parceria com marca: dizemos o que procurar e por que isso importa, para você comprar bem onde preferir.",
+    "picks": "{n} indicações",
+    "hubNote": "Esta é uma lista de referência, não uma loja. Nada aqui é link pago. Conforme avaliarmos produtos específicos, vamos indicar onde comprar.",
+    "categoryNotFound": "Categoria não encontrada",
+    "categoryTitle": "{title}: o que comprar e por quê",
+    "categoryNote": "Estas são indicações de tipos de produto, não recomendações de marca. Nada aqui é link pago. Conforme avaliarmos produtos específicos, vamos indicar onde comprar e sinalizar claramente qualquer link pago. As lojas indicadas ficam nos Estados Unidos.",
+    "more": "Mais produtos",
+    "species": {
+      "dog": "Cães",
+      "cat": "Gatos",
+      "both": "Cães e gatos"
+    },
+    "merchants": {
+      "chewy": "Chewy (EUA)",
+      "amazon": "Amazon (EUA)"
+    }
+  },
+  "about": {
+    "metaTitle": "Sobre o PawCompass",
+    "metaDescription": "O PawCompass dá respostas diretas e ferramentas simples para quem tem pet: alimentos seguros, calculadora de idade e perfis de pets, tudo conferido com fontes veterinárias.",
+    "title": "Sobre o PawCompass",
+    "intro": "O PawCompass responde as perguntas que todo tutor pesquisa no Google em algum momento, geralmente segurando algo que o cachorro acabou de tentar comer. Esse alimento é seguro? Quantos anos meu gato tem, de verdade? O que esse sintoma quer dizer? A internet responde com dez parágrafos de enrolação antes de chegar ao ponto. Nós respondemos direto.",
+    "howTitle": "Como trabalhamos",
+    "how1": "Cada avaliação de segurança deste site é conferida com fontes veterinárias de verdade: as orientações da ASPCA Animal Poison Control, o Manual Veterinário Merck e a Pet Poison Helpline. Quando as evidências são fracas, escolhemos de propósito a classificação mais rigorosa. E como este é um conteúdo educativo, e não orientação veterinária, toda página diz isso e indica o seu veterinário quando é importante.",
+    "how2": "Os perfis dos seus pets ficam no seu navegador: sem conta, sem cadastro, sem dados que a gente pudesse perder ou vazar.",
+    "photoAlt": "Nossa querida gata: Meevee",
+    "startedTitle": "Como começou",
+    "started": "O PawCompass começou com uma gatinha chamada Meevee e a frustração de encontrar informação confiável sobre pets na internet. Virou um pequeno conjunto de ferramentas que a gente queria que existisse: rápidas de usar, honestas sobre o que sabem e gratuitas.",
+    "ctaFoods": "Meu pet pode comer isso?",
+    "ctaAge": "Calculadora de idade do pet",
+    "ctaPets": "Meus pets"
+  },
+  "notFound": {
+    "metaTitle": "Página não encontrada",
+    "eyebrow": "Erro 404",
+    "title": "Esta página escapou da coleira",
+    "lead": "Farejamos cada pote de ração e não encontramos a página que você procurava. Ela pode ter mudado de lugar, de nome, ou nunca ter existido.",
+    "home": "Voltar ao início",
+    "food": "Consultar um alimento",
+    "hint": "Curioso para saber quantos anos seu pet tem de verdade? Experimente a {link}.",
+    "hintLink": "calculadora de idade",
+    "caption": "{name} {note}.",
+    "pets": {
+      "biscuit": "procurou embaixo de cada almofada do sofá",
+      "miso": "trouxe reforço e mesmo assim nada",
+      "rufus": "se vestiu para a equipe de busca",
+      "meevee": "não ficou nada impressionada com esta página"
+    }
+  },
+  "legal": {
+    "englishOnly": "Este documento está disponível apenas em inglês."
+  }
+}

@@ -1,8 +1,9 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/LocaleLink";
 import { useMemo, useState } from "react";
 import type { Verdict } from "@/lib/verdict";
+import { useI18n } from "./I18nProvider";
 import VerdictBadge from "./VerdictBadge";
 
 export type SafetyItem = {
@@ -14,6 +15,14 @@ export type SafetyItem = {
   cat: { verdict: Verdict };
 };
 
+/** Lower-cases and strips accents, so "limao" finds "limão". */
+function normalize(text: string): string {
+  return text
+    .normalize("NFD")
+    .replace(/\p{Diacritic}/gu, "")
+    .toLowerCase();
+}
+
 /** Searchable index used by both the foods and plants lookups. */
 export default function SafetyFinder({
   items,
@@ -24,6 +33,7 @@ export default function SafetyFinder({
   hrefBase: string;
   placeholder: string;
 }) {
+  const { t } = useI18n();
   const [q, setQ] = useState("");
 
   const filtered = useMemo(() => {
@@ -38,7 +48,7 @@ export default function SafetyFinder({
     <>
       <div className="mb-4">
         <label className="visually-hidden" htmlFor="safety-search">
-          Search
+          {t.finder.searchLabel}
         </label>
         <input
           id="safety-search"
@@ -52,10 +62,7 @@ export default function SafetyFinder({
       </div>
 
       {filtered.length === 0 ? (
-        <p className="text-muted">
-          We have not covered that one yet. When in doubt, keep it away from your pet and ask your
-          vet.
-        </p>
+        <p className="text-muted">{t.finder.empty}</p>
       ) : (
         <div className="row g-3">
           {filtered.map((f) => (
@@ -63,11 +70,11 @@ export default function SafetyFinder({
               <Link href={`${hrefBase}/${f.slug}`} className="food-card">
                 <span className="food-card__name">{f.short ?? f.name}</span>
                 <span className="food-card__verdicts">
-                  <span className="food-card__species" aria-label="Dogs">
+                  <span className="food-card__species" aria-label={t.common.dogs}>
                     <span aria-hidden="true">🐶</span>
                     <VerdictBadge verdict={f.dog.verdict} />
                   </span>
-                  <span className="food-card__species" aria-label="Cats">
+                  <span className="food-card__species" aria-label={t.common.cats}>
                     <span aria-hidden="true">🐱</span>
                     <VerdictBadge verdict={f.cat.verdict} />
                   </span>

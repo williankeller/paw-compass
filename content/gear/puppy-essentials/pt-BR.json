@@ -1,0 +1,27 @@
+{
+  "title": "Essenciais para o filhote de cachorro",
+  "intro": "Os itens que vale ter prontos antes de o filhote chegar, e por que cada um merece seu lugar. Tirados direto do nosso checklist do filhote de cachorro.",
+  "picks": {
+    "crate-divider": {
+      "name": "Canil com divisória",
+      "why": "Um único canil que cresce junto com o cão, das oito semanas até a fase adulta, então você compra só uma vez.",
+      "relatedLabel": "Checklist do filhote de cachorro"
+    },
+    "no-pull-harness": {
+      "name": "Peitoral antipuxão e guia",
+      "why": "O peitoral tira a pressão do pescoço de um cão que ainda está aprendendo a andar na guia."
+    },
+    "chew-toys": {
+      "name": "Um mordedor para a troca de dentes",
+      "why": "Um filhote trocando os dentes vai roer alguma coisa. Um mordedor custa menos que os seus rodapés."
+    },
+    "washable-bed": {
+      "name": "Caminha lavável",
+      "why": "Acidentes acontecem no começo. Uma capa que vai direto para a máquina salva a caminha inteira."
+    },
+    "id-tag": {
+      "name": "Coleira com plaquinha de identificação gravada",
+      "why": "Um telefone na coleira é o jeito mais rápido de um filhote perdido voltar para casa."
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Cica",
+  "aka": "Palmeira-sagu, sagu-de-jardim, Cycas revoluta, cicadácea, zâmia, sago palm, cycad, cardboard palm",
+  "note": {
+    "dog": "Extremamente tóxica: insuficiência hepática. As sementes são a pior parte.",
+    "cat": "Extremamente tóxica pelo mesmo motivo."
+  },
+  "symptoms": ["Vômito", "Diarreia", "Letargia", "Icterícia", "Convulsões"],
+  "detail": "Todas as partes da cica contêm cicasina, que destrói o fígado; as sementes são a parte mais concentrada, e os cães conseguem mastigá-las. As taxas de sobrevivência são baixas depois que os sinais aparecem, então qualquer ingestão é uma emergência imediata. Uma planta de interior surpreendentemente comum para algo tão perigoso."
+}

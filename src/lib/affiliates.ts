@@ -19,5 +19,4 @@ export const VETSTER_LINK = "https://vetster.com/";
 
 export const TELEVET = {
   name: "Vetster",
-  blurb: "licensed vets online, often from around $30",
 };

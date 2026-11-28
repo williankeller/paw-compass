@@ -1,0 +1,10 @@
+{
+  "name": "Xilitol (adoçante sem açúcar)",
+  "short": "Xilitol",
+  "note": {
+    "dog": "Extremamente tóxico. Presente em chicletes e balas sem açúcar e em algumas manteigas de amendoim.",
+    "cat": "A toxicidade em gatos não está bem estabelecida, mas evite: não há nenhuma vantagem."
+  },
+  "symptoms": ["Vômito", "Fraqueza", "Cambaleio", "Colapso", "Convulsões"],
+  "detail": "O xilitol provoca uma liberação enorme de insulina em cães, derrubando o açúcar no sangue em 30 a 60 minutos, e doses maiores podem causar insuficiência hepática. Ele se esconde em chicletes sem açúcar, pastilhas de menta, balas, pasta de dente e algumas manteigas de amendoim, então sempre confira os rótulos antes de compartilhar manteiga de amendoim. Mesmo um ou dois chicletes podem ser uma emergência para um cão pequeno."
+}

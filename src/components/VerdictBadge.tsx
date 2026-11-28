@@ -1,4 +1,7 @@
-import { VERDICT_LABEL, type Verdict } from "@/lib/verdict";
+"use client";
+
+import type { Verdict } from "@/lib/verdict";
+import { useI18n } from "./I18nProvider";
 
 const ICON: Record<Verdict, string> = {
   safe: "bi-check-circle-fill",
@@ -13,12 +16,13 @@ export default function VerdictBadge({
   verdict: Verdict;
   size?: "md" | "lg";
 }) {
+  const { t } = useI18n();
   return (
     <span
       className={`verdict-badge verdict-badge--${verdict}${size === "lg" ? " verdict-badge--lg" : ""}`}
     >
       <i className={`bi ${ICON[verdict]} me-1`} aria-hidden="true"></i>
-      {VERDICT_LABEL[verdict]}
+      {t.common.verdict[verdict]}
     </span>
   );
 }

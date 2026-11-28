@@ -70,6 +70,7 @@ content/                 All site content as JSON (CC BY 4.0)
   plants/<slug>/         Same shape, one folder per plant
   checklists/<slug>/     New puppy and new kitten checklists
   gear/<slug>/           Gear picks by category
+  ui/<locale>.json       Interface text (menus, buttons, page copy) per language
   hotlines.json          Poison-control numbers, by country
 src/
   app/                   Next.js App Router pages and routes
@@ -95,12 +96,22 @@ in the tests, so a typo fails with the file and field named instead of
 shipping a broken page. See [CONTRIBUTING.md](CONTRIBUTING.md) for a
 step-by-step guide to adding an entry.
 
+### Languages
+
+English lives at the plain URLs and Brazilian Portuguese under `/pt-br/`.
+[`src/proxy.ts`](src/proxy.ts) sends visitors to their browser's language (or
+the one they picked in the footer switcher, saved in a cookie), and every page
+lists its translations with `hreflang` links. Pages live under
+`src/app/[lang]/` and read the locale with `getI18n()`. See the
+[translation guide](CONTRIBUTING.md#translations).
+
 ### Browser storage
 
 | Key                           | Holds                                                  |
 | ----------------------------- | ------------------------------------------------------ |
 | `pawcompass:pets`             | Pet profiles: `[{ name, species, birthdate?, size? }]` |
 | `pawcompass:checklist:<slug>` | Checked item ids for a checklist                       |
+| `pawcompass-locale` (cookie)  | Language picked in the footer picker (`en`, `pt-BR`)   |
 
 Changing these keys, or a checklist item id, resets data for returning
 visitors.
@@ -119,9 +130,8 @@ visitor's language once multi-language support lands.
 
 ## Roadmap
 
-- **Multiple languages.** The content format is ready. Next: locale routing
-  (English keeps its current URLs, other languages get a prefix like `/es/`),
-  translated interface text, and country-specific poison hotlines.
+- **More languages.** English and Brazilian Portuguese ship today. Next: more
+  languages, and checked poison-hotline numbers for countries outside the US.
 - **Sources on every entry.** Backfill the `sources` field on existing foods
   and plants.
 - **Styling.** Replace the legacy Bootstrap bundle with a smaller, modern setup.

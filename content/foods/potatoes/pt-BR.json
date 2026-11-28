@@ -1,0 +1,12 @@
+{
+  "name": "Batatas",
+  "note": {
+    "dog": "Batata cozida e sem tempero não faz mal. Batatas cruas ou verdes contêm solanina.",
+    "cat": "Batata cozida e sem tempero é segura, mas inútil para um carnívoro; crua e verde são tóxicas."
+  },
+  "symptoms": [
+    "Crua ou verde: vômito, fraqueza, confusão",
+    "Frita: mal-estar no estômago pela gordura e pelo sal"
+  ],
+  "detail": "Batata cozida e sem tempero (cozida ou assada, sem manteiga, sal ou coberturas) é segura para cães e gatos em quantidades moderadas. Batatas cruas, cascas e qualquer batata com tom esverdeado contêm solanina, a mesma toxina dos tomates verdes. Batata frita e chips são reprovadas pela gordura e pelo sal, não pela toxicidade, mas continuam reprovadas."
+}

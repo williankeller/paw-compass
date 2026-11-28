@@ -1,0 +1,10 @@
+{
+  "name": "Kalanchoe",
+  "aka": "Calanchoê, flor-da-fortuna, mãe-de-milhares, mother of millions, devil's backbone",
+  "note": {
+    "dog": "Toxinas cardíacas e desconforto gastrointestinal. Planta comum de presente.",
+    "cat": "O mesmo risco cardíaco vale para gatos."
+  },
+  "symptoms": ["Vômito", "Diarreia", "Salivação excessiva", "Arritmia em quantidades maiores"],
+  "detail": "O kalanchoe é uma suculenta florida e alegre que contém bufadienolídeos, a mesma classe de toxina cardíaca da espirradeira, só que menos concentrada. Pequenas mordidas costumam causar desconforto gastrointestinal; quantidades maiores podem afetar o coração. Não vale a pena deixar ao alcance."
+}

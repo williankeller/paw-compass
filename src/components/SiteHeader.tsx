@@ -1,12 +1,13 @@
 "use client";
 
-import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect } from "react";
+import { useI18n } from "./I18nProvider";
+import Link from "./LocaleLink";
 
 const NAV_LINKS = [
-  { href: "/foods", icon: "bi-egg-fried", color: "danger", label: "Foods" },
-  { href: "/plants", icon: "bi-flower1", color: "success", label: "Plants" },
+  { href: "/foods", icon: "bi-egg-fried", color: "danger", label: "foods" },
+  { href: "/plants", icon: "bi-flower1", color: "success", label: "plants" },
 ] as const;
 
 const TOOL_LINKS = [
@@ -14,37 +15,37 @@ const TOOL_LINKS = [
     href: "/tools/chocolate-toxicity-calculator",
     icon: "bi-exclamation-octagon",
     color: "danger",
-    label: "Chocolate toxicity",
+    label: "chocolate",
   },
   {
     href: "/tools/pet-age-calculator",
     icon: "bi-calendar-heart",
     color: "purple",
-    label: "Age calculator",
+    label: "petAge",
   },
   {
     href: "/tools/food-portion-calculator",
     icon: "bi-cup-hot",
     color: "orange",
-    label: "Food portions",
+    label: "portions",
   },
   {
     href: "/tools/vaccine-timeline",
     icon: "bi-shield-plus",
     color: "primary",
-    label: "Vaccine timeline",
+    label: "vaccines",
   },
   {
     href: "/guides/new-puppy-checklist",
     icon: "bi-check2-square",
     color: "purple",
-    label: "New puppy checklist",
+    label: "puppyChecklist",
   },
   {
     href: "/guides/new-kitten-checklist",
     icon: "bi-check2-circle",
     color: "pink",
-    label: "New kitten checklist",
+    label: "kittenChecklist",
   },
 ] as const;
 
@@ -53,20 +54,21 @@ const GEAR_LINKS = [
     href: "/gear/puppy-essentials",
     icon: "bi-check2-square",
     color: "purple",
-    label: "Puppy essentials",
+    label: "puppyEssentials",
   },
   {
     href: "/gear/kitten-essentials",
     icon: "bi-check2-circle",
     color: "pink",
-    label: "Kitten essentials",
+    label: "kittenEssentials",
   },
-  { href: "/gear/feeding", icon: "bi-cup-hot", color: "orange", label: "Feeding & bowls" },
-  { href: "/gear/home-safety", icon: "bi-shield-plus", color: "primary", label: "Home safety" },
+  { href: "/gear/feeding", icon: "bi-cup-hot", color: "orange", label: "feeding" },
+  { href: "/gear/home-safety", icon: "bi-shield-plus", color: "primary", label: "homeSafety" },
 ] as const;
 
 export default function SiteHeader() {
   const pathname = usePathname();
+  const { t } = useI18n();
 
   // Close the mobile offcanvas after a client-side navigation. We do this here
   // (rather than data-bs-dismiss on the links) because dismiss calls
@@ -101,7 +103,7 @@ export default function SiteHeader() {
               decoding="async"
               loading="eager"
               src="/images/logo/pawcompass-logo.png"
-              alt="PawCompass Logo"
+              alt={t.nav.logoAlt}
               className="img-fluid"
               width={50}
               height={50}
@@ -119,7 +121,7 @@ export default function SiteHeader() {
           {NAV_LINKS.map((l) => (
             <Link key={l.href} href={l.href} className="nav-link fw-semibold text-body p-0">
               <i className={`bi ${l.icon} text-${l.color} me-1`} aria-hidden="true"></i>
-              {l.label}
+              {t.nav[l.label]}
             </Link>
           ))}
           <div className="dropdown">
@@ -129,14 +131,15 @@ export default function SiteHeader() {
               data-bs-toggle="dropdown"
               aria-expanded="false"
             >
-              <i className="bi bi-tools me-1"></i>Tools
+              <i className="bi bi-tools me-1"></i>
+              {t.nav.tools}
             </button>
             <ul className="dropdown-menu dropdown-menu-end dropdown-menu--discover">
               {TOOL_LINKS.map((l) => (
                 <li key={l.href}>
                   <Link className="dropdown-item d-flex align-items-center" href={l.href}>
                     <i className={`bi ${l.icon} text-${l.color} me-2 discover-menu__icon`}></i>
-                    {l.label}
+                    {t.nav[l.label]}
                   </Link>
                 </li>
               ))}
@@ -146,7 +149,7 @@ export default function SiteHeader() {
               <li>
                 <Link className="dropdown-item d-flex align-items-center" href="/guides">
                   <i className="bi bi-grid text-purple me-2 discover-menu__icon"></i>
-                  All guides & tools
+                  {t.nav.allGuides}
                 </Link>
               </li>
             </ul>
@@ -158,14 +161,15 @@ export default function SiteHeader() {
               data-bs-toggle="dropdown"
               aria-expanded="false"
             >
-              <i className="bi bi-bag-heart me-1"></i>Gear
+              <i className="bi bi-bag-heart me-1"></i>
+              {t.nav.gear}
             </button>
             <ul className="dropdown-menu dropdown-menu-end dropdown-menu--discover">
               {GEAR_LINKS.map((l) => (
                 <li key={l.href}>
                   <Link className="dropdown-item d-flex align-items-center" href={l.href}>
                     <i className={`bi ${l.icon} text-${l.color} me-2 discover-menu__icon`}></i>
-                    {l.label}
+                    {t.nav[l.label]}
                   </Link>
                 </li>
               ))}
@@ -175,14 +179,14 @@ export default function SiteHeader() {
               <li>
                 <Link className="dropdown-item d-flex align-items-center" href="/gear">
                   <i className="bi bi-bag-heart text-success me-2 discover-menu__icon"></i>
-                  All gear picks
+                  {t.nav.allGear}
                 </Link>
               </li>
             </ul>
           </div>
           <Link href="/my-pets" className="btn btn-purple hover-pink d-flex align-items-center">
             <i className="pxli pxli-paw text-white"></i>
-            <strong className="ms-1 text-white">My pets</strong>
+            <strong className="ms-1 text-white">{t.nav.myPets}</strong>
           </Link>
         </nav>
 
@@ -194,7 +198,7 @@ export default function SiteHeader() {
             data-bs-toggle="offcanvas"
             data-bs-target="#offcanvasNavbarToggle"
             aria-controls="offcanvasNavbarToggle"
-            aria-label="Toggle navigation"
+            aria-label={t.nav.toggleNav}
           >
             <i className="bi bi-list fs-1"></i>
           </button>
@@ -214,7 +218,7 @@ export default function SiteHeader() {
             type="button"
             className="btn-close"
             data-bs-dismiss="offcanvas"
-            aria-label="Close"
+            aria-label={t.nav.close}
           ></button>
         </div>
         <div className="offcanvas-body">
@@ -223,20 +227,20 @@ export default function SiteHeader() {
               <li className="nav-item" key={l.href}>
                 <Link className="offcanvas-nav__link d-flex align-items-center" href={l.href}>
                   <i className={`bi ${l.icon} text-${l.color} me-3 discover-menu__icon`}></i>
-                  {l.label}
+                  {t.nav[l.label]}
                 </Link>
               </li>
             ))}
             <li className="nav-item">
               <Link className="offcanvas-nav__link d-flex align-items-center" href="/guides">
                 <i className="bi bi-grid text-purple me-3 discover-menu__icon"></i>
-                All guides & tools
+                {t.nav.allGuides}
               </Link>
             </li>
             <li className="nav-item">
               <Link className="offcanvas-nav__link d-flex align-items-center" href="/gear">
                 <i className="bi bi-bag-heart text-success me-3 discover-menu__icon"></i>
-                All gear picks
+                {t.nav.allGear}
               </Link>
             </li>
             <li className="nav-item">
@@ -248,7 +252,7 @@ export default function SiteHeader() {
                 className="btn btn-purple hover-pink btn-lg w-100 justify-content-center d-flex align-items-center"
               >
                 <i className="pxli pxli-paw text-white"></i>
-                <strong className="ms-1 text-white">My pets</strong>
+                <strong className="ms-1 text-white">{t.nav.myPets}</strong>
               </Link>
             </li>
           </ul>

@@ -1,0 +1,12 @@
+{
+  "name": "Cerejas",
+  "note": {
+    "dog": "A polpa é segura, mas os caroços são fonte de cianeto e risco de obstrução. Só sem caroço.",
+    "cat": "Só a polpa sem caroço, em quantidades mínimas; a planta e os caroços são tóxicos."
+  },
+  "symptoms": [
+    "Muitos caroços mastigados: gengivas vermelhas, respiração difícil",
+    "Caroços engolidos: obstrução em pets pequenos"
+  ],
+  "detail": "A polpa da cereja é segura, mas tudo em volta dela não é: caroços, cabinhos e folhas contêm compostos cianogênicos, e os caroços têm o tamanho exato para obstruir um intestino pequeno. Um cão que ataca uma tigela de cerejas inteiras merece uma ligação para o veterinário. Se for compartilhar, dê uma ou duas cerejas sem caroço, não um punhado."
+}

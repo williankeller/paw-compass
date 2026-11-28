@@ -1,0 +1,9 @@
+{
+  "name": "Pão",
+  "note": {
+    "dog": "Pão comum assado é inofensivo em pequenas quantidades. Massa crua com fermento é uma emergência de verdade.",
+    "cat": "Um farelo não faz mal; não há motivo nutricional para compartilhar."
+  },
+  "symptoms": ["Massa crua: barriga inchada e dolorida, cambaleio, vômito ou ânsia de vômito"],
+  "detail": "Uma mordida de pão comum assado não vai fazer mal a um cão ou gato saudável, embora sejam calorias vazias. O perigo real é a massa crescendo com fermento: no estômago quente ela continua a expandir, e o fermento transforma os açúcares em álcool, causando um inchaço doloroso e intoxicação por álcool ao mesmo tempo. Massa crescendo na bancada é uma verdadeira emergência pet esperando para acontecer."
+}

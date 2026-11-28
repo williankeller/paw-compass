@@ -1,0 +1,9 @@
+{
+  "name": "Lírio-da-paz",
+  "note": {
+    "dog": "Não é um lírio verdadeiro: irritação na boca por oxalato, não insuficiência renal.",
+    "cat": "Irritante, mas nada parecido com os lírios verdadeiros. Não confunda os dois."
+  },
+  "symptoms": ["Irritação na boca", "Salivação excessiva", "Vômito"],
+  "detail": "Apesar do nome, o lírio-da-paz não é um lírio verdadeiro: causa a conhecida queimação na boca por oxalato, e não insuficiência renal, e essa diferença é enorme para quem tem gato. Ainda assim, não é petisco: espere salivação e boca dolorida. Se você não tem certeza de qual tipo de \"lírio\" o seu gato mastigou, trate como lírio verdadeiro e ligue imediatamente."
+}

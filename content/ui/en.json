@@ -1,0 +1,607 @@
+{
+  "nav": {
+    "logoAlt": "PawCompass logo",
+    "foods": "Foods",
+    "plants": "Plants",
+    "tools": "Tools",
+    "gear": "Gear",
+    "myPets": "My pets",
+    "chocolate": "Chocolate toxicity",
+    "petAge": "Age calculator",
+    "portions": "Food portions",
+    "vaccines": "Vaccine timeline",
+    "puppyChecklist": "New puppy checklist",
+    "kittenChecklist": "New kitten checklist",
+    "puppyEssentials": "Puppy essentials",
+    "kittenEssentials": "Kitten essentials",
+    "feeding": "Feeding & bowls",
+    "homeSafety": "Home safety",
+    "allGuides": "All guides & tools",
+    "allGear": "All gear picks",
+    "toggleNav": "Toggle navigation",
+    "close": "Close"
+  },
+  "footer": {
+    "tagline": "Straight answers and simple tools for pet owners, checked against veterinary sources and kept current.",
+    "about": "About",
+    "guidesTools": "Guides & tools",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "toolsHeading": "Tools",
+    "canMyPetEat": "Can my pet eat that?",
+    "toxicPlants": "Toxic plants",
+    "gearPicks": "Gear picks",
+    "disclaimer": "Educational content, not veterinary advice. When in doubt, ask your vet.",
+    "language": "Language"
+  },
+  "meta": {
+    "siteTitle": "PawCompass: Straight answers and tools for pet owners",
+    "siteDescription": "Free pet care answers and tools: which foods are safe for dogs and cats, pet years to human years, and profiles for your companions. Checked against veterinary sources.",
+    "twitterDescription": "Which foods are safe for dogs and cats, pet years to human years, and more. Checked against veterinary sources."
+  },
+  "switcher": {
+    "label": "Choose a language"
+  },
+  "home": {
+    "metaDescription": "Check which foods are safe for your dog or cat, convert pet years to human years, and keep a profile for every companion. Free tools, checked against veterinary sources.",
+    "title": "Straight answers for pet owners",
+    "subtitle": "Is that food safe? How old is my dog, really? Quick, honest answers checked against veterinary sources. No account, no noise.",
+    "ctaFoods": "Can my pet eat that?",
+    "ctaAge": "Age calculator",
+    "toolsTitle": "Answers & tools",
+    "toolsLead": "The questions every pet owner looks up sooner or later, answered and kept current.",
+    "cards": {
+      "foods": {
+        "title": "Can my pet eat that?",
+        "text": "Chocolate, grapes, cheese and 30+ more foods, with verdicts for dogs and cats."
+      },
+      "plants": {
+        "title": "Toxic plants lookup",
+        "text": "Houseplants and garden plants rated for dogs and cats, with pet-safe picks."
+      },
+      "chocolate": {
+        "title": "Chocolate toxicity calculator",
+        "text": "Dog ate chocolate? Estimate the risk and get clear next steps."
+      },
+      "petAge": {
+        "title": "Pet age calculator",
+        "text": "Dog and cat years to human years, adjusted for size, with life stages."
+      },
+      "vaccines": {
+        "title": "Vaccine timeline",
+        "text": "Your puppy or kitten's shot schedule, mapped to real dates from their birthday."
+      },
+      "portions": {
+        "title": "Food portion calculator",
+        "text": "Daily calories from the veterinary formula, converted to cups of your food."
+      }
+    },
+    "allGuidesLink": "All guides & tools",
+    "allGuidesSuffix": ", including the new puppy and kitten checklists and your pet profiles.",
+    "dangerTitle": "Foods to keep away from dogs",
+    "dangerLead": "The most dangerous common foods. Tap one for signs to watch for and what to do.",
+    "seeAllFoods": "See all foods"
+  },
+  "common": {
+    "verdict": {
+      "safe": "Generally safe",
+      "caution": "Use caution",
+      "danger": "Dangerous"
+    },
+    "dogs": "Dogs",
+    "cats": "Cats",
+    "home": "Home"
+  },
+  "finder": {
+    "searchLabel": "Search",
+    "empty": "We have not covered that one yet. When in doubt, keep it away from your pet and ask your vet."
+  },
+  "foods": {
+    "metaTitle": "Can my pet eat that? Food safety for dogs and cats",
+    "metaDescription": "Search which human foods are safe, risky, or dangerous for dogs and cats: chocolate, grapes, cheese, peanut butter and more, checked against veterinary sources.",
+    "title": "Can my pet eat that?",
+    "lead": "Food-by-food verdicts for dogs and cats, kept deliberately conservative and checked against the ASPCA, the Merck Veterinary Manual, and Pet Poison Helpline guidance.",
+    "placeholder": "Search a food, like chocolate or watermelon…",
+    "breadcrumb": "Can my pet eat that?",
+    "detailTitle": "Can dogs eat {name}? And cats?",
+    "detailDescription": "{name} for dogs: {dog}. For cats: {cat}. Signs to watch for and what to do, checked against veterinary sources.",
+    "faqDog": "Can dogs eat {name}?",
+    "faqCat": "Can cats eat {name}?",
+    "notFound": "Food not found",
+    "emergency": "Did your pet just eat {name}?",
+    "emergencyLink": "See exactly what to do now.",
+    "signs": "Signs to watch for",
+    "sources": "Sources: ASPCA Animal Poison Control people-foods guidance, Merck Veterinary Manual, Pet Poison Helpline. Verdicts are conservative by design: where evidence is thin we choose the stricter rating.",
+    "more": "More foods",
+    "seeAll": "See all foods"
+  },
+  "plants": {
+    "metaTitle": "Toxic and pet-safe plants for dogs and cats",
+    "metaDescription": "Check which houseplants and garden plants are dangerous for dogs and cats: lilies, pothos, sago palm, monstera and more, with pet-safe alternatives. Checked against the ASPCA list.",
+    "title": "Is that plant safe for your pet?",
+    "lead": "Houseplants and garden plants, rated for dogs and cats against the ASPCA toxic-plant list. Conservative by design: when in doubt, we rate stricter.",
+    "lilyBefore": "Cat owners: ",
+    "lilyLink": "lilies",
+    "lilyAfter": " are in a category of their own. Even pollen or vase water can cause fatal kidney failure. No lilies in a cat home, ever.",
+    "placeholder": "Search a plant, like pothos or monstera…",
+    "detailTitle": "Is {name} toxic to dogs or cats?",
+    "detailDescription": "{name} for dogs: {dog}. For cats: {cat}. Signs to watch for and what to do, checked against the ASPCA plant list.",
+    "faqDog": "Is {name} toxic to dogs?",
+    "faqCat": "Is {name} toxic to cats?",
+    "notFound": "Plant not found",
+    "alsoCalled": "Also known as: {aka}",
+    "signs": "Signs to watch for",
+    "sources": "Sources: ASPCA toxic and non-toxic plant list, Pet Poison Helpline. Verdicts are conservative by design: where evidence is thin we choose the stricter rating.",
+    "more": "More plants",
+    "seeAll": "See all plants"
+  },
+  "emergency": {
+    "groupLabel": "Emergency next steps",
+    "callNow": "Do not wait for symptoms. Call now:",
+    "yourVet": "Your vet, or your nearest",
+    "emergencyClinic": "emergency vet clinic",
+    "hotlineRegion": "",
+    "hotlineNote": "The hotlines are staffed by veterinary toxicologists and give your vet a case number to treat from. A consultation fee may apply.",
+    "talkToVet": "Talk to a vet now",
+    "adDisclosure": "{name}: {blurb}. This is an ad; PawCompass may earn a commission if you book, at no extra cost to you.",
+    "televetBlurb": "licensed vets online, often from around $30",
+    "stillUnsure": "Still unsure? Talking to a vet is always a good next step, your own vet, or an online vet service, can help you decide whether to come in.",
+    "alsoCall": "For a possible poisoning you can also call {aspca} at {aspcaPhone} or {pph} at {pphPhone}.",
+    "disclaimer": "This is general educational information, not veterinary advice. When in doubt about your own pet, ask your veterinarian.",
+    "actNow": "If your pet just ate something risky, act now:",
+    "actNowBody": "call your vet, {aspca} at {aspcaPhone}, or {pph} at {pphPhone} (consultation fees may apply)."
+  },
+  "chocolate": {
+    "weight": "Dog's weight",
+    "amount": "Amount eaten (your best guess)",
+    "switchTo": "Switch to {unit}",
+    "units": {
+      "kg": "kilograms",
+      "lb": "pounds",
+      "g": "grams",
+      "oz": "ounces"
+    },
+    "barHint": "A standard chocolate bar is about 1.5 oz (43 g).",
+    "type": "Type of chocolate",
+    "typeHint": "Not sure? Pick the darker option: the estimate should err on the safe side.",
+    "dose": "~{dose} mg/kg theobromine",
+    "types": {
+      "white": "White chocolate",
+      "milk": "Milk chocolate",
+      "dark": "Dark / semi-sweet chocolate",
+      "baking": "Baking (unsweetened) chocolate",
+      "cocoa": "Cocoa powder"
+    },
+    "risk": {
+      "minimal": {
+        "label": "Below the usual symptom threshold",
+        "advice": "This dose is below the level that typically causes signs. Watch your dog for the next 12 hours and call your vet if you see vomiting, restlessness, or anything unusual, or if the real amount could be higher than you entered."
+      },
+      "mild": {
+        "label": "Mild risk",
+        "advice": "Stomach upset and restlessness are possible at this dose. Call your vet or a poison hotline to be safe: they can tell you whether to watch at home or come in."
+      },
+      "moderate": {
+        "label": "Moderate risk",
+        "advice": "Signs are likely at this dose: vomiting, agitation, a racing heart. Call your vet or a poison hotline now: early treatment makes a real difference."
+      },
+      "high": {
+        "label": "High risk",
+        "advice": "This is a dangerous dose with a real risk of heart rhythm problems. Contact your vet or an emergency clinic immediately: do not wait for symptoms."
+      },
+      "emergency": {
+        "label": "Emergency",
+        "advice": "This dose can cause seizures and can be life-threatening. Go to a veterinary emergency clinic now and call a poison hotline on the way."
+      }
+    }
+  },
+  "chocolateTool": {
+    "metaTitle": "Chocolate toxicity calculator for dogs",
+    "metaDescription": "My dog ate chocolate: is it dangerous? Enter your dog's weight, the chocolate type and amount to estimate the theobromine dose and risk level, with clear next steps.",
+    "title": "Chocolate toxicity calculator for dogs",
+    "lead": "Estimate the risk from your dog's weight, the type of chocolate, and how much went missing. The math errs on the cautious side. When in doubt, skip the calculator and call.",
+    "guideLink": "Dog just ate chocolate? See the full step-by-step guide",
+    "guideSuffix": " for exactly what to do right now.",
+    "howTitle": "How this works",
+    "how1": "Chocolate's danger comes from theobromine (plus some caffeine), which dogs metabolize very slowly. Darker means more theobromine per ounce: cocoa powder and baking chocolate are many times stronger than milk chocolate. Mild signs typically start around 20 mg per kg of body weight, heart effects around 40, and seizures around 60, which is why the same candy bar can be a non-event for a Labrador and an emergency for a Chihuahua.",
+    "how2": "The calculator uses the high end of published theobromine ranges, so it deliberately overestimates rather than underestimates. It also cannot know if the wrapper, raisins ({grapes}), or macadamias went along for the ride: tell your vet everything that was in reach.",
+    "grapesLink": "also toxic"
+  },
+  "dogAteChocolate": {
+    "metaTitle": "My dog ate chocolate: what to do right now",
+    "metaDescription": "Dog ate chocolate? Here is exactly what to do, how much is dangerous by your dog's weight, the signs to watch for, and when it is an emergency. Free risk calculator included.",
+    "title": "My dog ate chocolate: what to do right now",
+    "lead": "First, stay calm. Whether this is serious depends on your dog's size, the type of chocolate, and how much they ate. Here is how to find out fast and what to do next.",
+    "unwell": "If your dog is unwell right now, call:",
+    "stepsTitle": "Do this now, in order",
+    "steps": [
+      {
+        "strong": "Take the chocolate away",
+        "text": " and check what else was in reach. Keep the wrapper."
+      },
+      {
+        "strong": "Note three things:",
+        "text": " the type of chocolate (milk, dark, baking, cocoa powder), roughly how much, and what time."
+      },
+      {
+        "strong": "Estimate the risk",
+        "text": " with the calculator below."
+      },
+      {
+        "strong": "Call your vet or a poison hotline",
+        "text": " if the result is anything above minimal, if the amount is unknown, or if there were other ingredients like raisins or xylitol."
+      },
+      {
+        "strong": "Do not induce vomiting",
+        "text": " unless a vet tells you to. The wrong timing or the wrong dog can make things worse."
+      }
+    ],
+    "estimateTitle": "Estimate the risk",
+    "whyTitle": "Why chocolate is dangerous for dogs",
+    "why": "Chocolate contains theobromine and caffeine, stimulants that dogs break down far more slowly than people do. The darker the chocolate, the more theobromine per ounce, so cocoa powder and baking chocolate are the most dangerous, and white chocolate the least. Because the dose is what matters, the same candy bar can be harmless for a large dog and an emergency for a small one.",
+    "signsTitle": "Signs to watch for",
+    "signs": [
+      "Vomiting, diarrhea, increased thirst",
+      "Restlessness, panting, a racing or irregular heartbeat",
+      "Muscle tremors",
+      "Seizures (severe cases)"
+    ],
+    "signsTiming": "Signs usually show within 6 to 12 hours and can last a couple of days. Do not wait for them to appear: early treatment works best.",
+    "faqTitle": "Common questions",
+    "faq": [
+      {
+        "q": "How much chocolate is toxic to a dog?",
+        "a": "It depends on the dog's weight and the type of chocolate. Darker chocolate is far more dangerous: baking chocolate and cocoa powder contain many times more theobromine than milk chocolate. As a rough guide, problems can start around 20 mg of theobromine per kg of body weight, so a small dog can be affected by an amount a large dog would shrug off. Use the calculator above with your dog's weight for an estimate."
+      },
+      {
+        "q": "What are the symptoms of chocolate poisoning in dogs?",
+        "a": "Early signs are vomiting, diarrhea, restlessness and increased thirst. As the dose rises you may see a racing heart, panting, tremors, and in severe cases seizures. Signs usually appear within 6 to 12 hours and can last for days because dogs clear theobromine slowly."
+      },
+      {
+        "q": "How long after eating chocolate will a dog show symptoms?",
+        "a": "Usually within 6 to 12 hours, though it can be sooner with a large dose. Do not wait for symptoms to appear before acting: treatment is most effective when started early, ideally before signs develop."
+      },
+      {
+        "q": "What should I do if my dog ate chocolate?",
+        "a": "Note the type of chocolate, roughly how much, and when. Estimate the risk with the calculator, then call your vet or a poison hotline. Do not try to make your dog vomit unless a vet tells you to. Keep the wrapper: raisins, macadamia nuts and xylitol are sometimes in the same product and are also toxic."
+      },
+      {
+        "q": "Can a dog die from eating chocolate?",
+        "a": "Yes, in severe cases, particularly with dark or baking chocolate and small dogs, chocolate poisoning can be fatal through heart rhythm disturbances or seizures. Most dogs recover well when treated promptly, which is why acting early matters so much."
+      }
+    ],
+    "related": "Sources: ASPCA Animal Poison Control, Merck Veterinary Manual, Pet Poison Helpline. Related: {chocolate} and {foods}.",
+    "relatedChocolate": "is chocolate safe for pets?",
+    "relatedFoods": "other foods dogs and cats should avoid"
+  },
+  "petAge": {
+    "speciesLabel": "Pet species",
+    "dog": "Dog",
+    "cat": "Cat",
+    "size": "Size",
+    "sizes": {
+      "small": {
+        "label": "Small",
+        "hint": "under 20 lb"
+      },
+      "medium": {
+        "label": "Medium",
+        "hint": "20-50 lb"
+      },
+      "large": {
+        "label": "Large",
+        "hint": "50-90 lb"
+      },
+      "giant": {
+        "label": "Giant",
+        "hint": "over 90 lb"
+      }
+    },
+    "years": "Years",
+    "months": "Months",
+    "humanYears": "human years",
+    "lifeStage": "Life stage:",
+    "stages": {
+      "puppy": "Puppy",
+      "kitten": "Kitten",
+      "adult": "Adult",
+      "mature": "Mature adult",
+      "senior": "Senior",
+      "geriatric": "Geriatric"
+    },
+    "age": {
+      "aboutOneMonth": "about 1 month",
+      "months": "{n} months",
+      "year": "{n} year",
+      "yearsPlural": "{n} years",
+      "month": "{n} month",
+      "yearsAndMonths": "{years}, {months}"
+    }
+  },
+  "petAgeTool": {
+    "metaTitle": "Pet age calculator: dog and cat years to human years",
+    "metaDescription": "Convert your dog's or cat's age to human years with a size-adjusted veterinary formula, and see their life stage from puppy or kitten to senior.",
+    "title": "Pet age calculator",
+    "lead": "The old rule of one dog year equals seven human years is off: pets mature fast early, then age at a steadier pace that depends on size. This calculator uses the standard veterinary approximation.",
+    "howTitle": "How it works",
+    "how": "The first year of a dog's or cat's life is roughly equivalent to 15 human years and the second adds about 9 more. After that, each year counts for about 4 human years in cats and small dogs, up to about 6 in giant breeds, which is why big dogs reach their senior years sooner. It is an estimate for healthy pets, not a diagnosis.",
+    "track": "Want to track this automatically? {link} with a birthday and we will keep their age up to date.",
+    "trackLink": "Save your pet"
+  },
+  "myPets": {
+    "emptyTitle": "No pets saved yet.",
+    "emptyText": "Add your companion and we will show their age and life stage, and prefill the vaccine timeline. Profiles are stored only in this browser.",
+    "old": "{age} old",
+    "human": "about {n} in human years ({stage})",
+    "edit": "Edit",
+    "remove": "Remove",
+    "toolsHint": "Your first saved dog or cat with a birthday also prefills the {vaccines}.",
+    "vaccinesLink": "vaccine timeline",
+    "editTitle": "Edit {name}",
+    "addTitle": "Add a pet",
+    "name": "Name",
+    "namePlaceholder": "Buddy",
+    "defaultName": "My pet",
+    "type": "Type",
+    "birthday": "Birthday",
+    "birthdayHint": "(optional, for age tracking)",
+    "size": "Size",
+    "save": "Save changes",
+    "add": "Add pet",
+    "cancel": "Cancel",
+    "types": {
+      "dog": "Dogs",
+      "cat": "Cats",
+      "bird": "Birds",
+      "fish": "Fish",
+      "small": "Small Pets",
+      "reptile": "Reptiles"
+    }
+  },
+  "myPetsPage": {
+    "metaTitle": "My pets",
+    "metaDescription": "Save your pets' profiles: name, species and birthday. See their age in human years and their life stage, stored only in your browser.",
+    "title": "My pets",
+    "lead": "Profiles live only in this browser: no account, no sign-up. Add a birthday and we will keep track of their age and life stage."
+  },
+  "portions": {
+    "weight": "Weight",
+    "lifeStage": "Life stage & activity",
+    "kcalPerCup": "Food calories per cup",
+    "kcalPerKg": "Food calories per kg",
+    "optional": "(optional, from the bag)",
+    "cupPlaceholder": "e.g. 380",
+    "kgPlaceholder": "e.g. 3800",
+    "cupHint": "Printed on the bag as kcal/cup, often near the feeding table.",
+    "kgHint": "Printed on the bag as kcal/kg (metabolizable energy).",
+    "kcalPerDay": "kcal per day",
+    "cupsResult": "About {amount} of your food per day, split across meals.",
+    "cups": "{n} cups",
+    "grams": "{n} g",
+    "factors": {
+      "dog": {
+        "neutered": "Neutered adult",
+        "intact": "Intact adult",
+        "inactive": "Less active / prone to weight gain",
+        "loss": "Weight loss plan",
+        "active": "Very active / working",
+        "puppy-young": "Puppy under 4 months",
+        "puppy": "Puppy 4-12 months"
+      },
+      "cat": {
+        "neutered": "Neutered adult",
+        "intact": "Intact adult",
+        "inactive": "Indoor / prone to weight gain",
+        "loss": "Weight loss plan",
+        "kitten": "Kitten"
+      }
+    }
+  },
+  "portionsTool": {
+    "metaTitle": "Dog and cat food portion calculator",
+    "metaDescription": "How much should my dog or cat eat per day? Calculate daily calories with the standard veterinary formula (RER x life stage) and convert to cups of your food.",
+    "title": "How much should your pet eat?",
+    "lead": "A starting point using the standard veterinary formula, not the generous numbers on the food bag. Adjust from here based on body condition, and let your vet run any weight-loss plan.",
+    "howTitle": "How this works",
+    "how1": "The calculation starts with resting energy requirement, RER = 70 x (weight in kg)^0.75, which is what a pet burns doing nothing. That gets multiplied by a life-stage factor: a neutered adult dog needs about 1.6x RER, a growing puppy up to 3x, a cat on a diet as little as 0.8x. Food bags tend to recommend more than this: they are written for the most active pets (and for selling food).",
+    "how2": "Treats count too: keep them under 10% of daily calories. The honest check is body condition, not the bowl: you should feel ribs easily but not see them, and see a waist from above. Your vet can show you in thirty seconds."
+  },
+  "vaccines": {
+    "yourPets": "Your pets",
+    "species": "Species",
+    "birthday": "Birthday",
+    "empty": "Enter a birthday to see the personalized schedule, or {link} and it fills in automatically.",
+    "emptyLink": "save a pet",
+    "from": "from {date}",
+    "likelyDone": " · likely done",
+    "dueNow": " · due now",
+    "events": {
+      "dog": {
+        "first": {
+          "title": "First puppy visit",
+          "items": ["DHPP #1 (distemper, hepatitis, parainfluenza, parvo)"],
+          "note": "Also the deworming and general health check visit."
+        },
+        "second": {
+          "title": "Second round",
+          "items": [
+            "DHPP #2",
+            "Leptospirosis (often recommended)",
+            "Bordetella (if daycare or boarding)"
+          ]
+        },
+        "third": {
+          "title": "Third round + rabies",
+          "items": ["DHPP #3", "Rabies (required by law)", "Leptospirosis booster"],
+          "note": "Full protection arrives about two weeks after this visit."
+        },
+        "year": {
+          "title": "One-year boosters",
+          "items": ["DHPP booster", "Rabies booster", "Lepto / Bordetella as advised"]
+        },
+        "adult": {
+          "title": "Adult boosters",
+          "items": ["DHPP every 3 years", "Rabies every 1-3 years per state law"],
+          "note": "Your vet may adjust with titers or local requirements."
+        }
+      },
+      "cat": {
+        "first": {
+          "title": "First kitten visit",
+          "items": ["FVRCP #1 (rhinotracheitis, calicivirus, panleukopenia)"],
+          "note": "Also the deworming and general health check visit."
+        },
+        "second": {
+          "title": "Second round",
+          "items": ["FVRCP #2", "FeLV (recommended for all kittens)"]
+        },
+        "third": {
+          "title": "Third round + rabies",
+          "items": ["FVRCP #3", "Rabies (required in most states)", "FeLV booster"]
+        },
+        "year": {
+          "title": "One-year boosters",
+          "items": ["FVRCP booster", "Rabies booster", "FeLV for outdoor cats"]
+        },
+        "adult": {
+          "title": "Adult boosters",
+          "items": ["FVRCP every 3 years", "Rabies every 1-3 years per state law"],
+          "note": "Indoor-only cats still need core vaccines."
+        }
+      }
+    }
+  },
+  "vaccinesTool": {
+    "metaTitle": "Puppy and kitten vaccine schedule, personalized",
+    "metaDescription": "What shots does my puppy or kitten need, and when? Enter a birthday to see a personalized vaccine timeline based on the standard AAHA/AAFP schedules: DHPP, FVRCP, rabies and more.",
+    "title": "Vaccine timeline",
+    "lead": "Enter your pet's birthday and see the typical vaccination schedule mapped to real dates. Based on the standard AAHA and AAFP guidelines; your vet tailors the details and state law sets rabies timing.",
+    "shortTitle": "The short version",
+    "short1": "Puppies and kittens get a series of three core vaccine rounds between roughly 6 and 16 weeks (DHPP for dogs, FVRCP for cats), because the immunity they drink in with mother's milk fades on its own schedule and the series covers the gap. Rabies arrives around 14-16 weeks and is required by law. Boosters land at one year, then settle into an every-1-to-3-year rhythm for adult life.",
+    "short2": "Non-core vaccines (bordetella, leptospirosis, Lyme, FeLV for outdoor cats) depend on lifestyle: daycare, hiking, region. That conversation belongs to your vet, who knows what is actually circulating locally."
+  },
+  "guides": {
+    "metaTitle": "Pet guides & tools",
+    "metaDescription": "Free pet care tools and answers: food and plant safety for dogs and cats, chocolate toxicity and portion calculators, vaccine timelines, new-pet checklists and pet profiles.",
+    "title": "Guides & tools",
+    "breadcrumb": "Guides",
+    "lead": "Quick answers to the questions every pet owner googles at some point, written to stay true and checked against veterinary sources.",
+    "items": {
+      "foods": {
+        "title": "Can my pet eat that?",
+        "text": "Food-by-food safety verdicts for dogs and cats, checked against veterinary sources."
+      },
+      "plants": {
+        "title": "Toxic plants lookup",
+        "text": "Houseplants and garden plants rated for dogs and cats, with pet-safe picks."
+      },
+      "chocolate": {
+        "title": "Chocolate toxicity calculator",
+        "text": "Dog ate chocolate? Estimate the risk from weight, type and amount, with next steps."
+      },
+      "petAge": {
+        "title": "Pet age calculator",
+        "text": "Convert dog and cat years to human years, adjusted for size, with life stages."
+      },
+      "portions": {
+        "title": "Food portion calculator",
+        "text": "Daily calories from the standard veterinary formula, converted to cups of your food."
+      },
+      "vaccines": {
+        "title": "Vaccine timeline",
+        "text": "Enter a birthday and see the puppy or kitten shot schedule mapped to real dates."
+      },
+      "puppy": {
+        "title": "New puppy checklist",
+        "text": "Gear, first week, vaccines and socialization, with progress saved in your browser."
+      },
+      "kitten": {
+        "title": "New kitten checklist",
+        "text": "Litter setup, first vet visit and play routines, with progress saved in your browser."
+      },
+      "gear": {
+        "title": "Gear picks",
+        "text": "What to get for a new dog or cat, from crates to bowls, with the reason each pick earns its place."
+      },
+      "myPets": {
+        "title": "My pets",
+        "text": "Save your companions in this browser: track their age and personalize the tools."
+      }
+    }
+  },
+  "checklist": {
+    "progressLabel": "Checklist progress",
+    "progress": "{done} of {total} done"
+  },
+  "checklistPages": {
+    "notFound": "Checklist not found",
+    "puppy": {
+      "metaTitle": "New puppy checklist: gear, first week, first months",
+      "metaDescription": "An interactive new puppy checklist: what to buy before they come home, the first vet visit, vaccines, socialization windows and training. Progress saves in your browser.",
+      "breadcrumb": "New puppy checklist",
+      "gearCallout": "Working through the gear? See our puppy essentials picks, with the reason behind each one."
+    },
+    "kitten": {
+      "metaTitle": "New kitten checklist: gear, first week, first months",
+      "metaDescription": "An interactive new kitten checklist: litter box setup, what to buy, the first vet visit, vaccines and play routines. Progress saves in your browser.",
+      "breadcrumb": "New kitten checklist",
+      "gearCallout": "Working through the gear? See our kitten essentials picks, with the reason behind each one."
+    }
+  },
+  "gear": {
+    "metaTitle": "Pet gear picks: what to get and why",
+    "metaDescription": "A plain-English list of the gear worth owning for a new dog or cat, from crates and carriers to bowls and home-safety basics, with the reason each one earns its place.",
+    "title": "Gear picks",
+    "lead": "The gear we would actually get for a new dog or cat, grouped by need. Each pick is here for a reason, not a brand deal: we tell you what to look for and why it matters, so you can buy well wherever you shop.",
+    "picks": "{n} picks",
+    "hubNote": "This is a reference list, not a store. Nothing here is a paid link. As we vet specific products, we will add where to buy them.",
+    "categoryNotFound": "Gear category not found",
+    "categoryTitle": "{title}: what to get and why",
+    "categoryNote": "These are category picks, not brand endorsements. Nothing here is a paid link. As we vet specific products we will add where to buy them, and mark any paid links clearly.",
+    "more": "More gear",
+    "species": {
+      "dog": "Dogs",
+      "cat": "Cats",
+      "both": "Dogs & cats"
+    },
+    "merchants": {
+      "chewy": "Chewy",
+      "amazon": "Amazon"
+    }
+  },
+  "about": {
+    "metaTitle": "About PawCompass",
+    "metaDescription": "PawCompass gives pet owners straight answers and simple tools: food safety checks, age calculators, and pet profiles, all checked against veterinary sources.",
+    "title": "About PawCompass",
+    "intro": "PawCompass answers the questions every pet owner googles at some point, usually while holding something their dog just tried to eat. Is this food safe? How old is my cat, really? What does this symptom mean? The internet answers these with ten paragraphs of filler before getting to the point. We answer them straight.",
+    "howTitle": "How we work",
+    "how1": "Every safety verdict on this site is checked against real veterinary sources: the ASPCA Animal Poison Control guidance, the Merck Veterinary Manual, and Pet Poison Helpline. Where the evidence is thin, we choose the stricter rating on purpose. And because this is educational content, not veterinary advice, every page says so and points you to your vet and the poison hotlines when it matters.",
+    "how2": "Your pet profiles stay in your browser: no account, no sign-up, no data we could ever lose or leak.",
+    "photoAlt": "Our beloved cat: Meevee",
+    "startedTitle": "Where it started",
+    "started": "PawCompass began with a kitten named Meevee and the frustration of finding trustworthy pet information online. It has grown into a small set of tools we wished existed: quick to use, honest about what they know, and free.",
+    "ctaFoods": "Can my pet eat that?",
+    "ctaAge": "Pet age calculator",
+    "ctaPets": "My pets"
+  },
+  "notFound": {
+    "metaTitle": "Page not found",
+    "eyebrow": "Error 404",
+    "title": "This page ran off the leash",
+    "lead": "We sniffed around every food bowl and could not find the page you were after. It may have moved, changed its name, or never existed.",
+    "home": "Back to home",
+    "food": "Check a food",
+    "hint": "Curious how old your pet really is? Try the {link}.",
+    "hintLink": "age calculator",
+    "caption": "This is {name}, who {note}.",
+    "pets": {
+      "biscuit": "checked every couch cushion",
+      "miso": "brought backup, still nothing",
+      "rufus": "dressed for the search party",
+      "meevee": "is not impressed by this page"
+    }
+  },
+  "legal": {
+    "englishOnly": ""
+  }
+}

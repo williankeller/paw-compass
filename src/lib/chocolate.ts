@@ -4,57 +4,32 @@
 // methylxanthine doses: mild signs from ~20 mg/kg, cardiac signs from
 // ~40 mg/kg, seizures from ~60 mg/kg.
 
+export type ChocolateSlug = "white" | "milk" | "dark" | "baking" | "cocoa";
+
 export type ChocolateType = {
-  slug: string;
-  label: string;
+  slug: ChocolateSlug;
   /** mg theobromine per ounce, conservative high end. */
   mgPerOz: number;
 };
 
+// Labels live in content/ui/<locale>.json under chocolate.types.
 export const CHOCOLATE_TYPES: ChocolateType[] = [
-  { slug: "white", label: "White chocolate", mgPerOz: 0.25 },
-  { slug: "milk", label: "Milk chocolate", mgPerOz: 60 },
-  { slug: "dark", label: "Dark / semi-sweet chocolate", mgPerOz: 150 },
-  { slug: "baking", label: "Baking (unsweetened) chocolate", mgPerOz: 400 },
-  { slug: "cocoa", label: "Cocoa powder", mgPerOz: 800 },
+  { slug: "white", mgPerOz: 0.25 },
+  { slug: "milk", mgPerOz: 60 },
+  { slug: "dark", mgPerOz: 150 },
+  { slug: "baking", mgPerOz: 400 },
+  { slug: "cocoa", mgPerOz: 800 },
 ];
 
 export type RiskLevel = "minimal" | "mild" | "moderate" | "high" | "emergency";
 
-export const RISK_INFO: Record<
-  RiskLevel,
-  { label: string; tone: "safe" | "caution" | "danger"; advice: string }
-> = {
-  minimal: {
-    label: "Below the usual symptom threshold",
-    tone: "safe",
-    advice:
-      "This dose is below the level that typically causes signs. Watch your dog for the next 12 hours and call your vet if you see vomiting, restlessness, or anything unusual, or if the real amount could be higher than you entered.",
-  },
-  mild: {
-    label: "Mild risk",
-    tone: "caution",
-    advice:
-      "Stomach upset and restlessness are possible at this dose. Call your vet or a poison hotline to be safe: they can tell you whether to watch at home or come in.",
-  },
-  moderate: {
-    label: "Moderate risk",
-    tone: "caution",
-    advice:
-      "Signs are likely at this dose: vomiting, agitation, a racing heart. Call your vet or a poison hotline now: early treatment makes a real difference.",
-  },
-  high: {
-    label: "High risk",
-    tone: "danger",
-    advice:
-      "This is a dangerous dose with a real risk of heart rhythm problems. Contact your vet or an emergency clinic immediately: do not wait for symptoms.",
-  },
-  emergency: {
-    label: "Emergency",
-    tone: "danger",
-    advice:
-      "This dose can cause seizures and can be life-threatening. Go to a veterinary emergency clinic now and call a poison hotline on the way.",
-  },
+// Labels and advice live in content/ui/<locale>.json under chocolate.risk.
+export const RISK_TONE: Record<RiskLevel, "safe" | "caution" | "danger"> = {
+  minimal: "safe",
+  mild: "caution",
+  moderate: "caution",
+  high: "danger",
+  emergency: "danger",
 };
 
 /** Theobromine dose in mg/kg for a dog of `weightKg` eating `ounces` of the given type. */

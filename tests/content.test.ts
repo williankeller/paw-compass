@@ -44,7 +44,7 @@ function routeExists(href: string): boolean {
     return fs.existsSync(path.join(CONTENT_DIR, dynamic[section], slug));
   }
   return fs.existsSync(
-    path.join(process.cwd(), "src/app", ...href.split("/").filter(Boolean), "page.tsx"),
+    path.join(process.cwd(), "src/app/[lang]", ...href.split("/").filter(Boolean), "page.tsx"),
   );
 }
 
@@ -117,7 +117,17 @@ describe("links", () => {
 // does not contain them either.
 const DASHES = new RegExp(`[${String.fromCharCode(0x2013, 0x2014)}]`);
 
+// UTF-8 text decoded as Windows-1252 ("são" saved as "sÃ£o").
+const MOJIBAKE = /[\u00c2\u00c3][\u0080-\u00bf\u2018-\u203a\u0152-\u0178]|\u00e2\u20ac/;
+
 describe("house style", () => {
+  it("content has no broken encoding (mojibake)", () => {
+    const offenders = allJsonFiles(CONTENT_DIR).filter((f) =>
+      MOJIBAKE.test(fs.readFileSync(f, "utf8")),
+    );
+    expect(offenders.map((f) => path.relative(CONTENT_DIR, f))).toEqual([]);
+  });
+
   it("content has no em or en dashes", () => {
     const offenders = allJsonFiles(CONTENT_DIR).filter((f) =>
       DASHES.test(fs.readFileSync(f, "utf8")),

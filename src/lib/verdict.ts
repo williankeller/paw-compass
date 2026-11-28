@@ -3,12 +3,6 @@
 
 export type Verdict = "safe" | "caution" | "danger";
 
-export const VERDICT_LABEL: Record<Verdict, string> = {
-  safe: "Generally safe",
-  caution: "Use caution",
-  danger: "Dangerous",
-};
-
 /** Sort rank: dangers first, then cautions, then safe. */
 export const VERDICT_RANK: Record<Verdict, number> = {
   danger: 0,

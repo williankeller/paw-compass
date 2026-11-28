@@ -1,4 +1,6 @@
 import { describe, expect, it } from "vitest";
+import en from "../../content/ui/en.json";
+import ptBR from "../../content/ui/pt-BR.json";
 import {
   ageYearsFromBirthdate,
   catLifeStage,
@@ -80,6 +82,15 @@ describe("formatPetAge", () => {
     [2.25, "2 years, 3 months"],
     [3 + 1 / 12 + 0.001, "3 years, 1 month"],
   ])("%d years reads as %s", (years, label) => {
-    expect(formatPetAge(years)).toBe(label);
+    expect(formatPetAge(years, en.petAge.age)).toBe(label);
+  });
+
+  it.each([
+    [0.5, "6 meses"],
+    [1, "1 ano"],
+    [2.25, "2 anos e 3 meses"],
+    [3 + 1 / 12 + 0.001, "3 anos e 1 mês"],
+  ])("%d years reads as %s in Portuguese", (years, label) => {
+    expect(formatPetAge(years, ptBR.petAge.age)).toBe(label);
   });
 });

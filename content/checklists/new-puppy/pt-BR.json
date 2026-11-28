@@ -1,0 +1,86 @@
+{
+  "title": "Checklist do filhote de cachorro",
+  "intro": "Tudo o que deve estar pronto antes de o filhote chegar, e o que resolver nas primeiras semanas. Marque os itens conforme avança: o progresso fica salvo neste navegador.",
+  "sections": {
+    "before-home": "Antes de ele chegar em casa",
+    "first-week": "Primeira semana",
+    "first-months": "Primeiros meses"
+  },
+  "items": {
+    "crate": {
+      "label": "Caixa de transporte ou canil, no tamanho do peso adulto e com divisória",
+      "note": "O canil é uma toca, não um castigo. Com uma divisória, o mesmo canil serve do filhote ao adulto."
+    },
+    "bed": {
+      "label": "Caminha e mantas laváveis"
+    },
+    "bowls": {
+      "label": "Comedouro e bebedouro",
+      "note": "Os de inox ou cerâmica são os mais fáceis de limpar."
+    },
+    "food": {
+      "label": "A mesma ração que o criador ou o abrigo dava",
+      "note": "Mantenha a mesma ração nas primeiras semanas; depois, se quiser trocar, faça a transição aos poucos."
+    },
+    "collar-tag": {
+      "label": "Coleira com plaquinha de identificação, guia e peitoral"
+    },
+    "puppy-proof": {
+      "label": "Deixe a casa segura para o filhote",
+      "note": "Fios presos, sapatos guardados, lixo bem fechado, plantas verificadas (veja nosso guia de plantas) e produtos de limpeza trancados."
+    },
+    "gate": {
+      "label": "Portões de proteção ou um cercadinho para as áreas proibidas"
+    },
+    "toys": {
+      "label": "Mordedores de algumas texturas diferentes",
+      "note": "Um filhote trocando os dentes vai roer alguma coisa. Decida o quê."
+    },
+    "cleaner": {
+      "label": "Limpador enzimático para os acidentes",
+      "note": "Os produtos de limpeza comuns deixam marcas de cheiro que convidam o filhote a repetir no mesmo lugar."
+    },
+    "vet-visit": {
+      "label": "Marque a primeira consulta no veterinário (nos primeiros dias)",
+      "note": "Leve os registros do criador ou do abrigo. Veja nosso calendário de vacinas para saber qual vacina vem quando."
+    },
+    "routine": {
+      "label": "Defina a rotina diária: refeições, xixi e cocô, sono",
+      "note": "Filhotes com menos de 4 meses costumam precisar de 3 a 4 refeições por dia e de uma saída para fazer as necessidades depois de cada uma."
+    },
+    "name": {
+      "label": "Comece a ensinar o nome e faça sessões curtas de manuseio",
+      "note": "Toque com delicadeza nas patas, orelhas e boca desde já; isso compensa em toda futura visita ao veterinário e ao banho e tosa."
+    },
+    "alone": {
+      "label": "Treine curtos períodos sozinho desde o primeiro dia",
+      "note": "Minutos, não horas. Isso evita crises de ansiedade de separação mais tarde."
+    },
+    "microchip": {
+      "label": "Microchip (muitas vezes aplicado na primeira consulta) e o cadastro dele"
+    },
+    "vaccines": {
+      "label": "Complete o esquema de vacinas do filhote",
+      "note": "Normalmente três doses entre 6 e 16 semanas, mais a raiva. Acompanhe com nosso calendário de vacinas."
+    },
+    "social": {
+      "label": "Socialização: pessoas novas, sons, superfícies, cães tranquilos",
+      "note": "A janela ideal se fecha por volta de 14 a 16 semanas. Qualidade e calma valem mais que quantidade."
+    },
+    "training": {
+      "label": "Comece o adestramento básico ou uma aula para filhotes",
+      "note": "Senta, vem, o básico da guia. Sessões curtas e divertidas funcionam melhor."
+    },
+    "parasites": {
+      "label": "Defina com o veterinário a prevenção contra pulgas, carrapatos e dirofilariose (verme do coração)"
+    },
+    "spay-neuter": {
+      "label": "Converse com o veterinário sobre a melhor idade para a castração",
+      "note": "A idade ideal varia conforme a raça e o porte; não existe uma única resposta certa."
+    },
+    "insurance": {
+      "label": "Decida entre um plano de saúde pet ou uma reserva para o veterinário",
+      "note": "É mais fácil contratar enquanto ele é jovem, antes de existir qualquer \"doença preexistente\"."
+    }
+  }
+}

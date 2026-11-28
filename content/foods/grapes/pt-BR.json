@@ -1,0 +1,15 @@
+{
+  "name": "Uvas e passas",
+  "short": "Uvas",
+  "note": {
+    "dog": "Tóxicas. Mesmo algumas uvas ou passas podem causar insuficiência renal aguda em alguns cães.",
+    "cat": "Consideradas tóxicas. As evidências em gatos são mais escassas, então trate qualquer quantidade como emergência."
+  },
+  "symptoms": [
+    "Vômito",
+    "Letargia",
+    "Perda de apetite",
+    "Beber água ou urinar mais ou menos do que o normal"
+  ],
+  "detail": "Uvas, passas, passas brancas (sultanas) e groselhas secas (currants) podem causar insuficiência renal repentina em cães, e a sensibilidade varia de forma imprevisível entre os animais: alguns cães reagem a um punhado. O mecanismo tóxico (provavelmente o ácido tartárico) só foi identificado recentemente. Não existe quantidade segura estabelecida, então qualquer ingestão exige uma ligação para o veterinário."
+}

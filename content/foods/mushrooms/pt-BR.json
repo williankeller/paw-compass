@@ -1,0 +1,11 @@
+{
+  "name": "Cogumelos",
+  "note": {
+    "dog": "Cogumelos comuns de mercado são seguros. Cogumelos selvagens do quintal podem ser fatais: trate como emergência.",
+    "cat": "Os de mercado são seguros cozidos e sem tempero; cogumelos selvagens exigem ligação para um centro de intoxicação."
+  },
+  "symptoms": [
+    "Variedades selvagens: vômito, salivação excessiva, cambaleio, icterícia, convulsões"
+  ],
+  "detail": "Cogumelos-de-paris brancos, cremini e portobello comprados no mercado e lavados são seguros para cães e gatos quando cozidos sem tempero. O perigo está no quintal e nas trilhas: alguns cogumelos selvagens (principalmente as espécies de Amanita) causam insuficiência hepática, e identificá-los a partir de um pedaço mastigado não é confiável. Se o seu pet comeu um cogumelo selvagem desconhecido, ligue imediatamente para um centro de intoxicação e leve uma amostra."
+}

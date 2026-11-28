@@ -1,0 +1,27 @@
+{
+  "title": "Alimentação e comedouros",
+  "intro": "Comedouros, potes de armazenamento e acessórios de alimentação que duram e mantêm a comida segura, para cães e gatos.",
+  "picks": {
+    "steel-bowls": {
+      "name": "Comedouros de inox ou cerâmica",
+      "why": "São fáceis de limpar e não retêm cheiros nem bactérias como o plástico arranhado pode reter."
+    },
+    "airtight-storage": {
+      "name": "Pote hermético para ração",
+      "why": "Evita que os óleos da ração fiquem rançosos e mantém as pragas longe do saco."
+    },
+    "slow-feeder": {
+      "name": "Comedouro lento",
+      "why": "Faz o pet comilão comer mais devagar, o que reduz o vômito e a dilatação gástrica que comer rápido pode causar."
+    },
+    "measuring": {
+      "name": "Copo medidor ou balança de cozinha",
+      "why": "Porcionar pelo peso é melhor do que medir no olho. Combina com a nossa calculadora de porção de ração.",
+      "relatedLabel": "Calculadora de porção de ração"
+    },
+    "water-fountain": {
+      "name": "Fonte de água para pets",
+      "why": "Muitos gatos e alguns cães bebem mais água corrente, o que ajuda a prevenir problemas urinários."
+    }
+  }
+}

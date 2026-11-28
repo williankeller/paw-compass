@@ -1,0 +1,9 @@
+{
+  "name": "Maçãs",
+  "note": {
+    "dog": "Um petisco crocante e saudável. Retire o miolo e as sementes antes.",
+    "cat": "Seguras em pedaços pequenos, embora a maioria dos gatos não se interesse por frutas."
+  },
+  "symptoms": ["Só se o miolo for engolido: risco de engasgo ou obstrução"],
+  "detail": "A polpa da maçã é um bom petisco com pouca gordura para cães e é segura para gatos. Retire o miolo e as sementes: o miolo pode causar engasgo, e as sementes contêm traços de compostos cianogênicos que só importam em grandes quantidades mastigadas, mas não há motivo para incluí-las. Fatias ou cubinhos são o formato certo para servir."
+}

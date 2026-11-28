@@ -1,0 +1,9 @@
+{
+  "name": "Bananas",
+  "note": {
+    "dog": "Seguras com moderação. Têm muito açúcar, então limite a algumas rodelas.",
+    "cat": "Seguras, mas açucaradas e raramente interessantes para gatos."
+  },
+  "symptoms": ["Em excesso: fezes amolecidas ou ganho de peso"],
+  "detail": "A banana é um petisco ocasional seguro, e a textura macia facilita para pets mais velhos. Ela está entre as frutas mais açucaradas, então trate como doce: algumas rodelas, não uma banana inteira, e não dê a casca, que é difícil de digerir e pode causar mal-estar no estômago."
+}

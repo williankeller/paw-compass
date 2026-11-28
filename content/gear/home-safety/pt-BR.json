@@ -1,0 +1,27 @@
+{
+  "title": "Segurança em casa",
+  "intro": "Coisas simples que deixam a casa mais segura para um pet novo e curioso, antes que a curiosidade encontre problema.",
+  "picks": {
+    "enzymatic-cleaner": {
+      "name": "Limpador enzimático",
+      "why": "Os produtos de limpeza comuns deixam uma marca de cheiro que convida o próximo acidente no mesmo lugar."
+    },
+    "baby-gates": {
+      "name": "Portões de proteção ou um cercadinho",
+      "why": "Bloqueiam escadas e cômodos proibidos enquanto o pet novo aprende a conhecer a casa."
+    },
+    "cord-covers": {
+      "name": "Protetores de fios",
+      "why": "Um fio roído é risco de queimadura e choque para um filhote de cachorro ou de gato trocando os dentes."
+    },
+    "lidded-trash": {
+      "name": "Uma lixeira com tampa e bem travada",
+      "why": "É no lixo que começam muitas emergências com alimentos tóxicos. Veja nossa lista de segurança dos alimentos.",
+      "relatedLabel": "Lista de segurança dos alimentos"
+    },
+    "cabinet-locks": {
+      "name": "Travas infantis para armários baixos",
+      "why": "Mantêm produtos de limpeza e remédios atrás de uma trava que um focinho curioso não consegue abrir."
+    }
+  }
+}

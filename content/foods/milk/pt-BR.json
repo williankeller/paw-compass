@@ -1,0 +1,9 @@
+{
+  "name": "Leite",
+  "note": {
+    "dog": "Muitos cães adultos têm intolerância à lactose; espere problemas digestivos, não intoxicação.",
+    "cat": "A imagem do pires de leite é um mito: a maioria dos gatos adultos não consegue digerir a lactose."
+  },
+  "symptoms": ["Diarreia", "Gases", "Inchaço abdominal", "Vômito"],
+  "detail": "O leite não é tóxico para cães ou gatos, mas a maioria dos adultos das duas espécies perde a enzima que digere a lactose depois do desmame, então o leite costuma causar diarreia e mal-estar no estômago. Filhotes de gato precisam de substituto de leite para gatinhos, não de leite de vaca. Se quiser compartilhar, existem leites para pets sem lactose, mas água pura é tudo de que eles realmente precisam."
+}

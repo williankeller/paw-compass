@@ -2,12 +2,15 @@
 
 import { useEffect, useMemo, useState } from "react";
 import type { Checklist } from "@/lib/checklists";
+import { fmt } from "@/lib/i18n";
+import { useI18n } from "./I18nProvider";
 
 function storageKey(slug: string) {
   return `pawcompass:checklist:${slug}`;
 }
 
 export default function ChecklistView({ checklist }: { checklist: Checklist }) {
+  const { t } = useI18n();
   const [checked, setChecked] = useState<Set<string> | null>(null);
 
   useEffect(() => {
@@ -51,12 +54,10 @@ export default function ChecklistView({ checklist }: { checklist: Checklist }) {
         aria-valuenow={done}
         aria-valuemin={0}
         aria-valuemax={total}
-        aria-label="Checklist progress"
+        aria-label={t.checklist.progressLabel}
       >
         <div className="d-flex justify-content-between align-items-baseline mb-1">
-          <span className="fw-semibold">
-            {done} of {total} done
-          </span>
+          <span className="fw-semibold">{fmt(t.checklist.progress, { done, total })}</span>
           <span className="text-muted small">{pct}%</span>
         </div>
         <div className="checklist-progress__track">

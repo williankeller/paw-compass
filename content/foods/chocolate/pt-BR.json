@@ -1,0 +1,9 @@
+{
+  "name": "Chocolate",
+  "note": {
+    "dog": "Tóxico. Chocolate amargo e chocolate para culinária são os mais perigosos, mas nenhuma quantidade é segura.",
+    "cat": "Tóxico. Os gatos raramente procuram, mas é igualmente perigoso para eles."
+  },
+  "symptoms": ["Vômito", "Diarreia", "Coração acelerado", "Agitação", "Tremores", "Convulsões"],
+  "detail": "O chocolate contém teobromina e cafeína, que cães e gatos metabolizam muito mais devagar do que as pessoas. Quanto mais amargo o chocolate, maior a dose: chocolate para culinária e cacau em pó são os piores. Se o seu pet comeu chocolate, ligue para o veterinário informando o tipo e a quantidade ingerida; o tratamento é mais eficaz quando feito cedo."
+}

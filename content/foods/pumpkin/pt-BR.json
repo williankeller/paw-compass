@@ -1,0 +1,9 @@
+{
+  "name": "Abóbora",
+  "note": {
+    "dog": "Abóbora cozida e sem tempero é uma fonte de fibra recomendada por veterinários para problemas digestivos.",
+    "cat": "Segura; uma colherada de purê sem tempero pode ajudar com bolas de pelo e com as fezes."
+  },
+  "symptoms": ["Só com recheio de torta: mal-estar no estômago por especiarias e açúcar"],
+  "detail": "Abóbora cozida ou enlatada sem tempero (100% abóbora, não recheio de torta) é um dos poucos alimentos humanos que os veterinários recomendam ativamente: a fibra ajuda a regular tanto a diarreia quanto a prisão de ventre leve em cães e gatos. O recheio de torta de abóbora é a armadilha: tem açúcar e especiarias, às vezes com noz-moscada, que é tóxica em grande quantidade."
+}

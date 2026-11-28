@@ -1,0 +1,11 @@
+{
+  "name": "Tomates",
+  "note": {
+    "dog": "A polpa do tomate vermelho maduro não faz mal. Tomates verdes, caules e folhas contêm solanina.",
+    "cat": "A polpa madura em quantidades mínimas não tem problema; a planta em si é tóxica para gatos."
+  },
+  "symptoms": [
+    "Partes verdes: salivação excessiva, mal-estar no estômago, fraqueza, batimentos cardíacos lentos"
+  ],
+  "detail": "Uma fatia de tomate maduro é inofensiva para cães e gatos. O problema é o pé de tomate: caules, folhas e frutos verdes contêm solanina e tomatina, que causam problemas gastrointestinais e, em grande quantidade, sinais neurológicos. Aqui, cercar a horta importa mais do que regras sobre salada, e o molho de tomate geralmente traz cebola e alho junto."
+}

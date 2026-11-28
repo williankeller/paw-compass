@@ -1,0 +1,9 @@
+{
+  "name": "Teixo",
+  "note": {
+    "dog": "Um dos arbustos de jardim mais venenosos: morte cardíaca súbita é possível.",
+    "cat": "Igualmente letal para gatos."
+  },
+  "symptoms": ["Tremores", "Dificuldade para respirar", "Colapso", "Morte súbita"],
+  "detail": "O teixo contém alcaloides chamados taxinas, que podem parar o coração, e os sinais podem aparecer com uma rapidez assustadora. É uma cerca viva sempre-verde muito comum, e os galhos podados continuam tóxicos. Qualquer suspeita de ingestão exige ir a um pronto-socorro veterinário, imediatamente."
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Visco",
+  "note": {
+    "dog": "Pequenas mordidas: desconforto gastrointestinal. Grandes quantidades ou frutos: ligue para o veterinário.",
+    "cat": "O mesmo risco, conforme a quantidade, vale para gatos."
+  },
+  "symptoms": [
+    "Vômito",
+    "Diarreia",
+    "Frequência cardíaca e pressão baixas com grandes quantidades"
+  ],
+  "detail": "O visco americano costuma causar desconforto no estômago em exposições pequenas, mas ingestões maiores, principalmente dos frutos, podem afetar a frequência cardíaca e a pressão arterial. Pendure onde folhas e frutos que caírem não possam ser encontrados pelos pets. O visco europeu é mais tóxico do que o americano."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Ovos",
+  "note": {
+    "dog": "Ovos cozidos são um excelente petisco de proteína. Evite crus.",
+    "cat": "Ovos cozidos são seguros e nutritivos em pequenas porções."
+  },
+  "symptoms": [
+    "Ovos crus: risco de salmonela; claras cruas a longo prazo podem causar deficiência de biotina"
+  ],
+  "detail": "Ovos cozidos (mexidos sem nada, cozidos, sem manteiga ou tempero) são um petisco de proteína de alta qualidade para cães e gatos. Ofereça sempre cozidos: ovos crus trazem risco de salmonela para o pet e para a casa, e a clara crua contém avidina, que bloqueia a absorção de biotina se for dada com frequência."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Milho",
+  "note": {
+    "dog": "Os grãos de milho são seguros. Os sabugos causam obstruções intestinais perigosas todo verão.",
+    "cat": "Grãos cozidos e simples são seguros em pequenas quantidades."
+  },
+  "symptoms": [
+    "Sabugo: vômito, esforço para evacuar, barriga dolorida, falta de apetite (sinais de obstrução)"
+  ],
+  "detail": "Grãos de milho simples, fora do sabugo e sem manteiga, são um petisco seguro e um ingrediente comum em rações. O perigo é o sabugo: os cães adoram mastigar, o sabugo não se desfaz no intestino, e um pedaço engolido é uma das causas mais comuns de obstrução intestinal que exige cirurgia, principalmente depois de churrascos. Grãos sim, sabugo nunca."
+}

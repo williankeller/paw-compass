@@ -1,0 +1,9 @@
+{
+  "name": "Atum",
+  "note": {
+    "dog": "Um pedacinho de atum cozido ou em lata conservado em água, de vez em quando, não faz mal; não é comida para o dia a dia.",
+    "cat": "Os gatos adoram, mas atum com frequência traz risco de exposição ao mercúrio e de uma dieta desequilibrada."
+  },
+  "symptoms": ["Excesso a longo prazo: pelagem ruim, fixação no alimento, acúmulo de mercúrio"],
+  "detail": "O atum não é tóxico, e um pedacinho de atum conservado em água é um bom petisco ocasional. O problema é a frequência: o atum tem um teor relativamente alto de mercúrio, e gatos com dieta cheia de atum podem desenvolver desequilíbrios nutricionais e ficar tão viciados que recusam a comida adequada. Trate como um acompanhamento, não como uma refeição."
+}

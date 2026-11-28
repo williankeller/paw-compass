@@ -1,11 +1,11 @@
 "use client";
 
-import Link from "next/link";
 import { useEffect, useState } from "react";
+import Link from "@/components/LocaleLink";
+import { fmt } from "@/lib/i18n";
 import {
   type DogSize,
   DOG_SIZES,
-  LIFE_STAGE_LABEL,
   ageYearsFromBirthdate,
   catLifeStage,
   catToHumanYears,
@@ -15,10 +15,14 @@ import {
 } from "@/lib/pet-age";
 import { type PetProfile, readPets, writePets } from "@/lib/pet-profiles";
 import { PET_TYPES, petTypeBySlug } from "@/lib/pet-types";
+import { rich } from "@/lib/rich";
+import { useI18n } from "./I18nProvider";
 
 const EMPTY: PetProfile = { name: "", species: "dog" };
 
 export default function MyPets() {
+  const { t } = useI18n();
+  const m = t.myPets;
   const [pets, setPets] = useState<PetProfile[] | null>(null);
   const [draft, setDraft] = useState<PetProfile>(EMPTY);
   const [editing, setEditing] = useState<number | null>(null);
@@ -40,7 +44,7 @@ export default function MyPets() {
     e.preventDefault();
     if (pets === null) return;
     const clean: PetProfile = {
-      name: draft.name.trim() || "My pet",
+      name: draft.name.trim() || m.defaultName,
       species: draft.species,
       ...(draft.birthdate ? { birthdate: draft.birthdate } : {}),
       ...(draft.species === "dog" && draft.size ? { size: draft.size } : {}),
@@ -71,11 +75,8 @@ export default function MyPets() {
       <div className="col-12 col-lg-7">
         {pets.length === 0 ? (
           <div className="pets-empty">
-            <p className="fw-semibold mb-1">No pets saved yet.</p>
-            <p className="text-muted mb-0">
-              Add your companion and we will show their age, life stage, and tailor place searches
-              to them. Profiles are stored only in this browser.
-            </p>
+            <p className="fw-semibold mb-1">{m.emptyTitle}</p>
+            <p className="text-muted mb-0">{m.emptyText}</p>
           </div>
         ) : (
           <div className="d-flex flex-column gap-3">
@@ -87,10 +88,10 @@ export default function MyPets() {
               if (age != null) {
                 if (p.species === "dog") {
                   human = dogToHumanYears(age, (p.size as DogSize) ?? "medium");
-                  stage = LIFE_STAGE_LABEL[dogLifeStage(age, (p.size as DogSize) ?? "medium")];
+                  stage = t.petAge.stages[dogLifeStage(age, (p.size as DogSize) ?? "medium")];
                 } else if (p.species === "cat") {
                   human = catToHumanYears(age);
-                  stage = LIFE_STAGE_LABEL[catLifeStage(age)];
+                  stage = t.petAge.stages[catLifeStage(age)];
                 }
               }
               return (
@@ -101,13 +102,12 @@ export default function MyPets() {
                   <div className="pet-profile-card__body">
                     <strong>{p.name}</strong>
                     <span className="text-muted d-block small">
-                      {type?.name ?? p.species}
-                      {age != null && <> · {formatPetAge(age)} old</>}
+                      {type ? m.types[type.slug] : p.species}
+                      {age != null && (
+                        <> · {fmt(m.old, { age: formatPetAge(age, t.petAge.age) })}</>
+                      )}
                       {human != null && stage && (
-                        <>
-                          {" "}
-                          · about {Math.round(human)} in human years ({stage.toLowerCase()})
-                        </>
+                        <> · {fmt(m.human, { n: Math.round(human), stage: stage.toLowerCase() })}</>
                       )}
                     </span>
                   </div>
@@ -117,14 +117,14 @@ export default function MyPets() {
                       className="btn btn-sm btn-outline-purple"
                       onClick={() => startEdit(i)}
                     >
-                      Edit
+                      {m.edit}
                     </button>
                     <button
                       type="button"
                       className="btn btn-sm btn-outline-secondary"
                       onClick={() => remove(i)}
                     >
-                      Remove
+                      {m.remove}
                     </button>
                   </div>
                 </div>
@@ -133,33 +133,33 @@ export default function MyPets() {
           </div>
         )}
         <p className="text-muted small mt-3 mb-0">
-          Looking for places that welcome them?{" "}
-          <Link href="/pet-places">Browse pet-friendly places</Link>: your first saved pet already
-          personalizes search results.
+          {rich(m.toolsHint, {
+            vaccines: <Link href="/tools/vaccine-timeline">{m.vaccinesLink}</Link>,
+          })}
         </p>
       </div>
 
       <div className="col-12 col-lg-5">
         <form className="pet-form" onSubmit={submit}>
           <h2 className="h5 mb-3">
-            {editing !== null ? `Edit ${pets[editing]?.name}` : "Add a pet"}
+            {editing !== null ? fmt(m.editTitle, { name: pets[editing]?.name ?? "" }) : m.addTitle}
           </h2>
           <div className="mb-2">
             <label className="form-label" htmlFor="pet-name">
-              Name
+              {m.name}
             </label>
             <input
               id="pet-name"
               className="form-control"
               value={draft.name}
-              placeholder="Buddy"
+              placeholder={m.namePlaceholder}
               autoComplete="off"
               onChange={(e) => setDraft({ ...draft, name: e.target.value })}
             />
           </div>
           <div className="mb-2">
             <label className="form-label" htmlFor="pet-species">
-              Type
+              {m.type}
             </label>
             <select
               id="pet-species"
@@ -167,16 +167,16 @@ export default function MyPets() {
               value={draft.species}
               onChange={(e) => setDraft({ ...draft, species: e.target.value })}
             >
-              {PET_TYPES.map((t) => (
-                <option key={t.slug} value={t.slug}>
-                  {t.emoji} {t.name}
+              {PET_TYPES.map((pt) => (
+                <option key={pt.slug} value={pt.slug}>
+                  {pt.emoji} {m.types[pt.slug]}
                 </option>
               ))}
             </select>
           </div>
           <div className="mb-2">
             <label className="form-label" htmlFor="pet-birthdate">
-              Birthday <span className="text-muted">(optional, for age tracking)</span>
+              {m.birthday} <span className="text-muted">{m.birthdayHint}</span>
             </label>
             <input
               id="pet-birthdate"
@@ -190,7 +190,7 @@ export default function MyPets() {
           {draft.species === "dog" && (
             <div className="mb-3">
               <label className="form-label" htmlFor="pet-size">
-                Size
+                {m.size}
               </label>
               <select
                 id="pet-size"
@@ -199,8 +199,8 @@ export default function MyPets() {
                 onChange={(e) => setDraft({ ...draft, size: e.target.value as DogSize })}
               >
                 {DOG_SIZES.map((s) => (
-                  <option key={s.slug} value={s.slug}>
-                    {s.label} ({s.hint})
+                  <option key={s} value={s}>
+                    {t.petAge.sizes[s].label} ({t.petAge.sizes[s].hint})
                   </option>
                 ))}
               </select>
@@ -208,7 +208,7 @@ export default function MyPets() {
           )}
           <div className="d-flex gap-2 mt-3">
             <button type="submit" className="btn btn-purple">
-              {editing !== null ? "Save changes" : "Add pet"}
+              {editing !== null ? m.save : m.add}
             </button>
             {editing !== null && (
               <button
@@ -219,7 +219,7 @@ export default function MyPets() {
                   setDraft(EMPTY);
                 }}
               >
-                Cancel
+                {m.cancel}
               </button>
             )}
           </div>

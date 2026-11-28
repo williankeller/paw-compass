@@ -1,0 +1,12 @@
+{
+  "name": "Frango",
+  "note": {
+    "dog": "Frango simples, cozido e sem ossos é um petisco básico e a proteína da dieta leve.",
+    "cat": "Frango simples e cozido é um dos melhores alimentos humanos para compartilhar com um gato."
+  },
+  "symptoms": [
+    "Ossos cozidos: lascas, engasgo, lesão interna",
+    "Temperado ou frito: mal-estar no estômago"
+  ],
+  "detail": "Frango simples e cozido é seguro e realmente útil para as duas espécies: é a base da clássica dieta leve de frango com arroz. As duas regras: nada de ossos (ossos de aves cozidos lascam e podem perfurar o intestino) e nada de tempero (cebola e alho em pó são tóxicos, e pele frita ou muito salgada favorece a pancreatite)."
+}

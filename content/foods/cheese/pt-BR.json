@@ -1,0 +1,9 @@
+{
+  "name": "Queijo",
+  "note": {
+    "dog": "Pequenas quantidades não fazem mal à maioria dos cães, mas é gorduroso e muitos cães têm intolerância à lactose.",
+    "cat": "A maioria dos gatos adultos tem intolerância à lactose. No máximo, um cubinho de vez em quando."
+  },
+  "symptoms": ["Diarreia", "Gases", "Vômito", "Ganho de peso com o tempo"],
+  "detail": "O queijo não é tóxico, e queijos duros com pouca lactose, em pequenas quantidades, são um petisco de treino popular e um bom jeito de esconder comprimidos para cães. O problema é a quantidade: é calórico, salgado e gorduroso, e muitos pets digerem mal a lactose. Evite queijos azuis (o mofo pode produzir roquefortina C, que é tóxica para cães) e qualquer coisa misturada com cebola ou alho."
+}
