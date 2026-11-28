@@ -1,0 +1,12 @@
+{
+  "name": "Peanut butter",
+  "note": {
+    "dog": "Fine in moderation, but ONLY if it is xylitol-free. Check the label every time.",
+    "cat": "Not toxic but sticky, fatty and easy to choke on. Cats gain nothing from it."
+  },
+  "symptoms": [
+    "If it contains xylitol: weakness, collapse, seizures",
+    "Otherwise: stomach upset from excess fat"
+  ],
+  "detail": "Plain peanut butter is a beloved dog treat and pill vehicle, and in small amounts it is fine. The critical check is the ingredient list: a growing number of brands use xylitol, which is extremely toxic to dogs. It is also calorie-dense, so keep it to a lick, not a spoonful, especially for small or overweight pets."
+}

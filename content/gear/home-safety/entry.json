@@ -1,0 +1,71 @@
+{
+  "order": 4,
+  "icon": "bi-shield-plus",
+  "color": "primary",
+  "picks": [
+    {
+      "id": "enzymatic-cleaner",
+      "icon": "bi-droplet-half",
+      "species": "both",
+      "buy": [
+        {
+          "merchant": "chewy",
+          "url": "https://www.chewy.com/natures-miracle-dog-enzymatic-stain/dp/142845"
+        },
+        {
+          "merchant": "amazon",
+          "url": "https://www.amazon.com/Natures-Miracle-Remover-Control-Formula/dp/B071W6CQ7S"
+        }
+      ]
+    },
+    {
+      "id": "baby-gates",
+      "icon": "bi-sign-stop",
+      "species": "both",
+      "buy": [
+        {
+          "merchant": "chewy",
+          "url": "https://www.chewy.com/carlson-pet-products-extra-tall-walk/dp/54890"
+        },
+        {
+          "merchant": "amazon",
+          "url": "https://www.amazon.com/Carlson-Through-Pet-Extension-Pressure/dp/B074SR6C6S"
+        }
+      ]
+    },
+    {
+      "id": "cord-covers",
+      "icon": "bi-plug",
+      "species": "both",
+      "buy": [
+        {
+          "merchant": "amazon",
+          "url": "https://www.amazon.com/D-Line-Protector-Extension-Protect-Prevent/dp/B0078NU4C6"
+        }
+      ]
+    },
+    {
+      "id": "lidded-trash",
+      "icon": "bi-trash",
+      "species": "both",
+      "buy": [
+        {
+          "merchant": "amazon",
+          "url": "https://www.amazon.com/iTouchless-SoftStep-Recycling-Dent-Proof-Stainless/dp/B0FM5P3T2S"
+        }
+      ],
+      "relatedHref": "/foods"
+    },
+    {
+      "id": "cabinet-locks",
+      "icon": "bi-lock",
+      "species": "both",
+      "buy": [
+        {
+          "merchant": "amazon",
+          "url": "https://www.amazon.com/Drilling-Adjustable-Adhesive-Furniture-Appliances/dp/B017YJBSIW"
+        }
+      ]
+    }
+  ]
+}

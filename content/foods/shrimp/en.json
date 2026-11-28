@@ -1,0 +1,9 @@
+{
+  "name": "Shrimp",
+  "note": {
+    "dog": "Plain cooked shrimp in small amounts is fine; remove the shell and tail.",
+    "cat": "A cooked, unseasoned shrimp is a safe occasional treat."
+  },
+  "symptoms": ["Shells or tails: choking or GI irritation", "Raw: bacterial risk"],
+  "detail": "Cooked, peeled shrimp is safe in small amounts for both dogs and cats and cats famously love it. Serve it plain: garlic butter and fried coatings undo the treat. Shells and tails are choking hazards and can irritate the gut, and raw shellfish carries avoidable bacterial risk."
+}

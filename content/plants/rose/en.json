@@ -1,0 +1,9 @@
+{
+  "name": "Rose",
+  "note": {
+    "dog": "Petals and leaves are non-toxic; thorns are the only hazard.",
+    "cat": "Safe for cats, thorns aside."
+  },
+  "symptoms": ["Thorn injuries to mouth or paws"],
+  "detail": "True roses are non-toxic to pets: a stolen petal is a non-event. The thorns are the real risk, to mouths, paws, and enthusiastic diggers under the bush. Florist bouquets are fine, but check what else is in the arrangement, since lilies often share the vase."
+}

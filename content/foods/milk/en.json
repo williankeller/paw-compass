@@ -1,0 +1,9 @@
+{
+  "name": "Milk",
+  "note": {
+    "dog": "Many adult dogs are lactose intolerant; expect digestive upset, not poisoning.",
+    "cat": "The saucer-of-milk image is a myth: most adult cats cannot digest lactose."
+  },
+  "symptoms": ["Diarrhea", "Gas", "Bloating", "Vomiting"],
+  "detail": "Milk is not toxic to dogs or cats, but most adults of both species lose the enzyme that digests lactose after weaning, so milk commonly causes diarrhea and stomach upset. Kittens need kitten milk replacer, not cow's milk. If you want to share, lactose-free pet milks exist, but plain water is all they actually need."
+}

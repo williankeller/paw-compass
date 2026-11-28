@@ -1,0 +1,9 @@
+{
+  "name": "Tomatoes",
+  "note": {
+    "dog": "Ripe red tomato flesh is fine. Green tomatoes, stems and leaves contain solanine.",
+    "cat": "Ripe flesh in tiny amounts is OK; the plant itself is toxic to cats."
+  },
+  "symptoms": ["Green parts: drooling, stomach upset, weakness, slow heart rate"],
+  "detail": "A slice of ripe tomato is harmless to dogs and cats. The tomato plant is the problem: stems, leaves and unripe green fruit contain solanine and tomatine, which cause GI upset and, in quantity, neurological signs. Garden fences matter more than salad rules here, and tomato sauce usually brings onion and garlic along with it."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Chrysanthemum",
+  "aka": "Mums",
+  "note": {
+    "dog": "Natural pyrethrins: drooling, vomiting, wobbliness in quantity.",
+    "cat": "Cats are more sensitive to pyrethrins; keep mums away."
+  },
+  "symptoms": ["Drooling", "Vomiting", "Diarrhea", "Incoordination"],
+  "detail": "Mums contain natural pyrethrins, the same compound family used in insecticides, and cats in particular process them poorly. A few chewed petals usually mean drooling and an upset stomach; wobbliness earns a vet call. The fall porch display can live above nose height."
+}

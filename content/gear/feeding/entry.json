@@ -1,0 +1,75 @@
+{
+  "order": 3,
+  "icon": "bi-cup-hot",
+  "color": "orange",
+  "picks": [
+    {
+      "id": "steel-bowls",
+      "icon": "bi-cup",
+      "species": "both",
+      "buy": [
+        {
+          "merchant": "chewy",
+          "url": "https://www.chewy.com/frisco-non-skid-stainless-steel-bowl/dp/186603"
+        }
+      ]
+    },
+    {
+      "id": "airtight-storage",
+      "icon": "bi-archive",
+      "species": "both",
+      "buy": [
+        {
+          "merchant": "chewy",
+          "url": "https://www.chewy.com/iris-airtight-pet-food-storage/dp/133311"
+        },
+        {
+          "merchant": "amazon",
+          "url": "https://www.amazon.com/IRIS-USA-WeatherPro-Attachable-Translucent/dp/B00186RU26"
+        }
+      ]
+    },
+    {
+      "id": "slow-feeder",
+      "icon": "bi-hourglass-split",
+      "species": "both",
+      "buy": [
+        {
+          "merchant": "chewy",
+          "url": "https://www.chewy.com/outward-hound-fun-feeder-slow-feeder/dp/217253"
+        },
+        {
+          "merchant": "amazon",
+          "url": "https://www.amazon.com/Outward-Hound-Prevent-Digestion-Non-Slip/dp/B00FPKNRG4"
+        }
+      ]
+    },
+    {
+      "id": "measuring",
+      "icon": "bi-rulers",
+      "species": "both",
+      "buy": [
+        {
+          "merchant": "amazon",
+          "url": "https://www.amazon.com/Etekcity-Multifunction-Stainless-Batteries-Included/dp/B0113UZJE2"
+        }
+      ],
+      "relatedHref": "/tools/food-portion-calculator"
+    },
+    {
+      "id": "water-fountain",
+      "icon": "bi-droplet",
+      "species": "both",
+      "buy": [
+        {
+          "merchant": "chewy",
+          "url": "https://www.chewy.com/catit-flower-plastic-cat-fountain/dp/178052"
+        },
+        {
+          "merchant": "amazon",
+          "url": "https://www.amazon.com/Catit-Flower-Fountain-Triple-Action-Filter/dp/B0146QXOB0"
+        }
+      ]
+    }
+  ]
+}

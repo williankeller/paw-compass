@@ -1,0 +1,9 @@
+{
+  "name": "Eggs",
+  "note": {
+    "dog": "Cooked eggs are an excellent protein treat. Skip raw.",
+    "cat": "Cooked eggs are safe and nutritious in small portions."
+  },
+  "symptoms": ["Raw eggs: risk of salmonella; long-term raw whites can cause biotin deficiency"],
+  "detail": "Cooked eggs (scrambled plain, boiled, no butter or seasoning) are a high-quality protein treat for dogs and cats. Feed them cooked: raw eggs carry salmonella risk for the pet and the household, and raw egg whites contain avidin, which blocks biotin absorption if fed regularly."
+}

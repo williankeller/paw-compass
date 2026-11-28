@@ -1,0 +1,9 @@
+{
+  "name": "Amaryllis",
+  "note": {
+    "dog": "Holiday bulb with the same lycorine toxin as daffodils.",
+    "cat": "Toxic to cats for the same reason."
+  },
+  "symptoms": ["Vomiting", "Drooling", "Lethargy", "Tremors with larger amounts"],
+  "detail": "A staple holiday gift, amaryllis carries its toxins mostly in the bulb, exactly the part that sits exposed in decorative pots. The flowers and leaves are milder but still worth keeping away. If a pet chews the bulb, call your vet."
+}

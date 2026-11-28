@@ -1,0 +1,10 @@
+{
+  "name": "Autumn crocus",
+  "aka": "Meadow saffron, naked lady",
+  "note": {
+    "dog": "Contains colchicine: severe GI and organ damage.",
+    "cat": "The same severe toxicity applies to cats."
+  },
+  "symptoms": ["Severe vomiting", "Bloody diarrhea", "Weakness", "Organ damage days later"],
+  "detail": "The autumn crocus contains colchicine, which causes severe gastrointestinal signs followed by damage to the liver, kidneys, and bone marrow, sometimes days after ingestion. Spring crocuses are far less dangerous (GI upset only), so knowing which one you have matters. When unsure, treat it as the bad one."
+}

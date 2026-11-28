@@ -1,0 +1,10 @@
+{
+  "name": "Snake plant",
+  "aka": "Sansevieria, mother-in-law's tongue",
+  "note": {
+    "dog": "Saponins cause nausea and vomiting; rarely serious.",
+    "cat": "Mild GI upset for cats."
+  },
+  "symptoms": ["Nausea", "Vomiting", "Diarrhea"],
+  "detail": "The nearly indestructible snake plant contains saponins that cause mild gastrointestinal upset when chewed. The tough leaves discourage most pets after a bite or two. Watch and call if vomiting persists."
+}

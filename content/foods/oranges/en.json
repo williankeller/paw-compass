@@ -1,0 +1,9 @@
+{
+  "name": "Oranges",
+  "note": {
+    "dog": "A segment or two of peeled orange is fine; the peel and pith cause stomach upset.",
+    "cat": "Citrus oils are irritating to cats, and most cats hate citrus anyway."
+  },
+  "symptoms": ["Peel or excess: vomiting, diarrhea", "Cats with oils: drooling, stomach upset"],
+  "detail": "Peeled orange segments are safe for dogs in small amounts, though the sugar and acidity mean moderation. The peel, pith and seeds cause GI upset and the essential oils in citrus skin are particularly irritating to cats, who conveniently tend to avoid citrus on their own. Skip juice: it is just concentrated sugar."
+}

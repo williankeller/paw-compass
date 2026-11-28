@@ -1,0 +1,9 @@
+{
+  "name": "Hydrangea",
+  "note": {
+    "dog": "Cyanogenic compounds in theory; stomach upset in practice.",
+    "cat": "Same mild GI risk for cats."
+  },
+  "symptoms": ["Vomiting", "Diarrhea", "Lethargy"],
+  "detail": "Hydrangeas technically contain cyanogenic glycosides, but real-world cases almost always amount to vomiting and diarrhea from chewing leaves or flowers. Massive ingestion would be needed for worse. Watch, hydrate, and call if signs persist."
+}

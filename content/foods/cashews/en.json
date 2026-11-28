@@ -1,0 +1,9 @@
+{
+  "name": "Cashews",
+  "note": {
+    "dog": "A few plain unsalted cashews are OK for most dogs; fatty and easy to overdo.",
+    "cat": "Not toxic, but fatty and a choking risk. Not worth it."
+  },
+  "symptoms": ["Vomiting or diarrhea from excess fat", "Weight gain over time"],
+  "detail": "Cashews are one of the few nuts that are not toxic to dogs, and a couple of plain unsalted ones as a rare treat is fine. They are dense with fat and calories, so regular cashew sharing shows up on the scale, and salted or flavored mixes may sit next to raisins and macadamias, which are dangerous. For cats they are simply a fatty choking risk."
+}

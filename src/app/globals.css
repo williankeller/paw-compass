@@ -1,0 +1,14 @@
+/*
+ * Global site styling comes from the compiled Bootstrap bundle in
+ * /public/css/styles.css (linked in the root layout). Keep this file minimal so
+ * it doesn't fight those styles.
+ */
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Macadamia nuts",
+  "short": "Macadamias",
+  "note": {
+    "dog": "Toxic to dogs; even small amounts can cause weakness and tremors.",
+    "cat": "Not well documented in cats. Avoid: high fat alone can cause GI upset."
+  },
+  "symptoms": ["Hind-leg weakness", "Vomiting", "Tremors", "Fever", "Lethargy"],
+  "detail": "Macadamia nuts cause a distinctive syndrome in dogs: weakness (especially in the back legs), vomiting, tremors and fever, usually within 12 hours. The mechanism is unknown and sensitivity varies. Most dogs recover with supportive care, but any ingestion should be reported to your vet, and cookies or trail mix with macadamias often add chocolate on top."
+}

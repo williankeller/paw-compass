@@ -1,0 +1,12 @@
+{
+  "name": "Cherries",
+  "note": {
+    "dog": "The flesh is safe, but pits are a cyanide source and a blockage risk. Pitted only.",
+    "cat": "Pitted flesh in tiny amounts only; the plant and pits are toxic."
+  },
+  "symptoms": [
+    "Many chewed pits: red gums, labored breathing",
+    "Swallowed pits: blockage in small pets"
+  ],
+  "detail": "Cherry flesh is safe, but everything around it is not: pits, stems and leaves contain cyanogenic compounds, and pits are exactly the size that blocks a small intestine. A dog that raids a bowl of whole cherries deserves a vet call. If you share, share a pitted cherry or two, not a handful."
+}

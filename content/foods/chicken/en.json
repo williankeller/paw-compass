@@ -1,0 +1,12 @@
+{
+  "name": "Chicken",
+  "note": {
+    "dog": "Plain cooked, boneless chicken is a staple treat and bland-diet protein.",
+    "cat": "Plain cooked chicken is one of the best human foods to share with a cat."
+  },
+  "symptoms": [
+    "Cooked bones: splintering, choking, internal injury",
+    "Seasoned or fried: stomach upset"
+  ],
+  "detail": "Plain cooked chicken is safe and genuinely useful for both species: it anchors the classic chicken-and-rice bland diet. The two rules: no bones (cooked poultry bones splinter and can perforate the gut) and no seasoning (onion and garlic powder are toxic, and fried or heavily salted skin invites pancreatitis)."
+}

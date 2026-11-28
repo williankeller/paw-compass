@@ -1,0 +1,9 @@
+{
+  "name": "Corn",
+  "note": {
+    "dog": "Corn kernels are safe. Corn cobs cause dangerous intestinal blockages every summer.",
+    "cat": "Plain cooked kernels are safe in small amounts."
+  },
+  "symptoms": ["Cob: vomiting, straining, painful belly, no appetite (blockage signs)"],
+  "detail": "Plain corn kernels, off the cob and unbuttered, are a safe treat and a common pet-food ingredient. The cob is the hazard: dogs love to chew them, cobs do not break down in the gut, and a swallowed chunk is one of the most common causes of surgical intestinal blockage, especially after cookouts. Kernels yes, cob never."
+}

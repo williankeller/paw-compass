@@ -1,0 +1,9 @@
+{
+  "name": "Onions",
+  "note": {
+    "dog": "Toxic in all forms: raw, cooked, powdered, and in leftovers or baby food.",
+    "cat": "Toxic, and cats are even more sensitive than dogs."
+  },
+  "symptoms": ["Weakness", "Pale gums", "Fast breathing", "Dark urine", "Vomiting"],
+  "detail": "Onions (with the whole allium family: leeks, chives, shallots) damage red blood cells and can cause anemia days after ingestion. Onion powder in soups, broths and seasoning counts too, which is how most accidental exposures happen. Cats are especially sensitive; a small amount of onion-seasoned food can be enough to harm them."
+}

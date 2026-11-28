@@ -1,0 +1,15 @@
+{
+  "name": "Grapes & raisins",
+  "short": "Grapes",
+  "note": {
+    "dog": "Toxic. Even a few grapes or raisins can cause acute kidney failure in some dogs.",
+    "cat": "Assumed toxic. Evidence is thinner for cats, so treat any amount as an emergency."
+  },
+  "symptoms": [
+    "Vomiting",
+    "Lethargy",
+    "Loss of appetite",
+    "Drinking or urinating more or less than usual"
+  ],
+  "detail": "Grapes, raisins, sultanas and currants can cause sudden kidney failure in dogs, and sensitivity varies unpredictably between individual animals: some dogs react to a handful. The toxic mechanism (likely tartaric acid) was only recently identified. There is no established safe amount, so any ingestion warrants a call to your vet."
+}

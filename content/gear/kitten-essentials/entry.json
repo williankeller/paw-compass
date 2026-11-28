@@ -1,0 +1,71 @@
+{
+  "order": 2,
+  "icon": "bi-check2-circle",
+  "color": "pink",
+  "picks": [
+    {
+      "id": "litter-box-low",
+      "icon": "bi-box",
+      "species": "cat",
+      "buy": [
+        {
+          "merchant": "chewy",
+          "url": "https://www.chewy.com/van-ness-cat-litter-pan-blue/dp/55351"
+        }
+      ],
+      "relatedHref": "/guides/new-kitten-checklist"
+    },
+    {
+      "id": "carrier-hard",
+      "icon": "bi-briefcase",
+      "species": "cat",
+      "buy": [
+        {
+          "merchant": "chewy",
+          "url": "https://www.chewy.com/petmate-two-door-top-load-dog-cat/dp/53620"
+        },
+        {
+          "merchant": "amazon",
+          "url": "https://www.amazon.com/Petmate-Two-Door-Load-Kennel/dp/B0062JFGM0"
+        }
+      ]
+    },
+    {
+      "id": "scratchers",
+      "icon": "bi-columns-gap",
+      "species": "cat",
+      "buy": [
+        {
+          "merchant": "chewy",
+          "url": "https://www.chewy.com/smartcat-ultimate-32-in-sisal-cat/dp/49134"
+        },
+        {
+          "merchant": "amazon",
+          "url": "https://www.amazon.com/SmartCat-3832-Ultimate-Scratching-Post/dp/B000634MH8"
+        }
+      ]
+    },
+    {
+      "id": "wand-toys",
+      "icon": "bi-magic",
+      "species": "cat",
+      "buy": [
+        {
+          "merchant": "chewy",
+          "url": "https://www.chewy.com/frisco-bird-feathers-teaser-wand-cat/dp/187920"
+        }
+      ]
+    },
+    {
+      "id": "hideaway-bed",
+      "icon": "bi-moon",
+      "species": "cat",
+      "buy": [
+        {
+          "merchant": "chewy",
+          "url": "https://www.chewy.com/frisco-tent-covered-cat-dog-bed-sandy/dp/167083"
+        }
+      ]
+    }
+  ]
+}

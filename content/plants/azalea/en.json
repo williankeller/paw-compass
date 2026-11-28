@@ -1,0 +1,9 @@
+{
+  "name": "Azalea & rhododendron",
+  "note": {
+    "dog": "A few leaves can poison a dog: heart and nervous system effects.",
+    "cat": "Equally dangerous for cats."
+  },
+  "symptoms": ["Drooling", "Vomiting", "Weakness", "Slow or irregular heartbeat", "Collapse"],
+  "detail": "Azaleas and rhododendrons contain grayanotoxins, which disrupt the heart and nerves; eating even a small amount of leaves is enough to cause serious signs. Common in landscaping, so worth knowing what is in the yard. Any ingestion warrants an immediate vet call."
+}

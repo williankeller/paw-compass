@@ -1,0 +1,9 @@
+{
+  "name": "Cheese",
+  "note": {
+    "dog": "Small amounts are fine for most dogs, but it is fatty and many dogs are lactose intolerant.",
+    "cat": "Most adult cats are lactose intolerant. A tiny cube occasionally, at most."
+  },
+  "symptoms": ["Diarrhea", "Gas", "Vomiting", "Weight gain over time"],
+  "detail": "Cheese is not toxic, and low-lactose hard cheeses in small amounts are a popular training treat and pill-hider for dogs. The trouble is volume: it is calorie-dense, salty and fatty, and many pets digest lactose poorly. Skip blue cheeses (the mold can produce roquefortine C, which is toxic to dogs) and anything mixed with onion or garlic."
+}

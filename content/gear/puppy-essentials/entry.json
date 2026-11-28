@@ -1,0 +1,75 @@
+{
+  "order": 1,
+  "icon": "bi-check2-square",
+  "color": "purple",
+  "picks": [
+    {
+      "id": "crate-divider",
+      "icon": "bi-house-door",
+      "species": "dog",
+      "buy": [
+        {
+          "merchant": "chewy",
+          "url": "https://www.chewy.com/midwest-icrate-fold-carry-double-door/dp/45377"
+        },
+        {
+          "merchant": "amazon",
+          "url": "https://www.amazon.com/MidWest-Folding-Protecting-Leak-Proof-Intermediate/dp/B000QFT1R2"
+        }
+      ],
+      "relatedHref": "/guides/new-puppy-checklist"
+    },
+    {
+      "id": "no-pull-harness",
+      "icon": "bi-bounding-box",
+      "species": "dog",
+      "buy": [
+        {
+          "merchant": "chewy",
+          "url": "https://www.chewy.com/2-hounds-design-freedom-no-pull-nylon/dp/136936"
+        },
+        {
+          "merchant": "amazon",
+          "url": "https://www.amazon.com/Hounds-Design-Freedom-No-Pull-Training/dp/B005OPZY7K"
+        }
+      ]
+    },
+    {
+      "id": "chew-toys",
+      "icon": "bi-stars",
+      "species": "dog",
+      "buy": [
+        {
+          "merchant": "chewy",
+          "url": "https://www.chewy.com/kong-puppy-chew-dog-toy/dp/38489"
+        },
+        {
+          "merchant": "amazon",
+          "url": "https://www.amazon.com/KONG-Puppy-Kong-Small-Assorted/dp/B0002AR18C"
+        }
+      ]
+    },
+    {
+      "id": "washable-bed",
+      "icon": "bi-moon-stars",
+      "species": "dog",
+      "buy": [
+        {
+          "merchant": "chewy",
+          "url": "https://www.chewy.com/frisco-plush-orthopedic-pillowtop-dog/dp/171713"
+        }
+      ]
+    },
+    {
+      "id": "id-tag",
+      "icon": "bi-tag",
+      "species": "dog",
+      "buy": [
+        {
+          "merchant": "chewy",
+          "url": "https://www.chewy.com/gotags-adjustable-nameplate/dp/303212"
+        }
+      ]
+    }
+  ]
+}

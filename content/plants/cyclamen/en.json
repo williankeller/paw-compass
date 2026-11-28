@@ -1,0 +1,9 @@
+{
+  "name": "Cyclamen",
+  "note": {
+    "dog": "The tubers (roots) are the dangerous part; dogs dig them up.",
+    "cat": "Equally risky for cats that chew the plant."
+  },
+  "symptoms": ["Drooling", "Vomiting", "Diarrhea", "Abnormal heart rhythm with large amounts"],
+  "detail": "This popular winter houseplant concentrates its toxins in the tuber, and large ingestions can affect the heart. Leaf-chewing usually causes drooling and vomiting; a dug-up, eaten tuber is the emergency case. Keep it up high or skip it."
+}

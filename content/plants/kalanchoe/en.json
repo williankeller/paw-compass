@@ -1,0 +1,10 @@
+{
+  "name": "Kalanchoe",
+  "aka": "Mother of millions, devil's backbone",
+  "note": {
+    "dog": "Cardiac toxins plus GI upset. A common gift plant.",
+    "cat": "The same cardiac risk applies to cats."
+  },
+  "symptoms": ["Vomiting", "Diarrhea", "Drooling", "Abnormal heart rhythm in larger amounts"],
+  "detail": "Kalanchoe is a cheerful flowering succulent that contains bufadienolides, the same class of heart toxin as in oleander, just less concentrated. Small nibbles usually mean GI upset; larger amounts can affect the heart. Not worth keeping within reach."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Lavender",
+  "note": {
+    "dog": "The plant is mild; concentrated lavender oil is the real risk.",
+    "cat": "Cats are more sensitive, especially to the essential oil."
+  },
+  "symptoms": ["Nausea", "Vomiting", "Reduced appetite", "Oil exposure: drooling, wobbliness"],
+  "detail": "A few chewed lavender sprigs are a mild event, but concentrated lavender essential oil, in diffusers, sprays, or spilled bottles, is a different story, particularly for cats, who lack the liver enzymes to clear it. Keep oils sealed and diffuse in ventilated spaces cats can leave. Call if you see drooling or wobbliness after oil exposure."
+}

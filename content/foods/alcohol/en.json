@@ -1,0 +1,9 @@
+{
+  "name": "Alcohol",
+  "note": {
+    "dog": "Toxic. Pets are affected by far smaller amounts than people.",
+    "cat": "Toxic. Even a small lick of a strong drink is risky for a cat."
+  },
+  "symptoms": ["Stumbling", "Vomiting", "Slowed breathing", "Low body temperature", "Collapse"],
+  "detail": "Alcohol depresses the nervous system of dogs and cats at doses that seem trivially small to people, and their small body size gives them no buffer. Unbaked yeast dough is a hidden source: the yeast produces alcohol in the stomach. Keep drinks, desserts made with liquor, and rising dough out of reach."
+}

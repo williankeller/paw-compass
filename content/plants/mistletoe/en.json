@@ -1,0 +1,9 @@
+{
+  "name": "Mistletoe",
+  "note": {
+    "dog": "Small nibbles: GI upset. Large amounts or berries: call the vet.",
+    "cat": "The same graded risk applies to cats."
+  },
+  "symptoms": ["Vomiting", "Diarrhea", "Low heart rate and pressure with large amounts"],
+  "detail": "American mistletoe usually causes stomach upset in small exposures, but larger ingestions, especially of berries, can affect heart rate and blood pressure. Hang it where falling leaves and berries cannot be scavenged. European mistletoe is more toxic than the American kind."
+}

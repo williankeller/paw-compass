@@ -1,0 +1,27 @@
+{
+  "title": "Home safety",
+  "intro": "Simple things that make a home safer for a curious new pet, before the curiosity finds trouble.",
+  "picks": {
+    "enzymatic-cleaner": {
+      "name": "Enzymatic cleaner",
+      "why": "Ordinary cleaners leave an odor marker that invites the next accident in the same spot."
+    },
+    "baby-gates": {
+      "name": "Baby gates or a playpen",
+      "why": "Blocks stairs and off-limits rooms while a new pet learns the house."
+    },
+    "cord-covers": {
+      "name": "Cord covers",
+      "why": "A chewed cable is a burn and shock risk for a teething puppy or kitten."
+    },
+    "lidded-trash": {
+      "name": "A lidded, secured trash can",
+      "why": "The trash is where a lot of toxic-food emergencies start. See our food safety list.",
+      "relatedLabel": "Food safety list"
+    },
+    "cabinet-locks": {
+      "name": "Child locks for low cabinets",
+      "why": "Keeps cleaners and medicines behind a latch a curious nose cannot nudge open."
+    }
+  }
+}

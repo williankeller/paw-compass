@@ -1,0 +1,9 @@
+{
+  "name": "Tuna",
+  "note": {
+    "dog": "An occasional bite of cooked or canned-in-water tuna is fine; not a regular food.",
+    "cat": "Cats love it, but frequent tuna risks mercury exposure and an unbalanced diet."
+  },
+  "symptoms": ["Long-term excess: poor coat, appetite fixation, mercury accumulation"],
+  "detail": "Tuna is not toxic, and a bite of water-packed tuna is a fine occasional treat. The problem is frequency: tuna is relatively high in mercury, and cats fed tuna-heavy diets can develop nutritional imbalances and become addicted enough to refuse proper food. Treat it as a garnish, not a meal."
+}

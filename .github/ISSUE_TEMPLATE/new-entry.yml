@@ -1,0 +1,24 @@
+name: Suggest a food or plant
+description: Ask for a food or plant that is not covered yet.
+title: "[New entry] "
+labels: ["content"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type
+      options: [Food, Plant]
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      placeholder: Macadamia nuts
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources (optional)
+      description: Any trusted sources you already know about. This helps whoever writes the entry.

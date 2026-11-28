@@ -1,0 +1,27 @@
+{
+  "title": "Kitten essentials",
+  "intro": "What a new kitten actually needs in the first weeks, and the reason each item is on the list. Straight from our new kitten checklist.",
+  "picks": {
+    "litter-box-low": {
+      "name": "Low-sided, uncovered litter box",
+      "why": "Low sides so a small kitten can climb in. Plan on one box per cat, plus a spare.",
+      "relatedLabel": "New kitten checklist"
+    },
+    "carrier-hard": {
+      "name": "Hard-sided carrier",
+      "why": "Left open at home with a blanket inside, it stops being a trap that only means vet day."
+    },
+    "scratchers": {
+      "name": "A sturdy scratching post",
+      "why": "Scratching is not optional for a cat. A tall, steady post decides whether it is the couch."
+    },
+    "wand-toys": {
+      "name": "Wand toys",
+      "why": "Burns kitten energy without teaching them that your hands are prey."
+    },
+    "hideaway-bed": {
+      "name": "A warm hideaway bed",
+      "why": "Cats settle into a new home faster when they have a covered spot that is theirs."
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Pumpkin",
+  "note": {
+    "dog": "Plain cooked pumpkin is a vet-recommended fiber source for digestive upsets.",
+    "cat": "Safe; a spoonful of plain puree can help with hairballs and stools."
+  },
+  "symptoms": ["Only with pie filling: stomach upset from spices and sugar"],
+  "detail": "Plain cooked or canned pumpkin (100% pumpkin, not pie filling) is one of the few human foods vets actively recommend: its fiber helps regulate both diarrhea and mild constipation in dogs and cats. Pumpkin pie filling is the trap: it is sugared and spiced, sometimes with nutmeg, which is toxic in quantity."
+}

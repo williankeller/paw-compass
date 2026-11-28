@@ -1,0 +1,16 @@
+{
+  "US": {
+    "aspca": {
+      "name": "ASPCA Animal Poison Control",
+      "phone": "(888) 426-4435",
+      "fee": "a consultation fee may apply",
+      "source": "https://www.aspca.org/pet-care/animal-poison-control"
+    },
+    "pph": {
+      "name": "Pet Poison Helpline",
+      "phone": "(855) 764-7661",
+      "fee": "a consultation fee may apply",
+      "source": "https://www.petpoisonhelpline.com/"
+    }
+  }
+}

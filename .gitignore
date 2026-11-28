@@ -1,0 +1,34 @@
+# Dependencies
+/node_modules
+
+# Next.js build output
+/.next/
+/out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Testing
+/coverage
+
+# Env files (only the template is committed)
+.env*
+!.env.example
+
+# Logs
+npm-debug.log*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+/.idea
+/.vscode
+
+# Local-only files (deployment, AI assistant notes and tooling)
+/deploy.sh
+/.infra/
+/ecosystem.config.cjs
+/CLAUDE.md
+/AGENTS.md
+/.claude/
+/.agents/
+/skills-lock.json

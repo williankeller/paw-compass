@@ -1,0 +1,86 @@
+{
+  "title": "New puppy checklist",
+  "intro": "Everything to have ready before the puppy walks in, and what to handle in the first weeks. Check items off as you go: progress saves in this browser.",
+  "sections": {
+    "before-home": "Before they come home",
+    "first-week": "First week",
+    "first-months": "First months"
+  },
+  "items": {
+    "crate": {
+      "label": "Crate, sized for adult weight with a divider",
+      "note": "The crate is a den, not a punishment. A divider lets one crate last from puppy to adult."
+    },
+    "bed": {
+      "label": "Washable bed and blankets"
+    },
+    "bowls": {
+      "label": "Food and water bowls",
+      "note": "Stainless steel or ceramic clean up best."
+    },
+    "food": {
+      "label": "The food the breeder or shelter was using",
+      "note": "Keep the same food for the first weeks; switch gradually later if you want."
+    },
+    "collar-tag": {
+      "label": "Collar with ID tag, leash, and harness"
+    },
+    "puppy-proof": {
+      "label": "Puppy-proof the house",
+      "note": "Cables tied up, shoes away, trash secured, houseplants checked (see our plants guide), cleaning products locked."
+    },
+    "gate": {
+      "label": "Baby gates or a playpen for off-limits areas"
+    },
+    "toys": {
+      "label": "Chew toys in a few textures",
+      "note": "A teething puppy will chew something. Decide what."
+    },
+    "cleaner": {
+      "label": "Enzymatic cleaner for accidents",
+      "note": "Regular cleaners leave odor markers that invite repeats."
+    },
+    "vet-visit": {
+      "label": "Book the first vet visit (within a few days)",
+      "note": "Bring any records from the breeder or shelter. See our vaccine timeline for what shots come when."
+    },
+    "routine": {
+      "label": "Set the daily routine: meals, potty trips, sleep",
+      "note": "Puppies under 4 months usually need 3-4 meals a day and a potty trip after each."
+    },
+    "name": {
+      "label": "Start name recognition and short handling sessions",
+      "note": "Touch paws, ears, and mouth gently now; it pays off at every future vet and grooming visit."
+    },
+    "alone": {
+      "label": "Practice short alone-times from day one",
+      "note": "Minutes, not hours. It prevents separation panic later."
+    },
+    "microchip": {
+      "label": "Microchip (often done at the first vet visit) and register it"
+    },
+    "vaccines": {
+      "label": "Complete the puppy vaccine series",
+      "note": "Typically three rounds between 6 and 16 weeks, plus rabies. Track it with our vaccine timeline."
+    },
+    "social": {
+      "label": "Socialization: new people, sounds, surfaces, calm dogs",
+      "note": "The prime window closes around 14-16 weeks. Quality and calm beat quantity."
+    },
+    "training": {
+      "label": "Start basic training or a puppy class",
+      "note": "Sit, come, leash basics. Short, fun sessions win."
+    },
+    "parasites": {
+      "label": "Set up flea, tick, and heartworm prevention with your vet"
+    },
+    "spay-neuter": {
+      "label": "Discuss spay/neuter timing with your vet",
+      "note": "Timing varies by breed and size; there is no single right answer."
+    },
+    "insurance": {
+      "label": "Decide on pet insurance or a vet savings fund",
+      "note": "Easiest to insure while young, before any 'pre-existing conditions' exist."
+    }
+  }
+}

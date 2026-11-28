@@ -1,0 +1,27 @@
+{
+  "title": "Feeding & bowls",
+  "intro": "Bowls, storage and feeding gear that hold up and keep food safe, for dogs and cats alike.",
+  "picks": {
+    "steel-bowls": {
+      "name": "Stainless steel or ceramic bowls",
+      "why": "They wipe clean and do not trap odors or bacteria the way scratched plastic can."
+    },
+    "airtight-storage": {
+      "name": "Airtight food storage",
+      "why": "Keeps the oils in kibble from going rancid, and keeps pests out of the bag."
+    },
+    "slow-feeder": {
+      "name": "Slow-feeder bowl",
+      "why": "Slows down a gulper, which cuts the vomiting and bloat that fast eating can cause."
+    },
+    "measuring": {
+      "name": "Measuring cup or kitchen scale",
+      "why": "Portioning by weight beats eyeballing it. Pairs with our food portion calculator.",
+      "relatedLabel": "Food portion calculator"
+    },
+    "water-fountain": {
+      "name": "Pet water fountain",
+      "why": "Many cats and some dogs drink more from moving water, which helps head off urinary trouble."
+    }
+  }
+}

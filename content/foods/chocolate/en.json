@@ -1,0 +1,9 @@
+{
+  "name": "Chocolate",
+  "note": {
+    "dog": "Toxic. Darker and baking chocolate are the most dangerous, but no amount is safe.",
+    "cat": "Toxic. Cats rarely seek it out, but it is just as dangerous for them."
+  },
+  "symptoms": ["Vomiting", "Diarrhea", "Racing heart", "Restlessness", "Tremors", "Seizures"],
+  "detail": "Chocolate contains theobromine and caffeine, which dogs and cats metabolize far more slowly than people do. The darker the chocolate, the higher the dose: baking chocolate and cocoa powder are the worst offenders. If your pet ate chocolate, call your vet with the type and amount eaten; treatment is most effective early."
+}

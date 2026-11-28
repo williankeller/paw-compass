@@ -1,0 +1,9 @@
+{
+  "name": "Salmon",
+  "note": {
+    "dog": "Cooked boneless salmon is healthy. Raw salmon can carry a parasite that is deadly to dogs.",
+    "cat": "Cooked salmon is a fine treat; keep it occasional and unseasoned."
+  },
+  "symptoms": ["Raw (dogs): vomiting, fever, swollen lymph nodes appearing about a week later"],
+  "detail": "Cooked, boneless salmon is a healthy omega-3-rich treat for dogs and cats. Raw salmon from Pacific Northwest waters is another story for dogs: it can carry a fluke infected with the organism that causes salmon poisoning disease, which is fatal without treatment. Cook it, debone it, and skip smoked or cured salmon (too salty)."
+}

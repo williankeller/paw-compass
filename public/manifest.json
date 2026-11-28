@@ -1,0 +1,21 @@
+{
+  "short_name": "PawCompass",
+  "name": "PawCompass - Straight answers for pet owners",
+  "icons": [
+    {
+      "src": "/images/logo/icon-192x192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/images/logo/pawcompass-logo.png",
+      "type": "image/png",
+      "sizes": "230x230"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#FFFFFF",
+  "display": "standalone",
+  "scope": "/",
+  "theme_color": "#239998"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Bread",
+  "note": {
+    "dog": "Plain baked bread is harmless in small amounts. Raw yeast dough is a genuine emergency.",
+    "cat": "A crumb is fine; there is no nutritional reason to share it."
+  },
+  "symptoms": ["Raw dough: bloated painful belly, stumbling, vomiting or retching"],
+  "detail": "A bite of plain baked bread will not hurt a healthy dog or cat, though it is empty calories. The real danger is rising yeast dough: in the warm stomach it keeps expanding, and the yeast ferments sugars into alcohol, producing a painful bloat plus alcohol poisoning at the same time. Rising dough on the counter is a true pet emergency waiting to happen."
+}

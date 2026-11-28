@@ -1,0 +1,9 @@
+{
+  "name": "Tulip",
+  "note": {
+    "dog": "Leaves and petals are mild; the bulb is the dangerous part.",
+    "cat": "Same pattern for cats: worst in the bulb."
+  },
+  "symptoms": ["Drooling", "Vomiting", "Diarrhea", "More severe signs after bulb ingestion"],
+  "detail": "Tulips concentrate their irritant compounds in the bulb, so a chewed petal usually means drooling and mild stomach upset while a dug-up bulb feast is a vet call. Watch dogs in fall when bulbs go into the ground. Store unplanted bulbs out of reach."
+}

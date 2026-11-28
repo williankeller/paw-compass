@@ -1,0 +1,10 @@
+{
+  "name": "Dracaena",
+  "aka": "Corn plant, lucky bamboo, dragon tree",
+  "note": {
+    "dog": "Saponins: vomiting, sometimes with blood, drooling.",
+    "cat": "Cats also get dilated pupils and wobbliness."
+  },
+  "symptoms": ["Vomiting", "Drooling", "Loss of appetite", "Dilated pupils in cats"],
+  "detail": "The whole dracaena family, including the 'lucky bamboo' sold in offices everywhere, contains saponins that reliably upset pet stomachs. Cats show it more dramatically than dogs. Signs usually pass, but persistent vomiting deserves a call."
+}

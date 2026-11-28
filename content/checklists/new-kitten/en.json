@@ -1,0 +1,77 @@
+{
+  "title": "New kitten checklist",
+  "intro": "What to have ready before the kitten arrives, and the first weeks sorted. Check items off as you go: progress saves in this browser.",
+  "sections": {
+    "before-home": "Before they come home",
+    "first-week": "First week",
+    "first-months": "First months"
+  },
+  "items": {
+    "litter": {
+      "label": "Litter box (uncovered, low-sided) and litter",
+      "note": "One box per cat plus one spare is the classic rule. Kittens need low sides."
+    },
+    "food": {
+      "label": "The food they were already eating, plus kitten formula food",
+      "note": "Kittens need kitten food, not adult food. Transition brands gradually."
+    },
+    "bowls": {
+      "label": "Food and water bowls, set apart from the litter box"
+    },
+    "carrier": {
+      "label": "A hard-sided carrier",
+      "note": "Leave it open at home with a blanket inside; a carrier that only appears for vet trips becomes a trap."
+    },
+    "scratch": {
+      "label": "Scratching posts: one vertical, one flat",
+      "note": "Scratching is mandatory; the furniture is optional."
+    },
+    "bed": {
+      "label": "A warm bed or hideaway spot"
+    },
+    "toys": {
+      "label": "Wand toys and solo toys",
+      "note": "Wand play is how you burn kitten energy without teaching them hands are prey."
+    },
+    "kitten-proof": {
+      "label": "Kitten-proof the house",
+      "note": "Strings, hair ties, and rubber bands are surgical emergencies waiting to happen. Check your plants against our toxic plants guide, and never keep lilies in a cat home."
+    },
+    "safe-room": {
+      "label": "Start in one quiet room, then expand territory gradually"
+    },
+    "vet-visit": {
+      "label": "Book the first vet visit",
+      "note": "Bring adoption paperwork. Kittens get tested for FeLV/FIV and start their FVRCP series; see our vaccine timeline."
+    },
+    "handling": {
+      "label": "Gentle daily handling: paws, ears, mouth",
+      "note": "Makes every future nail trim and vet visit easier."
+    },
+    "litter-spot": {
+      "label": "Show them the litter box location and keep it consistent"
+    },
+    "microchip": {
+      "label": "Microchip and register it",
+      "note": "Indoor cats slip out too; chipped cats come home."
+    },
+    "vaccines": {
+      "label": "Complete the kitten vaccine series",
+      "note": "Typically three FVRCP rounds between 6 and 16 weeks, plus rabies and FeLV. Track it with our vaccine timeline."
+    },
+    "spay-neuter": {
+      "label": "Schedule spay/neuter",
+      "note": "Commonly around 5-6 months, before the first heat. Your vet will advise."
+    },
+    "parasites": {
+      "label": "Set up flea and parasite prevention with your vet"
+    },
+    "play-routine": {
+      "label": "Build a daily play routine",
+      "note": "Two or three short wand sessions a day prevents the 3 a.m. zoomies, mostly."
+    },
+    "insurance": {
+      "label": "Decide on pet insurance or a vet savings fund"
+    }
+  }
+}

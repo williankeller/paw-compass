@@ -1,0 +1,15 @@
+{
+  "name": "Nutmeg",
+  "note": {
+    "dog": "Toxic in quantity: myristicin causes disorientation, racing heart and seizures.",
+    "cat": "Toxic for the same reason. Keep spiced baked goods away."
+  },
+  "symptoms": [
+    "Disorientation",
+    "Racing heart",
+    "High blood pressure",
+    "Dry mouth",
+    "Seizures in large doses"
+  ],
+  "detail": "Nutmeg contains myristicin, a compound that in more than a sprinkle can cause hallucination-like disorientation, elevated heart rate and seizures in dogs and cats. A pet licking a slice of spiced cake is usually fine; a dog eating from the spice jar or a whole spiced loaf is a poison-control call. Eggnog and pumpkin pie season is when it happens."
+}

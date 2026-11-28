@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: My pet may have eaten something toxic
+    url: https://www.aspca.org/pet-care/animal-poison-control
+    about: "Do not open an issue. Call your vet, ASPCA Animal Poison Control at (888) 426-4435, or Pet Poison Helpline at (855) 764-7661."

@@ -1,0 +1,9 @@
+{
+  "name": "Peace lily",
+  "note": {
+    "dog": "Not a true lily: oxalate mouth irritation, not kidney failure.",
+    "cat": "Irritating but nothing like true lilies. Do not confuse the two."
+  },
+  "symptoms": ["Mouth irritation", "Drooling", "Vomiting"],
+  "detail": "Despite the name, peace lilies are not true lilies: they cause the familiar oxalate mouth burn rather than kidney failure, and that distinction matters enormously for cat owners. It still is not a snack: expect drooling and a sore mouth. If you are unsure which kind of 'lily' your cat chewed, treat it as a true lily and call immediately."
+}

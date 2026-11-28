@@ -1,0 +1,16 @@
+{
+  "sections": [
+    {
+      "id": "before-home",
+      "items": ["litter", "food", "bowls", "carrier", "scratch", "bed", "toys", "kitten-proof"]
+    },
+    {
+      "id": "first-week",
+      "items": ["safe-room", "vet-visit", "handling", "litter-spot", "microchip"]
+    },
+    {
+      "id": "first-months",
+      "items": ["vaccines", "spay-neuter", "parasites", "play-routine", "insurance"]
+    }
+  ]
+}

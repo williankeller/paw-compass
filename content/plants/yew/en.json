@@ -1,0 +1,9 @@
+{
+  "name": "Yew",
+  "note": {
+    "dog": "One of the most poisonous landscape shrubs: sudden cardiac death is possible.",
+    "cat": "Equally lethal for cats."
+  },
+  "symptoms": ["Trembling", "Difficulty breathing", "Collapse", "Sudden death"],
+  "detail": "Yew contains taxine alkaloids that can stop the heart, and signs can appear with terrifying speed. It is a very common evergreen hedge, and trimmed clippings stay toxic. Any suspected ingestion means an emergency clinic, immediately."
+}

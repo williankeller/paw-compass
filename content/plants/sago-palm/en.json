@@ -1,0 +1,10 @@
+{
+  "name": "Sago palm",
+  "aka": "Cycad, cardboard palm",
+  "note": {
+    "dog": "Severely toxic: liver failure. Seeds are the worst part.",
+    "cat": "Severely toxic for the same reason."
+  },
+  "symptoms": ["Vomiting", "Diarrhea", "Lethargy", "Jaundice", "Seizures"],
+  "detail": "Every part of a sago palm contains cycasin, which destroys the liver; the seeds are the most concentrated and dogs find them chewable. Survival rates are poor once signs appear, so any ingestion is an immediate emergency. A surprisingly common houseplant for something this dangerous."
+}

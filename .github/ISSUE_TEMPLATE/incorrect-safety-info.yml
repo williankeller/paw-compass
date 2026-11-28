@@ -1,0 +1,32 @@
+name: Report incorrect safety information
+description: A verdict, note, or symptom on a food or plant page looks wrong.
+title: "[Safety] "
+labels: ["safety", "content"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Safety reports are reviewed first.
+        **If a pet is in danger right now, call your vet or a poison hotline instead of filing an issue.**
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: The URL or the entry name.
+      placeholder: https://pawcompass.com/foods/grapes
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+      description: Quote the text that is incorrect and say what it should be.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Links to the ASPCA, Merck Veterinary Manual, Pet Poison Helpline, or a peer-reviewed source that supports the correction.
+    validations:
+      required: true

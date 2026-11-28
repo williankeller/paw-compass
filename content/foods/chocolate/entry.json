@@ -1,0 +1,7 @@
+{
+  "verdict": {
+    "dog": "danger",
+    "cat": "danger"
+  },
+  "emergencyHref": "/dog-ate-chocolate"
+}

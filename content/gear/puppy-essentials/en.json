@@ -1,0 +1,27 @@
+{
+  "title": "Puppy essentials",
+  "intro": "The gear worth having ready before a puppy walks in, and why each piece earns its place. Pulled straight from our new puppy checklist.",
+  "picks": {
+    "crate-divider": {
+      "name": "Crate with a divider",
+      "why": "One crate that grows with the dog from eight weeks to adult, so you buy it once.",
+      "relatedLabel": "New puppy checklist"
+    },
+    "no-pull-harness": {
+      "name": "No-pull harness and leash",
+      "why": "A harness spreads the pull off the throat of a dog still learning to walk on a lead."
+    },
+    "chew-toys": {
+      "name": "A teething chew toy",
+      "why": "A teething puppy will chew something. A toy costs less than your baseboards."
+    },
+    "washable-bed": {
+      "name": "Washable bed",
+      "why": "Accidents happen early. A cover you can throw in the wash saves the whole bed."
+    },
+    "id-tag": {
+      "name": "Collar with an engraved ID tag",
+      "why": "A phone number on the collar is the fastest way a lost puppy gets home."
+    }
+  }
+}

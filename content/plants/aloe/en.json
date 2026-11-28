@@ -1,0 +1,9 @@
+{
+  "name": "Aloe vera",
+  "note": {
+    "dog": "The latex layer causes vomiting and diarrhea.",
+    "cat": "Same GI upset; the gel itself is the mildest part."
+  },
+  "symptoms": ["Vomiting", "Diarrhea", "Lethargy"],
+  "detail": "Aloe's healing reputation applies to the inner gel, but the latex just under the skin is a purgative that gives pets vomiting and diarrhea. A small nibble is usually a rough day, not a crisis. Keep the plant, and any aloe juice products, out of reach."
+}

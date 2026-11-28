@@ -1,0 +1,10 @@
+{
+  "name": "Jade plant",
+  "aka": "Crassula, money plant",
+  "note": {
+    "dog": "Vomiting and incoordination; the mechanism is not well understood.",
+    "cat": "Same signs in cats: vomiting, wobbliness."
+  },
+  "symptoms": ["Vomiting", "Incoordination", "Lethargy"],
+  "detail": "Jade plants reliably cause vomiting and sometimes a drunken wobble in pets, even though the exact toxin has never been identified. Most cases resolve with supportive care. A wobbly pet always deserves a vet call to rule out worse causes."
+}

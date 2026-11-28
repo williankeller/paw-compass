@@ -1,0 +1,9 @@
+{
+  "name": "Garlic",
+  "note": {
+    "dog": "Toxic. More concentrated than onion; garlic bread and seasoning count.",
+    "cat": "Toxic, with cats more sensitive than dogs. Avoid entirely."
+  },
+  "symptoms": ["Weakness", "Pale gums", "Fast heart rate", "Vomiting", "Collapse in severe cases"],
+  "detail": "Garlic is in the same allium family as onions and is several times more concentrated. It damages red blood cells, and signs can be delayed by days, which makes it easy to miss the connection. Despite folk claims about garlic for fleas, veterinary sources are clear: it should not be fed to dogs or cats in any form."
+}

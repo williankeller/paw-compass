@@ -1,0 +1,26 @@
+{
+  "sections": [
+    {
+      "id": "before-home",
+      "items": [
+        "crate",
+        "bed",
+        "bowls",
+        "food",
+        "collar-tag",
+        "puppy-proof",
+        "gate",
+        "toys",
+        "cleaner"
+      ]
+    },
+    {
+      "id": "first-week",
+      "items": ["vet-visit", "routine", "name", "alone", "microchip"]
+    },
+    {
+      "id": "first-months",
+      "items": ["vaccines", "social", "training", "parasites", "spay-neuter", "insurance"]
+    }
+  ]
+}
