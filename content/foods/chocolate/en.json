@@ -4,6 +4,28 @@
     "dog": "Toxic. Darker and baking chocolate are the most dangerous, but no amount is safe.",
     "cat": "Toxic. Cats rarely seek it out, but it is just as dangerous for them."
   },
+  "detail": "Chocolate contains theobromine and caffeine, which dogs and cats clear far more slowly than people do: theobromine has a half-life of about 17.5 hours in dogs. The darker the chocolate, the higher the dose, so baking chocolate and cocoa powder are the worst offenders and white chocolate barely registers. If your pet ate chocolate, call your vet with the type and amount eaten; treatment works best in the first couple of hours.",
+  "amount": "It depends on the dog's weight and the type of chocolate. The Merck Veterinary Manual puts mild signs (vomiting, diarrhea, thirst) at about 20 mg of theobromine and caffeine per kg of body weight, heart effects at 40 to 50 mg/kg, and seizures at 60 mg/kg or more. Per ounce, milk chocolate has about 64 mg, dark chocolate 150 to 160 mg, baking chocolate about 440 mg, and cocoa powder about 800 mg. So for a 20 lb (9 kg) dog, roughly 3 oz of milk chocolate or a little over 1 oz of dark chocolate is already in the range where signs start. Our chocolate toxicity calculator does this math for you.",
   "symptoms": ["Vomiting", "Diarrhea", "Racing heart", "Restlessness", "Tremors", "Seizures"],
-  "detail": "Chocolate contains theobromine and caffeine, which dogs and cats metabolize far more slowly than people do. The darker the chocolate, the higher the dose: baking chocolate and cocoa powder are the worst offenders. If your pet ate chocolate, call your vet with the type and amount eaten; treatment is most effective early."
+  "timeline": "Signs usually start 6 to 12 hours after eating, beginning with thirst, vomiting, diarrhea and restlessness, and can progress to tremors, a racing or irregular heartbeat, and seizures. Because theobromine lingers, signs can last a day or more.",
+  "whatToDo": [
+    "Work out what was eaten: the type of chocolate, roughly how much, and when. Keep the wrapper.",
+    "Call your vet or a pet poison hotline right away, even if your pet seems fine. Early treatment is the most effective.",
+    "Do not make your pet vomit unless a vet tells you to. Vets induce vomiting safely, ideally within about 2 hours of eating.",
+    "Watch for restlessness, vomiting, a racing heart or tremors, and go to an emergency clinic if any appear."
+  ],
+  "faq": [
+    {
+      "q": "Is white chocolate dangerous for dogs?",
+      "a": "White chocolate has almost no theobromine, so poisoning is very unlikely. It is still fatty and sugary and can cause vomiting, diarrhea or pancreatitis, so call your vet if a lot was eaten."
+    },
+    {
+      "q": "My dog ate chocolate and seems fine. Is that OK?",
+      "a": "Not necessarily. Signs often take 6 to 12 hours to appear, and the window to remove the chocolate is the first couple of hours. Call your vet with the type and amount instead of waiting."
+    },
+    {
+      "q": "Are cocoa bean mulch and cocoa powder dangerous too?",
+      "a": "Yes. Cocoa powder is the most concentrated form of all, and cocoa bean hull mulch can contain enough theobromine to poison a dog that eats it from the garden."
+    }
+  ]
 }

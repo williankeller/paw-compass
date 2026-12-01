@@ -2,5 +2,21 @@
   "verdict": {
     "dog": "caution",
     "cat": "caution"
-  }
+  },
+  "related": ["macadamia-nuts", "cherries", "bananas", "peanut-butter"],
+  "sources": [
+    {
+      "name": "Merck Veterinary Manual: avocado (Persea) toxicosis in animals",
+      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/avocado-persea-spp-toxicosis-in-animals"
+    },
+    {
+      "name": "Pet Poison Helpline: avocado",
+      "url": "https://www.petpoisonhelpline.com/poison/avocado/"
+    },
+    {
+      "name": "AKC: Can dogs eat avocado?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-avocado/"
+    }
+  ],
+  "reviewed": "2026-11-30"
 }

@@ -5,11 +5,37 @@
     "dog": "Tóxicas. Mesmo algumas uvas ou passas podem causar insuficiência renal aguda em alguns cães.",
     "cat": "Consideradas tóxicas. As evidências em gatos são mais escassas, então trate qualquer quantidade como emergência."
   },
+  "detail": "Uvas, passas, passas brancas (sultanas) e passas de Corinto podem causar insuficiência renal repentina em cães, e a sensibilidade varia de forma imprevisível entre os animais: alguns cães reagem a um punhado. O provável composto tóxico, o ácido tartárico, só foi identificado recentemente; os cães o eliminam mal, então ele se acumula nos rins. Não existe quantidade segura estabelecida, então qualquer ingestão exige uma ligação para o veterinário.",
+  "amount": "Não existe quantidade segura conhecida. O Merck Veterinary Manual observa que, em geral, mais de uma uva ou passa a cada 4,5 kg de peso corporal pode conter ácido tartárico suficiente para colocar os rins em risco, mas o teor varia de fruta para fruta. As passas são concentradas, então são no mínimo tão arriscadas quanto as uvas frescas. Considere que qualquer quantidade justifica uma ligação para o veterinário.",
   "symptoms": [
     "Vômito",
     "Letargia",
     "Perda de apetite",
     "Beber água ou urinar mais ou menos do que o normal"
   ],
-  "detail": "Uvas, passas, passas brancas (sultanas) e groselhas secas (currants) podem causar insuficiência renal repentina em cães, e a sensibilidade varia de forma imprevisível entre os animais: alguns cães reagem a um punhado. O mecanismo tóxico (provavelmente o ácido tartárico) só foi identificado recentemente. Não existe quantidade segura estabelecida, então qualquer ingestão exige uma ligação para o veterinário."
+  "timeline": "A maioria dos cães afetados vomita ou tem diarreia em 6 a 12 horas. Em seguida podem vir letargia, perda de apetite, dor abdominal e sede, e a insuficiência renal pode se desenvolver em 24 a 72 horas. Quando o cão para de produzir urina, a sobrevivência é improvável mesmo com diálise, e é por isso que os veterinários tratam cedo, antes de os sinais aparecerem.",
+  "whatToDo": [
+    "Ligue para o seu veterinário ou procure uma clínica veterinária 24 horas imediatamente, mesmo que o seu cão pareça completamente normal.",
+    "Anote mais ou menos quantas uvas ou passas foram ingeridas, e quando, e guarde a embalagem (as passas se escondem em mix de frutas secas e castanhas, cereais, produtos de padaria e bagels).",
+    "Não espere os sintomas. Os veterinários geralmente induzem o vômito e podem aplicar soro na veia por pelo menos 48 horas, com exames de sangue para avaliar os rins.",
+    "Fique atento a vômito, diarreia, falta de energia e mudanças no consumo de água ou na urina nos próximos três dias."
+  ],
+  "faq": [
+    {
+      "q": "Meu cão comeu uma uva. Devo me preocupar?",
+      "a": "Ligue para o veterinário. É improvável que uma uva faça mal a um cão grande, mas não existe quantidade comprovadamente segura e a sensibilidade varia entre os cães. O veterinário pode avaliar o risco considerando o porte do seu cão."
+    },
+    {
+      "q": "Passas de Corinto e groselhas são perigosas?",
+      "a": "As passas de Corinto (Zante currants) são uvas pequenas secas e são perigosas. As groselhas verdadeiras (frutas do gênero Ribes, como a groselha-preta usada em geleias) não foram associadas a lesão renal, mas os rótulos nem sempre deixam a diferença clara, então confirme com o veterinário."
+    },
+    {
+      "q": "Uvas são perigosas para gatos?",
+      "a": "Há relatos informais de insuficiência renal em gatos, mas nenhum caso publicado. Também classificamos as uvas como perigosas para gatos e recomendamos ligar para o veterinário."
+    },
+    {
+      "q": "E o tamarindo e o cremor tártaro?",
+      "a": "Ambos contêm altos níveis de ácido tartárico, e o tamarindo já causou insuficiência renal em cães. Mantenha-os longe dos cães também."
+    }
+  ]
 }

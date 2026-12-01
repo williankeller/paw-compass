@@ -113,7 +113,16 @@
     "signs": "Signs to watch for",
     "sources": "Sources: ASPCA Animal Poison Control people-foods guidance, Merck Veterinary Manual, Pet Poison Helpline. Verdicts are conservative by design: where evidence is thin we choose the stricter rating.",
     "more": "More foods",
-    "seeAll": "See all foods"
+    "seeAll": "See all foods",
+    "amountHeading": "How much is too much?",
+    "timelineHeading": "When signs show up",
+    "whatToDoHeading": "What to do if your pet ate it",
+    "servingHeading": "How to share it safely",
+    "faqHeading": "Common questions",
+    "sourcesHeading": "Sources",
+    "sourcesNote": "Verdicts are conservative by design: where evidence is thin, we choose the stricter rating.",
+    "reviewed": "Last reviewed {date}",
+    "related": "Related foods"
   },
   "plants": {
     "metaTitle": "Toxic and pet-safe plants for dogs and cats",

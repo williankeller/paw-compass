@@ -5,6 +5,28 @@
     "dog": "Extremamente tóxico. Presente em chicletes e balas sem açúcar e em algumas manteigas de amendoim.",
     "cat": "A toxicidade em gatos não está bem estabelecida, mas evite: não há nenhuma vantagem."
   },
+  "detail": "O xilitol é um álcool de açúcar que provoca uma liberação enorme de insulina em cães, derrubando o açúcar no sangue, e doses maiores podem causar insuficiência hepática. Ele se esconde em chicletes sem açúcar, pastilhas de menta, balas, algumas manteigas de amendoim e produtos de panificação, pasta de dente, vitaminas mastigáveis e até alguns remédios líquidos. Mesmo um ou dois chicletes podem ser uma emergência para um cão pequeno.",
+  "amount": "Muito pouco. O Merck Veterinary Manual relata queda do açúcar no sangue em cães acima de cerca de 100 mg por kg de peso corporal, e insuficiência hepática em alguns cães acima de 500 mg/kg. A quantidade por unidade varia muito entre as marcas, e com alguns chicletes um ou dois já bastam para atingir essa faixa em um cão de 4,5 kg. Confira o rótulo ou entre em contato com o fabricante se tiver dúvida.",
   "symptoms": ["Vômito", "Fraqueza", "Cambaleio", "Colapso", "Convulsões"],
-  "detail": "O xilitol provoca uma liberação enorme de insulina em cães, derrubando o açúcar no sangue em 30 a 60 minutos, e doses maiores podem causar insuficiência hepática. Ele se esconde em chicletes sem açúcar, pastilhas de menta, balas, pasta de dente e algumas manteigas de amendoim, então sempre confira os rótulos antes de compartilhar manteiga de amendoim. Mesmo um ou dois chicletes podem ser uma emergência para um cão pequeno."
+  "timeline": "A queda do açúcar no sangue pode começar em 30 minutos. Com alguns chicletes, que liberam o xilitol devagar, ela pode demorar 12 a 18 horas. O dano ao fígado, se acontecer, geralmente mostra sinais 24 a 48 horas depois, embora exames de sangue possam detectá-lo em 4 a 12 horas.",
+  "whatToDo": [
+    "Trate como emergência: ligue para o seu veterinário ou procure uma clínica veterinária 24 horas imediatamente e leve o seu cão para atendimento.",
+    "Leve a embalagem. O veterinário precisa saber qual é o produto e, de preferência, a quantidade de xilitol por unidade.",
+    "Não faça o seu cão vomitar em casa. O açúcar no sangue pode despencar rapidamente, então os veterinários só fazem isso sob supervisão.",
+    "Espere medições de glicose a cada 1 a 2 horas por pelo menos 12 horas, e exames do fígado por até 3 dias."
+  ],
+  "faq": [
+    {
+      "q": "Com que outros nomes o xilitol aparece nos rótulos?",
+      "a": "Às vezes ele aparece como açúcar de bétula ou extrato de casca de bétula. Confira a lista de ingredientes de qualquer produto rotulado como sem açúcar, com pouco açúcar ou keto antes de compartilhar."
+    },
+    {
+      "q": "Quais produtos contêm xilitol?",
+      "a": "Chicletes, pastilhas de menta e balas sem açúcar são os mais comuns, mas também algumas manteigas de amendoim e de outras oleaginosas, produtos de panificação, pasta de dente e enxaguante bucal, vitaminas mastigáveis, sprays nasais e alguns remédios líquidos feitos para pessoas."
+    },
+    {
+      "q": "O xilitol é perigoso para gatos?",
+      "a": "O Merck Veterinary Manual diz que os gatos não correm risco de queda do açúcar no sangue nem de lesão no fígado pelo xilitol. Mesmo assim, classificamos como \"com cuidado\" para gatos, porque os produtos que o contêm não são feitos para pets."
+    }
+  ]
 }

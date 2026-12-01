@@ -2,5 +2,17 @@
   "verdict": {
     "dog": "safe",
     "cat": "safe"
-  }
+  },
+  "related": ["bananas", "watermelon", "cherries", "carrots"],
+  "sources": [
+    {
+      "name": "AKC: Can dogs eat apples?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-apples/"
+    },
+    {
+      "name": "ASPCA Animal Poison Control: people foods to avoid",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets"
+    }
+  ],
+  "reviewed": "2026-11-30"
 }

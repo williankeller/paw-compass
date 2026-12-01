@@ -62,12 +62,31 @@ export default async function FoodPage({ params }: { params: Params }) {
           text: `${verdict[food.cat.verdict]}. ${food.cat.note}`,
         },
       },
+      ...(food.faq ?? []).map((item) => ({
+        "@type": "Question",
+        name: item.q,
+        acceptedAnswer: { "@type": "Answer", text: item.a },
+      })),
     ],
   };
 
-  const related = getFoods(locale)
-    .filter((f) => f.slug !== food.slug && f.dog.verdict === food.dog.verdict)
-    .slice(0, 4);
+  // Hand-picked related foods first, then fill up with same-verdict foods.
+  const all = getFoods(locale);
+  const picked = food.related.flatMap((s) => all.filter((f) => f.slug === s));
+  const related = [
+    ...picked,
+    ...all.filter(
+      (f) =>
+        f.slug !== food.slug &&
+        f.dog.verdict === food.dog.verdict &&
+        !picked.some((p) => p.slug === f.slug),
+    ),
+  ].slice(0, Math.max(4, picked.length));
+  const reviewed = food.reviewed
+    ? new Intl.DateTimeFormat(locale, { dateStyle: "long", timeZone: "UTC" }).format(
+        new Date(food.reviewed),
+      )
+    : null;
 
   return (
     <>
@@ -94,6 +113,13 @@ export default async function FoodPage({ params }: { params: Params }) {
 
         <p className="lead">{food.detail}</p>
 
+        {food.amount && (
+          <>
+            <h2 className="h5 mt-4 mb-2">{t.foods.amountHeading}</h2>
+            <p>{food.amount}</p>
+          </>
+        )}
+
         {food.symptoms.length > 0 && (
           <>
             <h2 className="h5 mt-4 mb-2">{t.foods.signs}</h2>
@@ -105,14 +131,67 @@ export default async function FoodPage({ params }: { params: Params }) {
           </>
         )}
 
-        <p className="text-muted small mb-0">{t.foods.sources}</p>
-        <SourceList sources={food.sources} />
+        {food.timeline && (
+          <>
+            <h2 className="h5 mt-4 mb-2">{t.foods.timelineHeading}</h2>
+            <p>{food.timeline}</p>
+          </>
+        )}
+
+        {food.whatToDo && (
+          <>
+            <h2 className="h5 mt-4 mb-2">{t.foods.whatToDoHeading}</h2>
+            <ol className="mb-4">
+              {food.whatToDo.map((s) => (
+                <li key={s}>{s}</li>
+              ))}
+            </ol>
+          </>
+        )}
+
+        {food.serving && (
+          <>
+            <h2 className="h5 mt-4 mb-2">{t.foods.servingHeading}</h2>
+            <ul className="mb-4">
+              {food.serving.map((s) => (
+                <li key={s}>{s}</li>
+              ))}
+            </ul>
+          </>
+        )}
+
+        {food.faq && (
+          <>
+            <h2 className="h5 mt-4 mb-3">{t.foods.faqHeading}</h2>
+            {food.faq.map((item) => (
+              <div key={item.q} className="mb-3">
+                <h3 className="h6 mb-1">{item.q}</h3>
+                <p className="mb-0">{item.a}</p>
+              </div>
+            ))}
+          </>
+        )}
+
+        {food.sources.length > 0 ? (
+          <>
+            <h2 className="h6 text-uppercase text-muted mt-4 mb-1">{t.foods.sourcesHeading}</h2>
+            <SourceList sources={food.sources} />
+            <p className="text-muted small mt-2 mb-0">
+              {t.foods.sourcesNote}
+              {reviewed && <> {fmt(t.foods.reviewed, { date: reviewed })}.</>}
+            </p>
+          </>
+        ) : (
+          <p className="text-muted small mb-0">{t.foods.sources}</p>
+        )}
 
         <VetDisclaimer poison />
 
         {related.length > 0 && (
           <>
-            <h2 className="h6 text-uppercase text-muted mt-5 mb-2">{t.foods.more}</h2>
+            <h2 className="h6 text-uppercase text-muted mt-5 mb-2">
+              {picked.length > 0 ? t.foods.related : t.foods.more}
+            </h2>
             <div className="d-flex flex-wrap gap-2">
               {related.map((f) => (
                 <Link key={f.slug} href={`/foods/${f.slug}`} className="footer-chip">

@@ -4,6 +4,27 @@
     "dog": "Um petisco crocante e saudável. Retire o miolo e as sementes antes.",
     "cat": "Seguras em pedaços pequenos, embora a maioria dos gatos não se interesse por frutas."
   },
+  "detail": "A polpa da maçã é um bom petisco com pouca gordura para cães e é segura para gatos, com fibras e vitaminas A e C. Retire o miolo e as sementes: o miolo e o cabinho podem causar engasgo, e as sementes contêm traços de compostos cianogênicos que só importam em grandes quantidades mastigadas, mas não há motivo para incluí-las. Fatias ou cubinhos são o formato certo para servir.",
+  "amount": "Uma maçã média tem cerca de 19 g de açúcar, então uma inteira é demais para a maioria dos cães. Uma ou duas fatias são um bom petisco para um cão de porte médio; mantenha todos os petiscos abaixo de 10% das calorias diárias. Maçã em excesso pode causar dor de barriga ou diarreia.",
   "symptoms": ["Só se o miolo for engolido: risco de engasgo ou obstrução"],
-  "detail": "A polpa da maçã é um bom petisco com pouca gordura para cães e é segura para gatos. Retire o miolo e as sementes: o miolo pode causar engasgo, e as sementes contêm traços de compostos cianogênicos que só importam em grandes quantidades mastigadas, mas não há motivo para incluí-las. Fatias ou cubinhos são o formato certo para servir."
+  "serving": [
+    "Lave bem e retire o miolo, as sementes e o cabinho.",
+    "Corte em fatias finas ou cubinhos; descascar facilita a digestão.",
+    "Purê de maçã simples, sem açúcar, em pequenas quantidades, não tem problema. Evite torta de maçã e qualquer coisa com noz-moscada ou açúcar adicionado.",
+    "Para um petisco crocante, asse fatias finas sem miolo em forno baixo até ficarem crocantes."
+  ],
+  "faq": [
+    {
+      "q": "Meu cão comeu um miolo de maçã inteiro. Isso é perigoso?",
+      "a": "É muito improvável que um único miolo cause intoxicação por cianeto, porque as sementes só o liberam quando mastigadas e em quantidades maiores. O risco maior é engasgo ou obstrução em cães pequenos: fique atento a vômito, esforço para evacuar ou perda de apetite e ligue para o veterinário se aparecerem."
+    },
+    {
+      "q": "Cães podem comer a casca da maçã?",
+      "a": "Sim. A casca concentra boa parte das fibras. Descascar só facilita a digestão para cães sensíveis."
+    },
+    {
+      "q": "Gatos podem comer maçã?",
+      "a": "Um pedacinho de polpa sem sementes é seguro. Os gatos precisam de carne e a maioria ignora frutas, então não há motivo para oferecer com frequência."
+    }
+  ]
 }

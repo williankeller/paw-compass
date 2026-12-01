@@ -4,6 +4,27 @@
     "dog": "Hydrating and safe. Serve seedless flesh without the rind.",
     "cat": "Safe in small amounts of seedless flesh."
   },
+  "detail": "Watermelon flesh is about 92% water and roughly 50 calories per cup, with vitamins A, B6 and C, which makes it a favorite summer treat for many dogs. Scoop it clear of seeds and do not share the rind: the tough green rind is hard to digest and can cause stomach upset or, in enthusiastic gulpers, a blockage. Frozen chunks make an easy hot-day treat.",
+  "amount": "Keep it to a few bite-sized pieces at a time, within the 10% treat allowance: a couple of cubes for a small dog, a small handful for a large dog. Too much at once can cause diarrhea from the sugar and fiber.",
   "symptoms": ["Rind or many seeds: stomach upset or blockage"],
-  "detail": "Watermelon flesh is mostly water and a favorite summer treat for many dogs. Scoop it clear of seeds and do not share the rind: the tough green rind is hard to digest and can cause GI upset or, in enthusiastic gulpers, a blockage. Frozen chunks make an easy hot-day treat."
+  "serving": [
+    "Use seedless watermelon or pick out the seeds, and cut away the rind.",
+    "Cut it into bite-sized cubes, or freeze them for a cooling treat.",
+    "Blend and freeze it in an ice cube tray for a simple frozen snack.",
+    "Skip watermelon candy, flavored drinks and anything with added sugar or xylitol."
+  ],
+  "faq": [
+    {
+      "q": "Can dogs eat watermelon seeds?",
+      "a": "A swallowed seed or two is usually harmless, but many seeds can cause an intestinal blockage, especially in small dogs. Seedless watermelon or removing the seeds avoids the problem."
+    },
+    {
+      "q": "Can dogs eat watermelon rind?",
+      "a": "It is not toxic, but it is hard to digest and large pieces can cause vomiting, diarrhea or a blockage. Cut it off before sharing."
+    },
+    {
+      "q": "Can cats eat watermelon?",
+      "a": "A small piece of seedless flesh is safe for cats. Most cats are indifferent to fruit, so there is no need to offer it."
+    }
+  ]
 }

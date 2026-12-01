@@ -4,9 +4,30 @@
     "dog": "Pode com moderação, mas SOMENTE se não tiver xilitol. Confira o rótulo toda vez.",
     "cat": "Não é tóxica, mas é grudenta, gordurosa e fácil de engasgar. Os gatos não ganham nada com ela."
   },
+  "detail": "A manteiga de amendoim simples é um petisco adorado pelos cães e um bom jeito de dar comprimidos, e em pequenas quantidades não faz mal, com proteínas, gorduras saudáveis e vitaminas B e E. A verificação essencial é a lista de ingredientes: algumas marcas usam xilitol, às vezes listado como açúcar de bétula, que é extremamente tóxico para cães. Ela também é muito calórica e muitas vezes tem sal, então limite a uma lambida, não uma colherada, principalmente para pets pequenos ou acima do peso.",
+  "amount": "A manteiga de amendoim tem cerca de 90 a 100 calorias por colher de sopa, então consome rapidamente a cota de 10% para petiscos. Uma boa regra é cerca de meia colher de chá para um cão pequeno e até uma ou duas colheres de chá para um cão grande, e não todos os dias. Grandes quantidades de gordura podem desencadear pancreatite.",
   "symptoms": [
     "Se contiver xilitol: fraqueza, colapso, convulsões",
     "Caso contrário: mal-estar no estômago por excesso de gordura"
   ],
-  "detail": "A manteiga de amendoim simples é um petisco adorado pelos cães e um bom jeito de dar comprimidos, e em pequenas quantidades não faz mal. A verificação essencial é a lista de ingredientes: um número cada vez maior de marcas usa xilitol, que é extremamente tóxico para cães. Ela também é muito calórica, então limite a uma lambida, não uma colherada, principalmente para pets pequenos ou acima do peso."
+  "serving": [
+    "Leia o rótulo toda vez: evite qualquer pote com xilitol ou açúcar de bétula.",
+    "Escolha manteiga de amendoim pura, sem sal, sem açúcar adicionado e sem adoçantes.",
+    "Espalhe uma camada fina em um brinquedo recheável ou tapete de lamber, ou use um pouquinho para esconder um comprimido.",
+    "Evite as versões com pedaços de amendoim para cães pequenos, e também bombons ou biscoitos de manteiga de amendoim, que podem conter chocolate."
+  ],
+  "faq": [
+    {
+      "q": "Como saber se a manteiga de amendoim tem xilitol?",
+      "a": "Procure na lista de ingredientes por xilitol, açúcar de bétula ou extrato de casca de bétula. Potes rotulados como sem açúcar, com pouco açúcar, keto ou próprios para diabéticos são os mais propensos a conter."
+    },
+    {
+      "q": "Meu cão comeu manteiga de amendoim com xilitol. O que devo fazer?",
+      "a": "Trate como emergência. Ligue para o seu veterinário ou procure uma clínica veterinária 24 horas imediatamente e leve o pote: o açúcar no sangue pode cair em 30 minutos."
+    },
+    {
+      "q": "Gatos podem comer manteiga de amendoim?",
+      "a": "Ela não é tóxica para gatos, mas é grudenta, gordurosa e apresenta risco de engasgo, e os gatos não ganham nada com ela. Use um petisco para gatos ou um petisco próprio para esconder comprimidos."
+    }
+  ]
 }

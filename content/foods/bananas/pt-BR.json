@@ -4,6 +4,27 @@
     "dog": "Seguras com moderação. Têm muito açúcar, então limite a algumas rodelas.",
     "cat": "Seguras, mas açucaradas e raramente interessantes para gatos."
   },
+  "detail": "A banana é um petisco ocasional seguro para cães, com potássio, vitamina B6, vitamina C e fibras, e a textura macia facilita para pets mais velhos. Ela está entre as frutas mais açucaradas, então trate como doce: algumas rodelas, não uma banana inteira. Não dê a casca, que não é tóxica, mas é difícil de digerir e pode causar mal-estar no estômago ou, em casos raros, uma obstrução.",
+  "amount": "Os petiscos, banana incluída, devem ficar abaixo de 10% das calorias diárias do seu pet. Na prática, isso significa duas rodelas finas para um cão pequeno e até alguns centímetros de banana para um cão grande, e não todos os dias. Em excesso, pode causar fezes amolecidas ou ganho de peso, e cães com diabetes devem evitar ou consultar o veterinário antes.",
   "symptoms": ["Em excesso: fezes amolecidas ou ganho de peso"],
-  "detail": "A banana é um petisco ocasional seguro, e a textura macia facilita para pets mais velhos. Ela está entre as frutas mais açucaradas, então trate como doce: algumas rodelas, não uma banana inteira, e não dê a casca, que é difícil de digerir e pode causar mal-estar no estômago."
+  "serving": [
+    "Descasque e corte em rodelas do tamanho de uma moeda.",
+    "Amasse um pouco e misture à comida do seu cão ou coloque em um brinquedo recheável, ou congele rodelas para um dia quente.",
+    "Misture com um pouco de manteiga de amendoim somente se o rótulo indicar que ela não tem xilitol.",
+    "Evite banana chips, bolo de banana e outros lanches de banana adoçados ou assados."
+  ],
+  "faq": [
+    {
+      "q": "Cães podem comer casca de banana?",
+      "a": "A casca não é tóxica, mas é difícil de digerir e pode causar vômito ou, raramente, uma obstrução. Jogue fora onde o seu cão não alcance."
+    },
+    {
+      "q": "A banana pode ajudar um cão com o estômago irritado?",
+      "a": "Alguns veterinários sugerem um pouco de banana pelas fibras, mas ela não é um tratamento. Se o vômito ou a diarreia durar mais de um dia, ou se o seu cão parecer mal, ligue para o veterinário."
+    },
+    {
+      "q": "Gatos podem comer banana?",
+      "a": "Ela não é tóxica para gatos, e provar um pouquinho não faz mal. Os gatos não sentem o sabor doce e precisam de carne, então a maioria não demonstra interesse, e não há benefício em oferecer."
+    }
+  ]
 }

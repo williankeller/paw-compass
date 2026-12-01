@@ -4,6 +4,27 @@
     "dog": "Hidratante e segura. Sirva a polpa sem sementes e sem a casca.",
     "cat": "Segura em pequenas quantidades de polpa sem sementes."
   },
+  "detail": "A polpa da melancia tem cerca de 92% de água e cerca de 50 calorias por xícara, com vitaminas A, B6 e C, o que a torna um petisco de verão favorito de muitos cães. Tire todas as sementes e não dê a casca: a casca verde e dura é difícil de digerir e pode causar mal-estar no estômago ou, nos cães mais comilões que engolem sem mastigar, uma obstrução. Pedaços congelados são um petisco fácil para dias quentes.",
+  "amount": "Limite a alguns pedacinhos por vez, dentro da cota de 10% para petiscos: uns dois cubinhos para um cão pequeno, um punhadinho para um cão grande. Muito de uma vez pode causar diarreia por causa do açúcar e das fibras.",
   "symptoms": ["Casca ou muitas sementes: mal-estar no estômago ou obstrução"],
-  "detail": "A polpa da melancia é quase toda água e é um petisco de verão favorito de muitos cães. Tire todas as sementes e não dê a casca: a casca verde e dura é difícil de digerir e pode causar problemas gastrointestinais ou, nos cães mais comilões que engolem sem mastigar, uma obstrução. Pedaços congelados são um petisco fácil para dias quentes."
+  "serving": [
+    "Use melancia sem sementes ou retire as sementes, e corte fora a casca.",
+    "Corte em cubinhos do tamanho de uma mordida, ou congele-os para um petisco refrescante.",
+    "Bata no liquidificador e congele em forminhas de gelo para um lanche gelado simples.",
+    "Evite balas de melancia, bebidas saborizadas e qualquer coisa com açúcar adicionado ou xilitol."
+  ],
+  "faq": [
+    {
+      "q": "Cães podem comer sementes de melancia?",
+      "a": "Uma ou duas sementes engolidas geralmente não fazem mal, mas muitas sementes podem causar obstrução intestinal, principalmente em cães pequenos. Usar melancia sem sementes ou retirar as sementes evita o problema."
+    },
+    {
+      "q": "Cães podem comer a casca da melancia?",
+      "a": "Ela não é tóxica, mas é difícil de digerir, e pedaços grandes podem causar vômito, diarreia ou obstrução. Corte fora antes de compartilhar."
+    },
+    {
+      "q": "Gatos podem comer melancia?",
+      "a": "Um pedacinho de polpa sem sementes é seguro para gatos. A maioria dos gatos não se interessa por frutas, então não há necessidade de oferecer."
+    }
+  ]
 }

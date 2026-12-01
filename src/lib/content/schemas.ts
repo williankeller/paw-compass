@@ -33,6 +33,10 @@ export const safetyEntrySchema = z.strictObject({
   emergencyHref: internalHref.optional(),
   /** Where the verdict was checked. Required for new entries (see CONTRIBUTING.md). */
   sources: z.array(sourceSchema).optional(),
+  /** Slugs of related entries in the same collection, linked from the page. */
+  related: z.array(z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, "must be a slug")).optional(),
+  /** Date (YYYY-MM-DD) the facts were last checked against the sources. */
+  reviewed: z.iso.date().optional(),
 });
 
 const safetyTextBase = {
@@ -48,6 +52,20 @@ export const foodTextSchema = z.strictObject({
   ...safetyTextBase,
   /** Short display name for chips and lists (defaults to name). */
   short: text.optional(),
+  // Optional long-form sections. Each one renders under its own heading.
+  /** How much is a problem (or, for safe foods, how much is fine). */
+  amount: text.optional(),
+  /** When signs usually show up after eating it. */
+  timeline: text.optional(),
+  /** Ordered steps if a pet ate it. */
+  whatToDo: z.array(text).min(1).optional(),
+  /** How to share it safely (safe and caution foods). */
+  serving: z.array(text).min(1).optional(),
+  /** Extra questions and answers, also published as FAQ structured data. */
+  faq: z
+    .array(z.strictObject({ q: text, a: text }))
+    .min(1)
+    .optional(),
 });
 
 export const plantTextSchema = z.strictObject({

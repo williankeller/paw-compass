@@ -4,6 +4,28 @@
     "dog": "Toxic in all forms: raw, cooked, powdered, and in leftovers or baby food.",
     "cat": "Toxic, and cats are even more sensitive than dogs."
   },
+  "detail": "Onions and the rest of the allium family (leeks, chives, shallots) contain sulfur compounds that damage red blood cells, which can cause anemia days after a pet eats them. Onion powder in soups, broths and seasoning counts too, and is how most accidental exposures happen. Cats are the most sensitive species; a small amount of onion-seasoned food can be enough to harm them.",
+  "amount": "For dogs, the Merck Veterinary Manual reports signs after about 15 to 30 g of raw onion per kg of body weight, roughly one medium onion for a 20 lb (9 kg) dog. Cats are far more sensitive: harm has been reported after 5 g/kg of raw onion, or less than a teaspoon of cooked onion. Dried onion, onion powder and soup mixes are much more concentrated than fresh onion, so a small amount goes a long way. Small amounts eaten daily can also add up.",
   "symptoms": ["Weakness", "Pale gums", "Fast breathing", "Dark urine", "Vomiting"],
-  "detail": "Onions (with the whole allium family: leeks, chives, shallots) damage red blood cells and can cause anemia days after ingestion. Onion powder in soups, broths and seasoning counts too, which is how most accidental exposures happen. Cats are especially sensitive; a small amount of onion-seasoned food can be enough to harm them."
+  "timeline": "Red blood cell damage starts within 24 hours, but visible signs usually take a few days: anemia typically peaks 3 to 5 days after eating. That delay makes it easy to miss the connection, so mention any onion your pet ate when you see the vet.",
+  "whatToDo": [
+    "Estimate how much onion (or onion powder, soup mix, gravy or seasoned food) was eaten, and when.",
+    "Call your vet or a pet poison hotline. If it was recent, the vet may induce vomiting.",
+    "For larger exposures, your vet may recheck red blood cells over the next few days.",
+    "Watch for weakness, pale or yellow gums, fast breathing, red or brown urine, and low energy for up to a week."
+  ],
+  "faq": [
+    {
+      "q": "Is cooked onion safe for pets?",
+      "a": "No. Cooking does not destroy the compounds that damage red blood cells. Cooked, fried, dried and powdered onion are all toxic."
+    },
+    {
+      "q": "My dog ate food cooked with a little onion. Is that an emergency?",
+      "a": "A small amount in a large dog's portion is unlikely to cause trouble, but cats and small dogs are more at risk, and gravy, soup and baby food can contain concentrated onion powder. Call your vet with what was eaten and your pet's weight."
+    },
+    {
+      "q": "Are chives, leeks and shallots dangerous too?",
+      "a": "Yes. They are in the same allium family and damage red blood cells the same way."
+    }
+  ]
 }

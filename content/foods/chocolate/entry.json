@@ -3,5 +3,21 @@
     "dog": "danger",
     "cat": "danger"
   },
-  "emergencyHref": "/dog-ate-chocolate"
+  "emergencyHref": "/dog-ate-chocolate",
+  "related": ["coffee", "xylitol", "macadamia-nuts", "grapes"],
+  "sources": [
+    {
+      "name": "Merck Veterinary Manual: chocolate toxicosis in animals",
+      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/chocolate-toxicosis-in-animals"
+    },
+    {
+      "name": "Pet Poison Helpline: chocolate",
+      "url": "https://www.petpoisonhelpline.com/poison/chocolate/"
+    },
+    {
+      "name": "ASPCA Animal Poison Control: people foods to avoid",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets"
+    }
+  ],
+  "reviewed": "2026-11-30"
 }

@@ -4,11 +4,38 @@
     "dog": "A polpa tem risco apenas leve, mas o caroço, a casca e o alto teor de gordura são perigos reais.",
     "cat": "Risco leve. Os gatos raramente se interessam; não ofereça de propósito."
   },
+  "detail": "O abacate contém persina, que é seriamente tóxica para aves, coelhos, cavalos e animais de criação, mas apenas levemente irritante para a maioria dos cães e gatos; o Merck Veterinary Manual descreve os cães como relativamente resistentes. Os perigos maiores são o caroço (do tamanho exato para causar engasgo e obstrução intestinal) e o alto teor de gordura da fruta, que pode desencadear pancreatite. Uma mordida roubada da polpa geralmente não causa problema; um caroço engolido exige ida ao veterinário.",
+  "amount": "Uma pequena mordida de polpa madura dificilmente causa mais do que um leve mal-estar no estômago em um cão ou gato. Quantidades maiores significam muita gordura, o que pode causar vômito, diarreia ou pancreatite, principalmente em cães pequenos ou pets com tendência a isso. O guacamole muitas vezes contém cebola e alho, que são muito mais perigosos do que o próprio abacate. As folhas, a casca e o caroço são as partes com mais persina.",
   "symptoms": [
     "Vômito",
     "Diarreia",
     "Pancreatite por refeições gordurosas",
     "Engasgo ou obstrução pelo caroço"
   ],
-  "detail": "O abacate contém persina, que é muito tóxica para aves, mas apenas levemente irritante para a maioria dos cães e gatos. Os perigos maiores são o caroço (do tamanho exato para causar engasgo e obstrução intestinal) e o alto teor de gordura da fruta, que pode desencadear pancreatite. Uma mordida roubada da polpa geralmente não causa problema; um caroço engolido exige ida ao veterinário."
+  "timeline": "O mal-estar no estômago causado pela polpa geralmente aparece em poucas horas. Um caroço engolido pode causar vômito, esforço para evacuar, dor abdominal ou perda de apetite ao longo de um ou dois dias, enquanto ele passa pelo intestino ou fica preso.",
+  "whatToDo": [
+    "Veja se o caroço sumiu. Se o seu pet pode tê-lo engolido, ligue para o veterinário: caroços podem obstruir o intestino.",
+    "Se ele comeu guacamole ou outro molho cremoso, confira os ingredientes em busca de cebola e alho e informe o veterinário.",
+    "Se foi só uma pequena mordida de polpa, ofereça água e fique atento a vômito ou diarreia.",
+    "Se você tem aves, coelhos ou outros animais pequenos, mantenha todo abacate longe deles: pode ser fatal."
+  ],
+  "serving": [
+    "Não há necessidade de dar abacate de propósito; ele não acrescenta nada que falte em uma dieta equilibrada.",
+    "Se um pedaço cair no chão, a polpa madura, sem casca e sem caroço, é a parte menos arriscada.",
+    "Guarde caroços e cascas de abacate em uma lixeira fechada; os cães adoram roubá-los e mastigá-los."
+  ],
+  "faq": [
+    {
+      "q": "Óleo de abacate na ração é seguro?",
+      "a": "Sim, nas quantidades usadas em rações comerciais. O óleo não tem os riscos do caroço, e a persina fica principalmente nas folhas, na casca e no caroço."
+    },
+    {
+      "q": "O abacate é perigoso para aves?",
+      "a": "Sim, muito. Aves de estimação como periquitos-australianos, canários e calopsitas podem morrer depois de comer pequenas quantidades de abacate. Nunca dê abacate a aves, coelhos, cavalos ou outros animais de criação."
+    },
+    {
+      "q": "Meu cão engoliu um caroço de abacate. E agora?",
+      "a": "Ligue para o veterinário. O caroço pode ficar preso no estômago ou no intestino e talvez precise ser removido. Fique atento a vômito, esforço para evacuar ou barriga dolorida."
+    }
+  ]
 }

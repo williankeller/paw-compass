@@ -2,5 +2,21 @@
   "verdict": {
     "dog": "danger",
     "cat": "danger"
-  }
+  },
+  "related": ["garlic", "grapes", "chocolate", "potatoes"],
+  "sources": [
+    {
+      "name": "Merck Veterinary Manual: garlic and onion (Allium) toxicosis in animals",
+      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/garlic-and-onion-allium-spp-toxicosis-in-animals"
+    },
+    {
+      "name": "Pet Poison Helpline: onion",
+      "url": "https://www.petpoisonhelpline.com/poison/onion/"
+    },
+    {
+      "name": "ASPCA Animal Poison Control: people foods to avoid",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets"
+    }
+  ],
+  "reviewed": "2026-11-30"
 }

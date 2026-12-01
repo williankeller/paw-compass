@@ -5,11 +5,37 @@
     "dog": "Toxic. Even a few grapes or raisins can cause acute kidney failure in some dogs.",
     "cat": "Assumed toxic. Evidence is thinner for cats, so treat any amount as an emergency."
   },
+  "detail": "Grapes, raisins, sultanas and Zante currants can cause sudden kidney failure in dogs, and sensitivity varies unpredictably between individual animals: some dogs react to a handful. The likely toxic compound, tartaric acid, was only identified recently; dogs excrete it poorly, so it builds up in the kidneys. There is no established safe amount, so any ingestion warrants a call to your vet.",
+  "amount": "There is no known safe amount. The Merck Veterinary Manual notes that, in general, more than one grape or raisin per 10 lb (4.5 kg) of body weight may contain enough tartaric acid to put the kidneys at risk, but the content varies from fruit to fruit. Raisins are concentrated, so they are at least as risky as fresh grapes. Treat any amount as worth a call to your vet.",
   "symptoms": [
     "Vomiting",
     "Lethargy",
     "Loss of appetite",
     "Drinking or urinating more or less than usual"
   ],
-  "detail": "Grapes, raisins, sultanas and currants can cause sudden kidney failure in dogs, and sensitivity varies unpredictably between individual animals: some dogs react to a handful. The toxic mechanism (likely tartaric acid) was only recently identified. There is no established safe amount, so any ingestion warrants a call to your vet."
+  "timeline": "Most affected dogs vomit or have diarrhea within 6 to 12 hours. Lethargy, loss of appetite, belly pain and thirst can follow, and kidney failure can develop within 24 to 72 hours. Once a dog stops producing urine, survival is unlikely even with dialysis, which is why vets treat early, before signs appear.",
+  "whatToDo": [
+    "Call your vet or a pet poison hotline right away, even if your dog seems completely normal.",
+    "Note roughly how many grapes or raisins were eaten, and when, and keep any packaging (raisins hide in trail mix, cereal, baked goods and bagels).",
+    "Do not wait for symptoms. Vets usually induce vomiting and may give IV fluids for at least 48 hours with kidney blood tests.",
+    "Watch for vomiting, diarrhea, low energy and changes in drinking or urination over the next three days."
+  ],
+  "faq": [
+    {
+      "q": "My dog ate one grape. Should I worry?",
+      "a": "Call your vet. One grape is unlikely to harm a large dog, but there is no proven safe amount and sensitivity varies between dogs. Your vet can weigh the risk with your dog's size."
+    },
+    {
+      "q": "Are currants dangerous?",
+      "a": "Dried Zante currants are tiny grapes and are dangerous. True currants (the Ribes berries used for blackcurrant jam) have not been linked to kidney injury, but labels often do not make the difference clear, so check with your vet."
+    },
+    {
+      "q": "Are grapes dangerous for cats?",
+      "a": "There are anecdotal reports of kidney failure in cats, but no published cases. We rate grapes as dangerous for cats too and recommend calling your vet."
+    },
+    {
+      "q": "What about tamarind and cream of tartar?",
+      "a": "Both contain high levels of tartaric acid, and tamarind has caused kidney failure in dogs. Keep them away from dogs as well."
+    }
+  ]
 }

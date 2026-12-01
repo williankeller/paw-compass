@@ -4,6 +4,27 @@
     "dog": "Safe in moderation. High in sugar, so keep it to a few slices.",
     "cat": "Safe, but sugary and rarely interesting to cats."
   },
+  "detail": "Bananas are a safe occasional treat for dogs, with potassium, vitamin B6, vitamin C and fiber, and their soft texture makes them easy for older pets. They are among the more sugary fruits, so treat them like candy: a few slices, not a whole banana. Skip the peel, which is not toxic but is hard to digest and can upset the stomach or, in rare cases, cause a blockage.",
+  "amount": "Treats, bananas included, should stay under 10% of your pet's daily calories. In practice that means a couple of thin slices for a small dog and up to a few inches of banana for a large dog, not every day. Too much can cause soft stool or weight gain, and dogs with diabetes should skip it or check with the vet first.",
   "symptoms": ["Excess: soft stool or weight gain"],
-  "detail": "Bananas are a safe occasional treat, and their soft texture makes them easy for older pets. They are among the more sugary fruits, so treat them like candy: a few slices, not a whole banana, and skip the peel, which is hard to digest and can cause an upset stomach."
+  "serving": [
+    "Peel it, and slice it into coin-sized pieces.",
+    "Mash a little into your dog's food or a stuffable toy, or freeze slices for a hot day.",
+    "Mix with a small amount of peanut butter only if the label is xylitol-free.",
+    "Skip banana chips, banana bread and other sweetened or baked banana snacks."
+  ],
+  "faq": [
+    {
+      "q": "Can dogs eat banana peels?",
+      "a": "Peels are not toxic, but they are tough to digest and can cause vomiting or, rarely, a blockage. Throw them away where your dog cannot reach them."
+    },
+    {
+      "q": "Can bananas help a dog's upset stomach?",
+      "a": "Some vets suggest a little banana for its fiber, but it is not a treatment. If vomiting or diarrhea lasts more than a day, or your dog seems unwell, call your vet."
+    },
+    {
+      "q": "Can cats eat bananas?",
+      "a": "They are not toxic to cats, and a small taste is fine. Cats cannot taste sweetness and need meat, so most show no interest, and there is no benefit to offering it."
+    }
+  ]
 }

@@ -4,6 +4,28 @@
     "dog": "Toxic. More concentrated than onion; garlic bread and seasoning count.",
     "cat": "Toxic, with cats more sensitive than dogs. Avoid entirely."
   },
+  "detail": "Garlic is in the same allium family as onions and, according to the Merck Veterinary Manual, is 3 to 5 times more toxic. It damages red blood cells, and signs can be delayed by days, which makes it easy to miss the connection. Despite folk claims about garlic for fleas, veterinary sources are clear: it should not be fed to dogs or cats in any form.",
+  "amount": "Because garlic is 3 to 5 times more potent than onion, a much smaller amount causes the same harm. For dogs, signs have been reported after 15 to 30 g of raw onion per kg; the equivalent for garlic is roughly a fifth to a third of that. Cats are more sensitive still. Garlic powder, garlic salt, garlic bread and supplements are concentrated, so even a seasoning can matter for a cat or small dog.",
   "symptoms": ["Weakness", "Pale gums", "Fast heart rate", "Vomiting", "Collapse in severe cases"],
-  "detail": "Garlic is in the same allium family as onions and is several times more concentrated. It damages red blood cells, and signs can be delayed by days, which makes it easy to miss the connection. Despite folk claims about garlic for fleas, veterinary sources are clear: it should not be fed to dogs or cats in any form."
+  "timeline": "Visible signs usually take a few days. Red blood cell damage starts within 24 hours and anemia typically develops 3 to 5 days after eating, with weakness, pale gums and fast breathing.",
+  "whatToDo": [
+    "Estimate how much garlic was eaten and in what form (raw cloves, powder, garlic bread, a supplement), and when.",
+    "Call your vet or a pet poison hotline. For a recent, significant amount, the vet may induce vomiting.",
+    "Ask whether a follow-up blood test makes sense, since anemia can show up days later.",
+    "Watch for weakness, pale or yellow gums, fast breathing, dark urine and collapse for up to a week."
+  ],
+  "faq": [
+    {
+      "q": "Is garlic good for fleas?",
+      "a": "No. There is no good evidence that garlic repels fleas, and it can damage red blood cells. Ask your vet for a proven flea preventive."
+    },
+    {
+      "q": "Some dog treats contain garlic. Are they safe?",
+      "a": "A few products include small amounts of garlic. Veterinary toxicology sources do not set a safe daily amount for pets, so we recommend avoiding garlic in any form, especially for cats."
+    },
+    {
+      "q": "My dog ate a piece of garlic bread. What should I do?",
+      "a": "One bite for a large dog is unlikely to cause anemia, but garlic bread is also buttery and can upset the stomach. Call your vet with the amount and your dog's weight, especially for small dogs."
+    }
+  ]
 }

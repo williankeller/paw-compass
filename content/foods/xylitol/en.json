@@ -5,6 +5,28 @@
     "dog": "Extremely toxic. Found in sugar-free gum, candy, and some peanut butters.",
     "cat": "Toxicity in cats is not well established, but avoid it: there is no upside."
   },
+  "detail": "Xylitol is a sugar alcohol that triggers a massive insulin release in dogs, crashing their blood sugar, and larger doses can cause liver failure. It hides in sugar-free gum, mints, candy, some peanut butters and baked goods, toothpaste, chewable vitamins, and even some liquid medicines. Even one or two pieces of gum can be an emergency for a small dog.",
+  "amount": "Very little. The Merck Veterinary Manual reports low blood sugar in dogs above about 100 mg per kg of body weight (45 mg per lb), and liver failure in some dogs above 500 mg/kg. The amount per piece varies widely between brands, and with some gums one or two pieces are enough to reach that range for a 10 lb (4.5 kg) dog. Check the label or call the manufacturer if you are unsure.",
   "symptoms": ["Vomiting", "Weakness", "Stumbling", "Collapse", "Seizures"],
-  "detail": "Xylitol triggers a massive insulin release in dogs, crashing their blood sugar within 30 to 60 minutes, and larger doses can cause liver failure. It hides in sugar-free gum, mints, candy, toothpaste, and some peanut butters, so always check labels before sharing peanut butter. Even one or two pieces of gum can be an emergency for a small dog."
+  "timeline": "Low blood sugar can start within 30 minutes. With some gums, which release xylitol slowly, it can be delayed 12 to 18 hours. Liver damage, if it happens, usually shows signs 24 to 48 hours later, though blood tests can pick it up within 4 to 12 hours.",
+  "whatToDo": [
+    "Treat it as an emergency: call your vet or a pet poison hotline right away and head to a clinic.",
+    "Bring the packaging. The vet needs the product and, ideally, the amount of xylitol per piece.",
+    "Do not make your dog vomit at home. Blood sugar can crash quickly, so vets do this only under supervision.",
+    "Expect blood sugar checks every 1 to 2 hours for at least 12 hours, and liver tests for up to 3 days."
+  ],
+  "faq": [
+    {
+      "q": "What other names does xylitol go by on labels?",
+      "a": "It sometimes appears as birch sugar or birch bark extract. Check the ingredient list of anything labeled sugar-free, low-sugar or keto before sharing it."
+    },
+    {
+      "q": "Which products contain xylitol?",
+      "a": "Sugar-free gum, mints and candy are the most common, but also some peanut and nut butters, baked goods, toothpaste and mouthwash, chewable vitamins, nasal sprays and some liquid medicines made for people."
+    },
+    {
+      "q": "Is xylitol dangerous for cats?",
+      "a": "The Merck Veterinary Manual says cats are not at risk of low blood sugar or liver injury from xylitol. We still rate it caution for cats, because the products that contain it are not made for pets."
+    }
+  ]
 }

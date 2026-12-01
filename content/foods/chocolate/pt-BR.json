@@ -4,6 +4,28 @@
     "dog": "Tóxico. Chocolate amargo e chocolate para culinária são os mais perigosos, mas nenhuma quantidade é segura.",
     "cat": "Tóxico. Os gatos raramente procuram, mas é igualmente perigoso para eles."
   },
+  "detail": "O chocolate contém teobromina e cafeína, que cães e gatos eliminam muito mais devagar do que as pessoas: nos cães, a meia-vida da teobromina é de cerca de 17,5 horas. Quanto mais amargo o chocolate, maior a dose, então chocolate para culinária e cacau em pó são os piores, e o chocolate branco quase não conta. Se o seu pet comeu chocolate, ligue para o veterinário informando o tipo e a quantidade ingerida; o tratamento funciona melhor nas primeiras duas horas.",
+  "amount": "Depende do peso do cão e do tipo de chocolate. O Merck Veterinary Manual aponta sinais leves (vômito, diarreia, sede) a partir de cerca de 20 mg de teobromina e cafeína por kg de peso corporal, efeitos no coração com 40 a 50 mg/kg e convulsões com 60 mg/kg ou mais. Por grama, o chocolate ao leite tem cerca de 2,3 mg, o chocolate meio amargo ou amargo de 5,3 a 5,6 mg, o chocolate para culinária sem açúcar cerca de 15,5 mg e o cacau em pó cerca de 28,5 mg. Então, para um cão de 9 kg, cerca de 80 g de chocolate ao leite ou cerca de 33 g de chocolate amargo já estão na faixa em que os sinais começam. Nossa calculadora de toxicidade do chocolate faz essa conta para você.",
   "symptoms": ["Vômito", "Diarreia", "Coração acelerado", "Agitação", "Tremores", "Convulsões"],
-  "detail": "O chocolate contém teobromina e cafeína, que cães e gatos metabolizam muito mais devagar do que as pessoas. Quanto mais amargo o chocolate, maior a dose: chocolate para culinária e cacau em pó são os piores. Se o seu pet comeu chocolate, ligue para o veterinário informando o tipo e a quantidade ingerida; o tratamento é mais eficaz quando feito cedo."
+  "timeline": "Os sinais costumam começar 6 a 12 horas após a ingestão, primeiro com sede, vômito, diarreia e agitação, e podem evoluir para tremores, batimentos cardíacos acelerados ou irregulares e convulsões. Como a teobromina permanece muito tempo no organismo, os sinais podem durar um dia ou mais.",
+  "whatToDo": [
+    "Descubra o que foi ingerido: o tipo de chocolate, mais ou menos quanto e quando. Guarde a embalagem.",
+    "Ligue para o seu veterinário ou procure uma clínica veterinária 24 horas imediatamente, mesmo que o seu pet pareça bem. O tratamento precoce é o mais eficaz.",
+    "Não faça o seu pet vomitar a menos que um veterinário oriente. O veterinário induz o vômito com segurança, de preferência até cerca de 2 horas após a ingestão.",
+    "Fique atento a agitação, vômito, coração acelerado ou tremores, e vá a uma clínica de emergência se algum deles aparecer."
+  ],
+  "faq": [
+    {
+      "q": "O chocolate branco é perigoso para cães?",
+      "a": "O chocolate branco quase não tem teobromina, então a intoxicação é muito improvável. Mesmo assim, ele é gorduroso e açucarado e pode causar vômito, diarreia ou pancreatite, então ligue para o veterinário se o pet comeu muito."
+    },
+    {
+      "q": "Meu cão comeu chocolate e parece bem. Está tudo certo?",
+      "a": "Não necessariamente. Os sinais costumam levar 6 a 12 horas para aparecer, e a janela para remover o chocolate são as primeiras duas horas. Ligue para o veterinário informando o tipo e a quantidade em vez de esperar."
+    },
+    {
+      "q": "Cobertura de jardim feita de casca de cacau e cacau em pó também são perigosos?",
+      "a": "Sim. O cacau em pó é a forma mais concentrada de todas, e a cobertura morta (mulch) feita de casca de amêndoa de cacau pode conter teobromina suficiente para intoxicar um cão que a coma no jardim."
+    }
+  ]
 }

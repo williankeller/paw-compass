@@ -133,7 +133,12 @@ value with what your sources say.
    ```
 
    `verdict` is one of `"safe"`, `"caution"`, or `"danger"` for each species.
-   Optional: `emergencyHref`, an internal link to a "my pet just ate this" page.
+   Optional fields:
+   - `emergencyHref`: an internal link to a "my pet just ate this" page.
+   - `related`: slugs of other foods to link from the page, like
+     `["almonds", "macadamia-nuts"]`.
+   - `reviewed`: the date you checked the facts against the sources, as
+     `"YYYY-MM-DD"`. It is shown on the page.
 
 3. Create `content/foods/pistachios/en.json`:
 
@@ -150,6 +155,20 @@ value with what your sources say.
    ```
 
    Optional: `short`, a shorter name for chips and lists.
+
+   Pages with more depth help readers and search engines most. These optional
+   fields each render as their own section (see `content/foods/grapes/en.json`
+   for a full example):
+
+   | Field      | Shape                  | Section                                           |
+   | ---------- | ---------------------- | ------------------------------------------------- |
+   | `amount`   | text                   | How much is too much (doses from sources)         |
+   | `timeline` | text                   | When signs show up                                |
+   | `whatToDo` | list of steps          | What to do if your pet ate it                     |
+   | `serving`  | list of tips           | How to share it safely (safe or caution)          |
+   | `faq`      | list of `{ "q", "a" }` | Common questions, also sent to search as FAQ data |
+
+   Every number in these sections must come from one of the entry's `sources`.
 
 4. Run `npm run dev` and open `/foods/pistachios`, then `npm run check`.
 

@@ -105,6 +105,16 @@ describe("links", () => {
     expect(routeExists(href)).toBe(true);
   });
 
+  it("related foods point to existing foods, not to themselves", () => {
+    const slugs = new Set(getFoods().map((f) => f.slug));
+    for (const f of getFoods()) {
+      for (const r of f.related) {
+        expect(slugs.has(r), `foods/${f.slug} -> ${r}`).toBe(true);
+        expect(r, `foods/${f.slug}`).not.toBe(f.slug);
+      }
+    }
+  });
+
   it("related links always come with a label", () => {
     for (const c of getGearCategories()) {
       for (const p of c.picks)

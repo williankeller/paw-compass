@@ -4,6 +4,8 @@
     "dog": "Tóxico. Mais concentrado que a cebola; pão de alho e temperos também contam.",
     "cat": "Tóxico, e os gatos são mais sensíveis que os cães. Evite totalmente."
   },
+  "detail": "O alho é da mesma família das cebolas (allium) e, segundo o Merck Veterinary Manual, é 3 a 5 vezes mais tóxico. Ele danifica os glóbulos vermelhos, e os sinais podem demorar dias para aparecer, o que torna fácil não perceber a ligação. Apesar das crenças populares sobre alho contra pulgas, as fontes veterinárias são claras: ele não deve ser dado a cães ou gatos de nenhuma forma.",
+  "amount": "Como o alho é 3 a 5 vezes mais potente que a cebola, uma quantidade bem menor causa o mesmo dano. Em cães, há relatos de sinais com 15 a 30 g de cebola crua por kg; o equivalente para o alho é mais ou menos de um quinto a um terço disso. Os gatos são ainda mais sensíveis. Alho em pó, sal de alho, pão de alho e suplementos são concentrados, então até um tempero pode fazer diferença para um gato ou um cão pequeno.",
   "symptoms": [
     "Fraqueza",
     "Gengivas pálidas",
@@ -11,5 +13,25 @@
     "Vômito",
     "Colapso em casos graves"
   ],
-  "detail": "O alho é da mesma família das cebolas (alliums) e é várias vezes mais concentrado. Ele danifica os glóbulos vermelhos, e os sinais podem demorar dias para aparecer, o que torna fácil não perceber a ligação. Apesar das crenças populares sobre alho contra pulgas, as fontes veterinárias são claras: ele não deve ser dado a cães ou gatos de nenhuma forma."
+  "timeline": "Os sinais visíveis geralmente levam alguns dias. O dano aos glóbulos vermelhos começa em até 24 horas e a anemia costuma se desenvolver 3 a 5 dias após a ingestão, com fraqueza, gengivas pálidas e respiração acelerada.",
+  "whatToDo": [
+    "Estime quanto alho foi ingerido e em que forma (dentes crus, em pó, pão de alho, um suplemento), e quando.",
+    "Ligue para o seu veterinário ou procure uma clínica veterinária 24 horas. Se a quantidade foi significativa e a ingestão recente, o veterinário pode induzir o vômito.",
+    "Pergunte se vale a pena fazer um exame de sangue de acompanhamento, já que a anemia pode aparecer dias depois.",
+    "Fique atento a fraqueza, gengivas pálidas ou amareladas, respiração acelerada, urina escura e colapso por até uma semana."
+  ],
+  "faq": [
+    {
+      "q": "Alho é bom contra pulgas?",
+      "a": "Não. Não há boas evidências de que o alho afaste pulgas, e ele pode danificar os glóbulos vermelhos. Peça ao veterinário um antipulgas de eficácia comprovada."
+    },
+    {
+      "q": "Alguns petiscos para cães contêm alho. Eles são seguros?",
+      "a": "Alguns produtos incluem pequenas quantidades de alho. As fontes de toxicologia veterinária não definem uma quantidade diária segura para pets, então recomendamos evitar alho de qualquer forma, principalmente para gatos."
+    },
+    {
+      "q": "Meu cão comeu um pedaço de pão de alho. O que devo fazer?",
+      "a": "Uma mordida dificilmente causa anemia em um cão grande, mas o pão de alho também é amanteigado e pode irritar o estômago. Ligue para o veterinário informando a quantidade e o peso do seu cão, principalmente se for um cão pequeno."
+    }
+  ]
 }

@@ -113,7 +113,16 @@
     "signs": "Sinais de alerta",
     "sources": "Fontes: orientações da ASPCA Animal Poison Control sobre alimentos humanos, Manual Veterinário Merck e Pet Poison Helpline. As avaliações são conservadoras de propósito: quando as evidências são fracas, escolhemos a classificação mais rigorosa.",
     "more": "Mais alimentos",
-    "seeAll": "Ver todos os alimentos"
+    "seeAll": "Ver todos os alimentos",
+    "amountHeading": "Quanto é demais?",
+    "timelineHeading": "Quando os sinais aparecem",
+    "whatToDoHeading": "O que fazer se o seu pet comeu",
+    "servingHeading": "Como oferecer com segurança",
+    "faqHeading": "Perguntas frequentes",
+    "sourcesHeading": "Fontes",
+    "sourcesNote": "As avaliações são conservadoras de propósito: quando as evidências são fracas, escolhemos a classificação mais rigorosa.",
+    "reviewed": "Revisado em {date}",
+    "related": "Alimentos relacionados"
   },
   "plants": {
     "metaTitle": "Plantas tóxicas e seguras para cães e gatos",

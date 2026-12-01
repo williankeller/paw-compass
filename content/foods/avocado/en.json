@@ -4,11 +4,38 @@
     "dog": "The flesh is only mildly risky, but the pit, skin and high fat are real hazards.",
     "cat": "Mildly risky. Cats rarely want it; do not offer it deliberately."
   },
+  "detail": "Avocado contains persin, which is seriously toxic to birds, rabbits, horses and livestock but only mildly irritating to most dogs and cats; the Merck Veterinary Manual describes dogs as relatively resistant. The bigger dangers are the pit (a perfect size for choking and intestinal blockage) and the fruit's high fat content, which can trigger pancreatitis. A stolen bite of flesh is usually fine; a swallowed pit is a vet visit.",
+  "amount": "A small bite of ripe flesh is unlikely to cause more than a mild stomach upset in a dog or cat. Larger amounts mean a lot of fat, which can cause vomiting, diarrhea or pancreatitis, especially in small dogs or pets prone to it. Guacamole often contains onion and garlic, which are far more dangerous than the avocado itself. The leaves, skin and pit contain the most persin.",
   "symptoms": [
     "Vomiting",
     "Diarrhea",
     "Pancreatitis from fatty meals",
     "Choking or blockage from the pit"
   ],
-  "detail": "Avocado contains persin, which is seriously toxic to birds but only mildly irritating to most dogs and cats. The bigger dangers are the pit (a perfect choking and intestinal-blockage size) and the fruit's high fat content, which can trigger pancreatitis. A stolen bite of flesh is usually fine; a swallowed pit is a vet visit."
+  "timeline": "Stomach upset from the flesh usually shows within a few hours. A swallowed pit may cause vomiting, straining, belly pain or a loss of appetite over the next day or two, as it moves through or gets stuck.",
+  "whatToDo": [
+    "Check whether the pit is missing. If your pet may have swallowed it, call your vet: pits can block the intestines.",
+    "If guacamole or a dip was eaten, check the ingredients for onion and garlic and tell your vet.",
+    "For a small bite of flesh, offer water and watch for vomiting or diarrhea.",
+    "If you have pet birds, rabbits or other small animals, keep all avocado away from them: it can be fatal."
+  ],
+  "serving": [
+    "There is no need to feed avocado on purpose; it adds nothing a balanced diet lacks.",
+    "If a piece falls on the floor, ripe flesh only, without skin or pit, is the least risky part.",
+    "Keep avocado pits and skins in a closed bin; dogs love to steal and chew them."
+  ],
+  "faq": [
+    {
+      "q": "Is avocado oil in dog food safe?",
+      "a": "Yes, in the amounts used in commercial pet food. The oil does not carry the risks of the pit, and persin is mostly in the leaves, skin and pit."
+    },
+    {
+      "q": "Is avocado dangerous for birds?",
+      "a": "Yes, very. Pet birds such as budgies, canaries and cockatiels can die after eating small amounts of avocado. Never feed it to birds, rabbits, horses or other livestock."
+    },
+    {
+      "q": "My dog swallowed an avocado pit. What now?",
+      "a": "Call your vet. The pit can get stuck in the stomach or intestines and may need to be removed. Watch for vomiting, straining or a painful belly."
+    }
+  ]
 }

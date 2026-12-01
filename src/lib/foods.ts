@@ -21,6 +21,13 @@ export type FoodEntry = {
   /** Optional link to a dedicated "just ate this" emergency guide. */
   emergencyHref?: string;
   sources: Source[];
+  related: string[];
+  reviewed?: string;
+  amount?: string;
+  timeline?: string;
+  whatToDo?: string[];
+  serving?: string[];
+  faq?: { q: string; a: string }[];
 };
 
 /** All foods, sorted by slug. */
@@ -36,6 +43,13 @@ export const getFoods = cachedByLocale((locale: Locale): FoodEntry[] =>
       detail: text.detail,
       emergencyHref: entry.emergencyHref,
       sources: entry.sources ?? [],
+      related: entry.related ?? [],
+      reviewed: entry.reviewed,
+      amount: text.amount,
+      timeline: text.timeline,
+      whatToDo: text.whatToDo,
+      serving: text.serving,
+      faq: text.faq,
     }),
   ),
 );

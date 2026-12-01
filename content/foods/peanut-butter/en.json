@@ -4,9 +4,30 @@
     "dog": "Fine in moderation, but ONLY if it is xylitol-free. Check the label every time.",
     "cat": "Not toxic but sticky, fatty and easy to choke on. Cats gain nothing from it."
   },
+  "detail": "Plain peanut butter is a beloved dog treat and pill vehicle, and in small amounts it is fine, with protein, healthy fats and vitamins B and E. The critical check is the ingredient list: some brands use xylitol, sometimes listed as birch sugar, which is extremely toxic to dogs. It is also calorie-dense and often salted, so keep it to a lick, not a spoonful, especially for small or overweight pets.",
+  "amount": "Peanut butter has about 90 to 100 calories per tablespoon, so it quickly eats into the 10% treat allowance. A good rule is about half a teaspoon for a small dog and up to a teaspoon or two for a large dog, not every day. Large amounts of fat can trigger pancreatitis.",
   "symptoms": [
     "If it contains xylitol: weakness, collapse, seizures",
     "Otherwise: stomach upset from excess fat"
   ],
-  "detail": "Plain peanut butter is a beloved dog treat and pill vehicle, and in small amounts it is fine. The critical check is the ingredient list: a growing number of brands use xylitol, which is extremely toxic to dogs. It is also calorie-dense, so keep it to a lick, not a spoonful, especially for small or overweight pets."
+  "serving": [
+    "Read the label every time: skip any jar with xylitol or birch sugar.",
+    "Choose plain, unsalted peanut butter without added sugar or sweeteners.",
+    "Spread a thin layer in a stuffable toy or lick mat, or use a dab to hide a pill.",
+    "Avoid chunky styles for small dogs, and peanut butter cups or cookies, which can contain chocolate."
+  ],
+  "faq": [
+    {
+      "q": "How do I know if peanut butter has xylitol?",
+      "a": "Read the ingredient list for xylitol, birch sugar or birch bark extract. Jars labeled sugar-free, low-sugar, keto or diabetic-friendly are the most likely to contain it."
+    },
+    {
+      "q": "My dog ate peanut butter with xylitol. What should I do?",
+      "a": "Treat it as an emergency. Call your vet or a pet poison hotline right away and bring the jar: blood sugar can drop within 30 minutes."
+    },
+    {
+      "q": "Can cats eat peanut butter?",
+      "a": "It is not toxic to cats, but it is sticky, fatty and a choking risk, and cats gain nothing from it. Use a cat treat or a pill pocket instead."
+    }
+  ]
 }

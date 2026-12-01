@@ -2,5 +2,25 @@
   "verdict": {
     "dog": "danger",
     "cat": "danger"
-  }
+  },
+  "related": ["chocolate", "onions", "xylitol", "macadamia-nuts"],
+  "sources": [
+    {
+      "name": "Merck Veterinary Manual: grape, raisin, and tamarind toxicosis in dogs",
+      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/grape-raisin-and-tamarind-vitis-spp-tamarindus-spp-toxicosis-in-dogs"
+    },
+    {
+      "name": "Pet Poison Helpline: grapes",
+      "url": "https://www.petpoisonhelpline.com/poison/grapes/"
+    },
+    {
+      "name": "Pet Poison Helpline: raisins",
+      "url": "https://www.petpoisonhelpline.com/poison/raisins/"
+    },
+    {
+      "name": "ASPCA Animal Poison Control: people foods to avoid",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets"
+    }
+  ],
+  "reviewed": "2026-11-30"
 }

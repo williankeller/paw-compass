@@ -4,6 +4,27 @@
     "dog": "A crunchy, healthy treat. Remove the core and seeds first.",
     "cat": "Safe in small pieces, though most cats are indifferent to fruit."
   },
+  "detail": "Apple flesh is a good low-fat treat for dogs and safe for cats, with fiber and vitamins A and C. Remove the core and seeds: the core and stem are a choking hazard, and the seeds contain trace cyanogenic compounds that matter only in large, chewed quantities, but there is no reason to include them. Slices or small cubes are the right serving shape.",
+  "amount": "A medium apple has about 19 g of sugar, so a whole one is too much for most dogs. A slice or two is a good treat for a medium dog; keep all treats under 10% of daily calories. Too much apple can cause a bellyache or diarrhea.",
   "symptoms": ["Only if core is swallowed: choking or blockage risk"],
-  "detail": "Apple flesh is a good low-fat treat for dogs and safe for cats. Remove the core and seeds: the core is a choking hazard, and seeds contain trace cyanogenic compounds that matter only in large, chewed quantities, but there is no reason to include them. Slices or small cubes are the right serving shape."
+  "serving": [
+    "Wash it well, then remove the core, seeds and stem.",
+    "Cut it into thin slices or small cubes; peeling makes it easier to digest.",
+    "Plain, unsweetened applesauce in small amounts is fine. Skip apple pie and anything with nutmeg or added sugar.",
+    "For a crunchy treat, bake thin cored slices at a low temperature until crisp."
+  ],
+  "faq": [
+    {
+      "q": "My dog ate a whole apple core. Is that dangerous?",
+      "a": "A single core is very unlikely to cause cyanide poisoning, because the seeds release it only when chewed and in larger amounts. The bigger risk is choking or a blockage in small dogs: watch for vomiting, straining or loss of appetite and call your vet if they appear."
+    },
+    {
+      "q": "Can dogs eat apple peel?",
+      "a": "Yes. The peel holds much of the fiber. Peeling only makes it easier to digest for sensitive dogs."
+    },
+    {
+      "q": "Can cats eat apples?",
+      "a": "A small piece of flesh without seeds is safe. Cats need meat and most ignore fruit, so there is no reason to offer it regularly."
+    }
+  ]
 }
