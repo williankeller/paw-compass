@@ -11,17 +11,35 @@ import {
 } from "./pet-age";
 
 describe("dogToHumanYears", () => {
-  it("counts the first year as 15 and the second as 9", () => {
+  it("counts the first year as 15 and the second as 24, for every size", () => {
+    for (const size of ["small", "medium", "large", "giant"] as const) {
+      expect(dogToHumanYears(1, size)).toBe(15);
+      expect(dogToHumanYears(2, size)).toBe(24);
+    }
     expect(dogToHumanYears(0.5)).toBe(7.5);
-    expect(dogToHumanYears(1)).toBe(15);
-    expect(dogToHumanYears(2)).toBe(24);
   });
 
-  it("ages bigger dogs faster after year two", () => {
+  it("matches the AAHA/Zoetis chart", () => {
     expect(dogToHumanYears(3, "small")).toBe(28);
-    expect(dogToHumanYears(3, "medium")).toBe(28.5);
-    expect(dogToHumanYears(3, "large")).toBe(29);
-    expect(dogToHumanYears(3, "giant")).toBe(30);
+    expect(dogToHumanYears(3, "medium")).toBe(28);
+    expect(dogToHumanYears(3, "large")).toBe(30);
+    expect(dogToHumanYears(3, "giant")).toBe(32);
+    expect(dogToHumanYears(10, "large")).toBe(66);
+    expect(dogToHumanYears(16, "large")).toBe(99);
+    expect(dogToHumanYears(20, "large")).toBe(120);
+    expect(dogToHumanYears(10, "giant")).toBe(78);
+    expect(dogToHumanYears(16, "giant")).toBe(123);
+    expect(dogToHumanYears(20, "small")).toBe(96);
+    expect(dogToHumanYears(20, "medium")).toBe(105);
+  });
+
+  it("interpolates between chart rows", () => {
+    expect(dogToHumanYears(10.5, "large")).toBe(69);
+  });
+
+  it("continues past the chart at its last yearly step", () => {
+    expect(dogToHumanYears(17, "giant")).toBe(131);
+    expect(dogToHumanYears(21, "small")).toBe(100);
   });
 
   it("returns 0 for zero or negative ages", () => {
@@ -31,10 +49,12 @@ describe("dogToHumanYears", () => {
 });
 
 describe("catToHumanYears", () => {
-  it("adds 4 human years per year after year two", () => {
+  it("matches the AAHA/Zoetis chart", () => {
+    expect(catToHumanYears(0.5)).toBe(10);
     expect(catToHumanYears(1)).toBe(15);
     expect(catToHumanYears(2)).toBe(24);
     expect(catToHumanYears(3)).toBe(28);
+    expect(catToHumanYears(21)).toBe(100);
   });
 });
 
@@ -52,12 +72,23 @@ describe("life stages", () => {
     expect(dogLifeStage(7, "small")).toBe("mature");
   });
 
-  it("moves a cat through every stage", () => {
+  it("follows the 2021 AAHA/AAFP feline life stages", () => {
     expect(catLifeStage(0.5)).toBe("kitten");
-    expect(catLifeStage(3)).toBe("adult");
+    expect(catLifeStage(1)).toBe("youngAdult");
+    expect(catLifeStage(6.9)).toBe("youngAdult");
     expect(catLifeStage(7)).toBe("mature");
-    expect(catLifeStage(11)).toBe("senior");
-    expect(catLifeStage(15)).toBe("geriatric");
+    expect(catLifeStage(9.9)).toBe("mature");
+    expect(catLifeStage(10)).toBe("senior");
+    expect(catLifeStage(20)).toBe("senior");
+  });
+
+  it.each([
+    ["en", en],
+    ["pt-BR", ptBR],
+  ])("has a %s label for every stage", (_, messages) => {
+    for (const stage of ["kitten", "youngAdult", "mature", "senior"] as const) {
+      expect(messages.petAge.stages[stage]).toBeTruthy();
+    }
   });
 });
 

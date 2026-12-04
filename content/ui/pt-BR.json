@@ -90,7 +90,9 @@
     },
     "dogs": "Cães",
     "cats": "Gatos",
-    "home": "Início"
+    "home": "Início",
+    "sourcesHeading": "Fontes",
+    "reviewed": "Revisado em {date}"
   },
   "finder": {
     "searchLabel": "Buscar",
@@ -173,7 +175,7 @@
     "barHint": "Uma barra de chocolate comum tem cerca de 43 g (1,5 oz).",
     "type": "Tipo de chocolate",
     "typeHint": "Não tem certeza? Escolha a opção mais escura: é melhor a estimativa errar para o lado seguro.",
-    "dose": "~{dose} mg/kg de teobromina",
+    "dose": "~{dose} mg/kg de teobromina e cafeína",
     "types": {
       "white": "Chocolate branco",
       "milk": "Chocolate ao leite",
@@ -184,19 +186,19 @@
     "risk": {
       "minimal": {
         "label": "Abaixo do limite habitual de sintomas",
-        "advice": "Esta dose está abaixo do nível que costuma causar sinais. Observe seu cachorro pelas próximas 12 horas e ligue para o veterinário se notar vômito, agitação ou qualquer coisa fora do normal, ou se a quantidade real puder ser maior do que a informada."
+        "advice": "Esta estimativa está abaixo do nível que costuma causar sinais, mas isso não quer dizer que a dose seja segura: cada cachorro reage de um jeito, e a quantidade ou o tipo de chocolate podem ser diferentes do que você informou. Na dúvida, ligue para o seu veterinário ou para um centro de intoxicação veterinária. Observe seu cachorro pelas próximas 12 horas e ligue na hora se notar vômito, agitação ou qualquer coisa fora do normal."
       },
       "mild": {
         "label": "Risco leve",
-        "advice": "Nesta dose, podem ocorrer mal-estar no estômago e agitação. Por segurança, ligue para o seu veterinário: ele pode dizer se dá para observar em casa ou se é melhor levar o cachorro à clínica."
+        "advice": "Nesta dose, podem ocorrer mal-estar no estômago e agitação. Por segurança, ligue para o seu veterinário ou para um centro de intoxicação veterinária: eles podem dizer se dá para observar em casa ou se é melhor levar o cachorro à clínica."
       },
       "moderate": {
         "label": "Risco moderado",
-        "advice": "Nesta dose, sinais são prováveis: vômito, agitação, coração acelerado. Ligue agora para o seu veterinário: o tratamento precoce faz muita diferença."
+        "advice": "Nesta dose, sinais são prováveis: vômito, agitação, coração acelerado. Ligue agora para o seu veterinário ou para um centro de intoxicação veterinária: o tratamento precoce faz muita diferença."
       },
       "high": {
         "label": "Risco alto",
-        "advice": "Esta é uma dose perigosa, com risco real de alterações no ritmo do coração. Procure seu veterinário ou uma clínica de emergência imediatamente: não espere aparecerem sintomas."
+        "advice": "Esta é uma dose perigosa, com risco real de alterações no ritmo do coração. Procure seu veterinário, uma clínica de emergência ou um centro de intoxicação veterinária imediatamente: não espere aparecerem sintomas."
       },
       "emergency": {
         "label": "Emergência",
@@ -206,14 +208,14 @@
   },
   "chocolateTool": {
     "metaTitle": "Calculadora de intoxicação por chocolate para cães",
-    "metaDescription": "Meu cachorro comeu chocolate: é perigoso? Informe o peso do cachorro, o tipo e a quantidade de chocolate para estimar a dose de teobromina e o nível de risco, com os próximos passos.",
+    "metaDescription": "Meu cachorro comeu chocolate: é perigoso? Informe o peso do cachorro, o tipo e a quantidade de chocolate para estimar a dose de teobromina e cafeína e o nível de risco, com os próximos passos.",
     "title": "Calculadora de intoxicação por chocolate para cães",
     "lead": "Estime o risco a partir do peso do cachorro, do tipo de chocolate e de quanto sumiu. A conta erra para o lado da cautela. Na dúvida, deixe a calculadora de lado e ligue para o veterinário.",
     "guideLink": "Seu cachorro acabou de comer chocolate? Veja o guia passo a passo completo",
     "guideSuffix": " com exatamente o que fazer agora.",
     "howTitle": "Como funciona",
     "how1": "O perigo do chocolate vem da teobromina (e de um pouco de cafeína), que os cães metabolizam muito devagar. Quanto mais escuro, mais teobromina por grama: o cacau em pó e o chocolate para culinária são muitas vezes mais fortes que o chocolate ao leite. Sinais leves costumam começar por volta de 20 mg por kg de peso, efeitos no coração por volta de 40 e convulsões por volta de 60. Por isso, a mesma barra de chocolate pode não causar nada em um labrador e ser uma emergência para um chihuahua.",
-    "how2": "A calculadora usa o valor mais alto das faixas publicadas de teobromina, então ela superestima de propósito, em vez de subestimar. Ela também não tem como saber se a embalagem, uvas-passas ({grapes}) ou macadâmias foram junto: conte ao veterinário tudo o que estava ao alcance.",
+    "how2": "A calculadora usa os valores publicados pelo Manual Veterinário Merck para o total de metilxantinas (teobromina mais cafeína) em cada tipo de chocolate. Cada marca é diferente, então trate o resultado como uma estimativa: um resultado baixo não quer dizer que a dose seja segura. Ela também não tem como saber se a embalagem, uvas-passas ({grapes}) ou macadâmias foram junto: conte ao veterinário tudo o que estava ao alcance.",
     "grapesLink": "também tóxicas"
   },
   "dogAteChocolate": {
@@ -313,6 +315,7 @@
     "stages": {
       "puppy": "Filhote",
       "kitten": "Filhote",
+      "youngAdult": "Adulto jovem",
       "adult": "Adulto",
       "mature": "Adulto maduro",
       "senior": "Idoso",
@@ -329,11 +332,11 @@
   },
   "petAgeTool": {
     "metaTitle": "Calculadora de idade do pet: idade de cães e gatos em anos humanos",
-    "metaDescription": "Converta a idade do seu cachorro ou gato para anos humanos com uma fórmula veterinária ajustada pelo porte e veja a fase da vida, de filhote a idoso.",
+    "metaDescription": "Converta a idade do seu cachorro ou gato para anos humanos com a tabela de idade da AAHA, ajustada pelo porte do cachorro, e veja a fase da vida, de filhote a idoso.",
     "title": "Calculadora de idade do pet",
-    "lead": "A velha regra de que um ano de cachorro equivale a sete anos humanos está errada: os pets amadurecem rápido no começo e depois envelhecem num ritmo mais constante, que depende do porte. Esta calculadora usa a aproximação veterinária padrão.",
+    "lead": "A velha regra de que um ano de cachorro equivale a sete anos humanos está errada: os pets amadurecem rápido no começo e depois envelhecem num ritmo mais constante, que depende do porte. Esta calculadora usa a tabela de idade da AAHA e da Zoetis.",
     "howTitle": "Como funciona",
-    "how": "O primeiro ano de vida de um cachorro ou gato equivale a cerca de 15 anos humanos, e o segundo soma mais uns 9. Depois disso, cada ano vale cerca de 4 anos humanos para gatos e cães pequenos, chegando a uns 6 nas raças gigantes, e é por isso que cães grandes chegam à terceira idade mais cedo. É uma estimativa para pets saudáveis, não um diagnóstico.",
+    "how": "A calculadora segue a tabela de idade da AAHA e da Zoetis. O primeiro ano de vida de um cachorro ou gato equivale a cerca de 15 anos humanos, e no segundo aniversário o total chega a 24. Depois disso, cada ano vale cerca de 4 anos humanos para gatos e cães pequenos, uns 5 para cães grandes e de 7 a 8 nas raças gigantes, e é por isso que cães grandes chegam à terceira idade mais cedo. As fases da vida dos gatos seguem as diretrizes de 2021 da AAHA/AAFP: filhote até 1 ano, adulto jovem de 1 a 6, adulto maduro de 7 a 10 e idoso a partir dos 10. É uma estimativa para pets saudáveis, não um diagnóstico.",
     "track": "Quer acompanhar isso automaticamente? {link} com a data de nascimento e manteremos a idade sempre atualizada.",
     "trackLink": "Salve seu pet"
   },
@@ -376,6 +379,7 @@
   "portions": {
     "weight": "Peso",
     "lifeStage": "Fase da vida e atividade",
+    "lossHint": "Para emagrecimento, informe o peso ideal do seu pet (de preferência definido com o veterinário), e não o peso atual.",
     "kcalPerCup": "Calorias da ração por xícara",
     "kcalPerKg": "Calorias da ração por kg",
     "optional": "(opcional, está na embalagem)",
@@ -393,7 +397,7 @@
         "intact": "Adulto não castrado",
         "inactive": "Menos ativo / tende a engordar",
         "loss": "Plano de emagrecimento",
-        "active": "Muito ativo / cão de trabalho",
+        "active": "Cão de trabalho (confirme com o veterinário)",
         "puppy-young": "Filhote com menos de 4 meses",
         "puppy": "Filhote de 4 a 12 meses"
       },
@@ -412,7 +416,7 @@
     "title": "Quanto seu pet deve comer?",
     "lead": "Um ponto de partida com a fórmula veterinária padrão, e não com os números generosos da embalagem. Ajuste a partir daqui de acordo com a condição corporal e deixe qualquer plano de emagrecimento com o seu veterinário.",
     "howTitle": "Como funciona",
-    "how1": "O cálculo começa pela necessidade energética de repouso (NER = 70 x peso em kg elevado a 0,75), que é o que o pet gasta sem fazer nada. Esse valor é multiplicado por um fator da fase da vida: um cachorro adulto castrado precisa de cerca de 1,6 x NER, um filhote em crescimento de até 3 x, e um gato em dieta de apenas 0,8 x. As embalagens costumam recomendar mais do que isso: elas são escritas pensando nos pets mais ativos (e em vender ração).",
+    "how1": "O cálculo começa pela necessidade energética de repouso (NER = 70 x peso em kg elevado a 0,75), que é o que o pet gasta sem fazer nada. Esse valor é multiplicado por um fator da fase da vida, do Manual Veterinário Merck e da Pet Nutrition Alliance: um cachorro adulto castrado precisa de cerca de 1,6 x NER, um filhote em crescimento de até 3 x, e um gato em dieta de apenas 0,8 x a NER do seu peso ideal. As embalagens costumam recomendar mais do que isso: elas são escritas pensando nos pets mais ativos (e em vender ração).",
     "how2": "Petiscos também contam: mantenha-os abaixo de 10% das calorias diárias. O teste honesto é a condição corporal, não o pote: você deve sentir as costelas com facilidade, mas não vê-las, e enxergar a cintura olhando de cima. Seu veterinário mostra como fazer em trinta segundos."
   },
   "vaccines": {
@@ -440,17 +444,35 @@
           ]
         },
         "third": {
-          "title": "Terceira rodada + raiva",
-          "items": ["DHPP dose 3", "Raiva (exigida por lei)", "Reforço de leptospirose"],
-          "note": "A proteção completa chega cerca de duas semanas depois desta consulta."
+          "title": "Última rodada do filhote + raiva",
+          "items": [
+            "DHPP dose 3 (com 16 semanas ou mais)",
+            "Raiva (o momento é definido por lei)",
+            "Leptospirose dose 2, se o veterinário recomendar"
+          ],
+          "note": "A última dose vem com 16 semanas ou mais porque os anticorpos do leite materno podem bloquear as doses anteriores. A proteção completa chega cerca de duas semanas depois desta consulta."
+        },
+        "sixMonth": {
+          "title": "Reforço dos seis meses",
+          "items": ["Reforço de DHPP"],
+          "note": "A WSAVA recomenda este reforço com 26 semanas ou mais, para proteger os filhotes em que os anticorpos maternos duraram mais. Depois dele, os reforços das vacinas essenciais não precisam ser mais frequentes do que a cada 3 anos."
         },
         "year": {
-          "title": "Reforços de um ano",
-          "items": ["Reforço de DHPP", "Reforço de raiva", "Lepto / Bordetella conforme orientação"]
+          "title": "Consulta de um ano",
+          "items": [
+            "Reforço de raiva (conforme a lei e a vacina usada)",
+            "Leptospirose anual, se o veterinário recomendar",
+            "Bordetella conforme orientação"
+          ],
+          "note": "O DHPP não precisa ser repetido aqui se o filhote tomou o reforço dos seis meses."
         },
         "adult": {
           "title": "Reforços na vida adulta",
-          "items": ["DHPP a cada 3 anos", "Raiva a cada 1 a 3 anos, conforme a legislação local"],
+          "items": [
+            "DHPP no máximo a cada 3 anos",
+            "Raiva a cada 1 a 3 anos, conforme a legislação local",
+            "Leptospirose anual, se recomendada"
+          ],
           "note": "Seu veterinário pode ajustar com base em exames de titulação ou exigências locais."
         }
       },
@@ -462,23 +484,37 @@
         },
         "second": {
           "title": "Segunda rodada",
-          "items": ["FVRCP dose 2", "FeLV (recomendada para todos os filhotes)"]
+          "items": ["FVRCP dose 2", "FeLV dose 1 (recomendada para todos os filhotes)"],
+          "note": "A segunda dose de FeLV vem 3 a 4 semanas depois."
         },
         "third": {
-          "title": "Terceira rodada + raiva",
+          "title": "Última rodada do filhote + raiva",
           "items": [
-            "FVRCP dose 3",
+            "FVRCP dose 3 (com 16 semanas ou mais)",
             "Raiva (exigida por lei na maioria dos lugares)",
-            "Reforço de FeLV"
-          ]
+            "FeLV dose 2"
+          ],
+          "note": "A última dose vem com 16 semanas ou mais porque os anticorpos do leite materno podem bloquear as doses anteriores."
+        },
+        "sixMonth": {
+          "title": "Reforço dos seis meses",
+          "items": ["Reforço de FVRCP"],
+          "note": "A WSAVA recomenda este reforço com 26 semanas ou mais. Depois dele, os reforços das vacinas essenciais não precisam ser mais frequentes do que a cada 3 anos."
         },
         "year": {
-          "title": "Reforços de um ano",
-          "items": ["Reforço de FVRCP", "Reforço de raiva", "FeLV para gatos com acesso à rua"]
+          "title": "Consulta de um ano",
+          "items": [
+            "FeLV: reforço para todos os gatos, um ano depois das doses de filhote",
+            "Reforço de raiva (conforme a lei e a vacina usada)"
+          ]
         },
         "adult": {
           "title": "Reforços na vida adulta",
-          "items": ["FVRCP a cada 3 anos", "Raiva a cada 1 a 3 anos, conforme a legislação local"],
+          "items": [
+            "FVRCP no máximo a cada 3 anos",
+            "Raiva a cada 1 a 3 anos, conforme a legislação local",
+            "FeLV só para gatos em risco (com acesso à rua ou que vivem com um gato FeLV positivo)"
+          ],
           "note": "Gatos que vivem só dentro de casa também precisam das vacinas essenciais."
         }
       }
@@ -486,12 +522,12 @@
   },
   "vaccinesTool": {
     "metaTitle": "Calendário de vacinas de filhotes de cães e gatos, personalizado",
-    "metaDescription": "Quais vacinas meu filhote precisa e quando? Informe a data de nascimento para ver um calendário de vacinas personalizado, baseado nos protocolos padrão da AAHA e da AAFP: DHPP, FVRCP, raiva e mais.",
+    "metaDescription": "Quais vacinas meu filhote precisa e quando? Informe a data de nascimento para ver um calendário de vacinas personalizado, baseado nas diretrizes da WSAVA e da AAHA/AAFP: DHPP, FVRCP, raiva e mais.",
     "title": "Calendário de vacinas",
-    "lead": "Informe a data de nascimento do seu pet e veja o calendário típico de vacinação com datas reais. Baseado nas diretrizes padrão da AAHA e da AAFP (associações veterinárias dos EUA); seu veterinário ajusta os detalhes, e a legislação local define as regras da vacina contra a raiva.",
+    "lead": "Informe a data de nascimento do seu pet e veja o calendário típico de vacinação com datas reais. Baseado nas diretrizes da WSAVA (associação mundial de veterinários de pequenos animais) e da AAHA/AAFP (associações veterinárias dos EUA); seu veterinário ajusta os detalhes, e a legislação local define as regras da vacina contra a raiva.",
     "shortTitle": "Resumindo",
-    "short1": "Filhotes de cães e gatos recebem uma série de três rodadas de vacinas essenciais entre cerca de 6 e 16 semanas de vida (DHPP para cães, FVRCP para gatos), porque a imunidade que vem do leite materno some no seu próprio ritmo e a série cobre esse intervalo. A vacina contra a raiva vem por volta de 14 a 16 semanas e é exigida por lei. Os reforços vêm com um ano e depois seguem um ritmo de 1 a 3 anos na vida adulta. No Brasil, as vacinas para cães costumam ser vendidas como V8 ou V10, que cobrem as mesmas doenças do DHPP e outras.",
-    "short2": "As vacinas não essenciais (bordetella, leptospirose, doença de Lyme, FeLV para gatos com acesso à rua) dependem do estilo de vida: creche, trilhas, região. Essa conversa é com o seu veterinário, que sabe o que realmente está circulando na sua região."
+    "short1": "Filhotes de cães e gatos recebem as vacinas essenciais a cada 2 a 4 semanas a partir de cerca de 6 a 8 semanas de vida (DHPP para cães, FVRCP para gatos), com a última dose com 16 semanas ou mais, porque a imunidade que vem do leite materno some no seu próprio ritmo e pode bloquear as doses anteriores. Um reforço por volta dos 6 meses (26 semanas) fecha qualquer brecha que tenha ficado. Depois disso, os reforços das vacinas essenciais na vida adulta não precisam ser mais frequentes do que a cada 3 anos. O momento da vacina contra a raiva é definido por lei. No Brasil, as vacinas para cães costumam ser vendidas como V8 ou V10, que cobrem as mesmas doenças do DHPP e outras.",
+    "short2": "As vacinas não essenciais (bordetella, leptospirose, doença de Lyme) dependem do estilo de vida: creche, trilhas, região. A FeLV é recomendada para todos os filhotes de gato, com reforço com um ano, e depois só para gatos em risco (com acesso à rua ou que vivem com um gato FeLV positivo). Essa conversa é com o seu veterinário, que sabe o que realmente está circulando na sua região."
   },
   "guides": {
     "metaTitle": "Guias e ferramentas para pets",

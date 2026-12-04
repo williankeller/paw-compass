@@ -119,6 +119,7 @@ export default function PortionCalculator() {
               </option>
             ))}
           </select>
+          {factorSlug === "loss" && <div className="form-text">{p.lossHint}</div>}
         </div>
       </div>
 

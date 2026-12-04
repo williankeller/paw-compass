@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import PortionCalculator from "@/components/PortionCalculator";
+import ToolSources from "@/components/ToolSources";
 import VetDisclaimer from "@/components/VetDisclaimer";
 import { getI18n, localeAlternates } from "@/lib/i18n-server";
+import { PORTION_SOURCES } from "@/lib/portions";
 
 export async function generateMetadata(): Promise<Metadata> {
   const { locale, t } = await getI18n();
@@ -25,6 +27,8 @@ export default async function PortionCalculatorPage() {
       <h2 className="h5 mt-5 mb-2">{p.howTitle}</h2>
       <p className="text-body-secondary">{p.how1}</p>
       <p className="text-body-secondary mb-0">{p.how2}</p>
+
+      <ToolSources sources={PORTION_SOURCES} reviewed="2026-12-03" />
 
       <VetDisclaimer />
     </section>

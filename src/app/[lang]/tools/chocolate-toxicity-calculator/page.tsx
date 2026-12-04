@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import ChocolateCalculator from "@/components/ChocolateCalculator";
 import Link from "@/components/LocaleLink";
 import TelevetCta from "@/components/TelevetCta";
+import ToolSources from "@/components/ToolSources";
 import VetDisclaimer from "@/components/VetDisclaimer";
+import { CHOCOLATE_SOURCES } from "@/lib/chocolate";
 import { getI18n, localeAlternates } from "@/lib/i18n-server";
 import { rich } from "@/lib/rich";
 
@@ -38,6 +40,8 @@ export default async function ChocolateCalculatorPage() {
       <p className="text-body-secondary">
         {rich(c.how2, { grapes: <Link href="/foods/grapes">{c.grapesLink}</Link> })}
       </p>
+
+      <ToolSources sources={CHOCOLATE_SOURCES} reviewed="2026-12-03" />
 
       <VetDisclaimer poison />
     </section>

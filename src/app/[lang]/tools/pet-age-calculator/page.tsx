@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import Link from "@/components/LocaleLink";
 import PetAgeCalculator from "@/components/PetAgeCalculator";
+import ToolSources from "@/components/ToolSources";
 import VetDisclaimer from "@/components/VetDisclaimer";
 import { getI18n, localeAlternates } from "@/lib/i18n-server";
+import { PET_AGE_SOURCES } from "@/lib/pet-age";
 import { rich } from "@/lib/rich";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -29,6 +31,8 @@ export default async function PetAgeCalculatorPage() {
       <p className="text-body-secondary mb-0">
         {rich(p.track, { link: <Link href="/my-pets">{p.trackLink}</Link> })}
       </p>
+
+      <ToolSources sources={PET_AGE_SOURCES} reviewed="2026-12-03" />
 
       <VetDisclaimer />
     </section>

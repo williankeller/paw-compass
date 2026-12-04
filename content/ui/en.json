@@ -90,7 +90,9 @@
     },
     "dogs": "Dogs",
     "cats": "Cats",
-    "home": "Home"
+    "home": "Home",
+    "sourcesHeading": "Sources",
+    "reviewed": "Last reviewed {date}"
   },
   "finder": {
     "searchLabel": "Search",
@@ -173,7 +175,7 @@
     "barHint": "A standard chocolate bar is about 1.5 oz (43 g).",
     "type": "Type of chocolate",
     "typeHint": "Not sure? Pick the darker option: the estimate should err on the safe side.",
-    "dose": "~{dose} mg/kg theobromine",
+    "dose": "~{dose} mg/kg theobromine and caffeine",
     "types": {
       "white": "White chocolate",
       "milk": "Milk chocolate",
@@ -184,7 +186,7 @@
     "risk": {
       "minimal": {
         "label": "Below the usual symptom threshold",
-        "advice": "This dose is below the level that typically causes signs. Watch your dog for the next 12 hours and call your vet if you see vomiting, restlessness, or anything unusual, or if the real amount could be higher than you entered."
+        "advice": "This estimate is below the level that usually causes signs, but that does not make it a safe dose: dogs vary, and the real amount or chocolate may differ from what you entered. If you are unsure, call your vet or a poison hotline. Watch your dog for the next 12 hours and call right away if you see vomiting, restlessness, or anything unusual."
       },
       "mild": {
         "label": "Mild risk",
@@ -196,7 +198,7 @@
       },
       "high": {
         "label": "High risk",
-        "advice": "This is a dangerous dose with a real risk of heart rhythm problems. Contact your vet or an emergency clinic immediately: do not wait for symptoms."
+        "advice": "This is a dangerous dose with a real risk of heart rhythm problems. Contact your vet, an emergency clinic, or a poison hotline immediately: do not wait for symptoms."
       },
       "emergency": {
         "label": "Emergency",
@@ -206,14 +208,14 @@
   },
   "chocolateTool": {
     "metaTitle": "Chocolate toxicity calculator for dogs",
-    "metaDescription": "My dog ate chocolate: is it dangerous? Enter your dog's weight, the chocolate type and amount to estimate the theobromine dose and risk level, with clear next steps.",
+    "metaDescription": "My dog ate chocolate: is it dangerous? Enter your dog's weight, the chocolate type and amount to estimate the theobromine and caffeine dose and risk level, with clear next steps.",
     "title": "Chocolate toxicity calculator for dogs",
     "lead": "Estimate the risk from your dog's weight, the type of chocolate, and how much went missing. The math errs on the cautious side. When in doubt, skip the calculator and call.",
     "guideLink": "Dog just ate chocolate? See the full step-by-step guide",
     "guideSuffix": " for exactly what to do right now.",
     "howTitle": "How this works",
     "how1": "Chocolate's danger comes from theobromine (plus some caffeine), which dogs metabolize very slowly. Darker means more theobromine per ounce: cocoa powder and baking chocolate are many times stronger than milk chocolate. Mild signs typically start around 20 mg per kg of body weight, heart effects around 40, and seizures around 60, which is why the same candy bar can be a non-event for a Labrador and an emergency for a Chihuahua.",
-    "how2": "The calculator uses the high end of published theobromine ranges, so it deliberately overestimates rather than underestimates. It also cannot know if the wrapper, raisins ({grapes}), or macadamias went along for the ride: tell your vet everything that was in reach.",
+    "how2": "The calculator uses the Merck Veterinary Manual's published figures for total methylxanthines (theobromine plus caffeine) per ounce of each type of chocolate. Real bars vary by brand, so treat the result as an estimate: a low result is not a safe dose. It also cannot know if the wrapper, raisins ({grapes}), or macadamias went along for the ride: tell your vet everything that was in reach.",
     "grapesLink": "also toxic"
   },
   "dogAteChocolate": {
@@ -313,6 +315,7 @@
     "stages": {
       "puppy": "Puppy",
       "kitten": "Kitten",
+      "youngAdult": "Young adult",
       "adult": "Adult",
       "mature": "Mature adult",
       "senior": "Senior",
@@ -329,11 +332,11 @@
   },
   "petAgeTool": {
     "metaTitle": "Pet age calculator: dog and cat years to human years",
-    "metaDescription": "Convert your dog's or cat's age to human years with a size-adjusted veterinary formula, and see their life stage from puppy or kitten to senior.",
+    "metaDescription": "Convert your dog's or cat's age to human years with the AAHA age chart, adjusted for dog size, and see their life stage from puppy or kitten to senior.",
     "title": "Pet age calculator",
-    "lead": "The old rule of one dog year equals seven human years is off: pets mature fast early, then age at a steadier pace that depends on size. This calculator uses the standard veterinary approximation.",
+    "lead": "The old rule of one dog year equals seven human years is off: pets mature fast early, then age at a steadier pace that depends on size. This calculator uses the AAHA and Zoetis age chart.",
     "howTitle": "How it works",
-    "how": "The first year of a dog's or cat's life is roughly equivalent to 15 human years and the second adds about 9 more. After that, each year counts for about 4 human years in cats and small dogs, up to about 6 in giant breeds, which is why big dogs reach their senior years sooner. It is an estimate for healthy pets, not a diagnosis.",
+    "how": "The calculator follows the AAHA and Zoetis age chart. The first year of a dog's or cat's life is roughly equivalent to 15 human years, and by the second birthday the total is 24. After that, each year counts for about 4 human years in cats and small dogs, about 5 in large dogs, and 7 to 8 in giant breeds, which is why big dogs reach their senior years sooner. Cat life stages follow the 2021 AAHA/AAFP guidelines: kitten up to 1 year, young adult from 1 to 6, mature adult from 7 to 10, and senior from 10 on. It is an estimate for healthy pets, not a diagnosis.",
     "track": "Want to track this automatically? {link} with a birthday and we will keep their age up to date.",
     "trackLink": "Save your pet"
   },
@@ -376,6 +379,7 @@
   "portions": {
     "weight": "Weight",
     "lifeStage": "Life stage & activity",
+    "lossHint": "For weight loss, enter your pet's ideal weight (ideally set with your vet), not the current weight.",
     "kcalPerCup": "Food calories per cup",
     "kcalPerKg": "Food calories per kg",
     "optional": "(optional, from the bag)",
@@ -393,7 +397,7 @@
         "intact": "Intact adult",
         "inactive": "Less active / prone to weight gain",
         "loss": "Weight loss plan",
-        "active": "Very active / working",
+        "active": "Working dog (check with your vet)",
         "puppy-young": "Puppy under 4 months",
         "puppy": "Puppy 4-12 months"
       },
@@ -412,7 +416,7 @@
     "title": "How much should your pet eat?",
     "lead": "A starting point using the standard veterinary formula, not the generous numbers on the food bag. Adjust from here based on body condition, and let your vet run any weight-loss plan.",
     "howTitle": "How this works",
-    "how1": "The calculation starts with resting energy requirement, RER = 70 x (weight in kg)^0.75, which is what a pet burns doing nothing. That gets multiplied by a life-stage factor: a neutered adult dog needs about 1.6x RER, a growing puppy up to 3x, a cat on a diet as little as 0.8x. Food bags tend to recommend more than this: they are written for the most active pets (and for selling food).",
+    "how1": "The calculation starts with resting energy requirement, RER = 70 x (weight in kg)^0.75, which is what a pet burns doing nothing. That gets multiplied by a life-stage factor from the Merck Veterinary Manual and the Pet Nutrition Alliance: a neutered adult dog needs about 1.6x RER, a growing puppy up to 3x, a cat on a diet as little as 0.8x of RER at its ideal weight. Food bags tend to recommend more than this: they are written for the most active pets (and for selling food).",
     "how2": "Treats count too: keep them under 10% of daily calories. The honest check is body condition, not the bowl: you should feel ribs easily but not see them, and see a waist from above. Your vet can show you in thirty seconds."
   },
   "vaccines": {
@@ -440,17 +444,35 @@
           ]
         },
         "third": {
-          "title": "Third round + rabies",
-          "items": ["DHPP #3", "Rabies (required by law)", "Leptospirosis booster"],
-          "note": "Full protection arrives about two weeks after this visit."
+          "title": "Final puppy round + rabies",
+          "items": [
+            "DHPP #3 (at 16 weeks or older)",
+            "Rabies (timing set by law)",
+            "Leptospirosis #2, if your vet recommends it"
+          ],
+          "note": "The last dose comes at 16 weeks or later because the antibodies from the mother's milk can block earlier ones. Full protection arrives about two weeks after this visit."
+        },
+        "sixMonth": {
+          "title": "Six-month booster",
+          "items": ["DHPP booster"],
+          "note": "WSAVA recommends this booster at 26 weeks or later, to cover puppies whose maternal antibodies lasted longer. After it, core boosters are needed no more often than every 3 years."
         },
         "year": {
-          "title": "One-year boosters",
-          "items": ["DHPP booster", "Rabies booster", "Lepto / Bordetella as advised"]
+          "title": "One-year visit",
+          "items": [
+            "Rabies booster (per law and the vaccine used)",
+            "Leptospirosis yearly, if your vet recommends it",
+            "Bordetella as advised"
+          ],
+          "note": "DHPP is not due again here if your puppy had the six-month booster."
         },
         "adult": {
           "title": "Adult boosters",
-          "items": ["DHPP every 3 years", "Rabies every 1-3 years per state law"],
+          "items": [
+            "DHPP no more often than every 3 years",
+            "Rabies every 1-3 years per state law",
+            "Leptospirosis yearly, if advised"
+          ],
           "note": "Your vet may adjust with titers or local requirements."
         }
       },
@@ -462,19 +484,37 @@
         },
         "second": {
           "title": "Second round",
-          "items": ["FVRCP #2", "FeLV (recommended for all kittens)"]
+          "items": ["FVRCP #2", "FeLV #1 (recommended for all kittens)"],
+          "note": "The second FeLV dose follows 3 to 4 weeks later."
         },
         "third": {
-          "title": "Third round + rabies",
-          "items": ["FVRCP #3", "Rabies (required in most states)", "FeLV booster"]
+          "title": "Final kitten round + rabies",
+          "items": [
+            "FVRCP #3 (at 16 weeks or older)",
+            "Rabies (required in most states)",
+            "FeLV #2"
+          ],
+          "note": "The last dose comes at 16 weeks or later because the antibodies from the mother's milk can block earlier ones."
+        },
+        "sixMonth": {
+          "title": "Six-month booster",
+          "items": ["FVRCP booster"],
+          "note": "WSAVA recommends this booster at 26 weeks or later. After it, core boosters are needed no more often than every 3 years."
         },
         "year": {
-          "title": "One-year boosters",
-          "items": ["FVRCP booster", "Rabies booster", "FeLV for outdoor cats"]
+          "title": "One-year visit",
+          "items": [
+            "FeLV booster for every cat, a year after the kitten doses",
+            "Rabies booster (per law and the vaccine used)"
+          ]
         },
         "adult": {
           "title": "Adult boosters",
-          "items": ["FVRCP every 3 years", "Rabies every 1-3 years per state law"],
+          "items": [
+            "FVRCP no more often than every 3 years",
+            "Rabies every 1-3 years per state law",
+            "FeLV only for at-risk cats (outdoor access, or living with an FeLV-positive cat)"
+          ],
           "note": "Indoor-only cats still need core vaccines."
         }
       }
@@ -482,12 +522,12 @@
   },
   "vaccinesTool": {
     "metaTitle": "Puppy and kitten vaccine schedule, personalized",
-    "metaDescription": "What shots does my puppy or kitten need, and when? Enter a birthday to see a personalized vaccine timeline based on the standard AAHA/AAFP schedules: DHPP, FVRCP, rabies and more.",
+    "metaDescription": "What shots does my puppy or kitten need, and when? Enter a birthday to see a personalized vaccine timeline based on the WSAVA and AAHA/AAFP guidelines: DHPP, FVRCP, rabies and more.",
     "title": "Vaccine timeline",
-    "lead": "Enter your pet's birthday and see the typical vaccination schedule mapped to real dates. Based on the standard AAHA and AAFP guidelines; your vet tailors the details and state law sets rabies timing.",
+    "lead": "Enter your pet's birthday and see the typical vaccination schedule mapped to real dates. Based on the WSAVA and AAHA/AAFP guidelines; your vet tailors the details and state law sets rabies timing.",
     "shortTitle": "The short version",
-    "short1": "Puppies and kittens get a series of three core vaccine rounds between roughly 6 and 16 weeks (DHPP for dogs, FVRCP for cats), because the immunity they drink in with mother's milk fades on its own schedule and the series covers the gap. Rabies arrives around 14-16 weeks and is required by law. Boosters land at one year, then settle into an every-1-to-3-year rhythm for adult life.",
-    "short2": "Non-core vaccines (bordetella, leptospirosis, Lyme, FeLV for outdoor cats) depend on lifestyle: daycare, hiking, region. That conversation belongs to your vet, who knows what is actually circulating locally."
+    "short1": "Puppies and kittens get core vaccines every 2 to 4 weeks from about 6 to 8 weeks of age (DHPP for dogs, FVRCP for cats), with the last dose at 16 weeks or older, because the immunity they drink in with mother's milk fades on its own schedule and can block earlier doses. A booster at about 6 months (26 weeks) closes any remaining gap. After that, adult core boosters are needed no more often than every 3 years. Rabies timing is set by law.",
+    "short2": "Non-core vaccines (bordetella, leptospirosis, Lyme) depend on lifestyle: daycare, hiking, region. FeLV is recommended for every kitten, with a booster at one year, and after that only for cats at risk (outdoor access or living with an FeLV-positive cat). That conversation belongs to your vet, who knows what is actually circulating locally."
   },
   "guides": {
     "metaTitle": "Pet guides & tools",

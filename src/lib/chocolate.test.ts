@@ -4,9 +4,9 @@ import { CHOCOLATE_TYPES, riskLevel, theobromineDose } from "./chocolate";
 const type = (slug: string) => CHOCOLATE_TYPES.find((t) => t.slug === slug)!;
 
 describe("theobromineDose", () => {
-  it("divides total theobromine by body weight", () => {
-    // 2 oz milk chocolate = 120 mg theobromine, for a 10 kg dog.
-    expect(theobromineDose(10, 2, type("milk"))).toBe(12);
+  it("divides total methylxanthines by body weight", () => {
+    // 2 oz milk chocolate = 128 mg methylxanthines, for a 10 kg dog.
+    expect(theobromineDose(10, 2, type("milk"))).toBe(12.8);
   });
 
   it("returns 0 for a missing or invalid weight instead of dividing by zero", () => {
@@ -31,6 +31,16 @@ describe("riskLevel", () => {
 });
 
 describe("CHOCOLATE_TYPES", () => {
+  it("uses Merck's total methylxanthine figures in mg per ounce", () => {
+    expect(Object.fromEntries(CHOCOLATE_TYPES.map((t) => [t.slug, t.mgPerOz]))).toEqual({
+      white: 1.1,
+      milk: 64,
+      dark: 160,
+      baking: 440,
+      cocoa: 807,
+    });
+  });
+
   it("is ordered from least to most potent", () => {
     const mg = CHOCOLATE_TYPES.map((t) => t.mgPerOz);
     expect(mg).toEqual([...mg].sort((a, b) => a - b));

@@ -26,6 +26,30 @@ describe.each([
     const items = Object.values(events).flatMap((e) => e.items);
     expect(items.some((i) => /^(Rabies|Raiva)/.test(i))).toBe(true);
   });
+
+  it("ends the kitten or puppy series at 16 weeks or older", () => {
+    const third = schedule.find((e) => e.id === "third")!;
+    expect(third.fromWeeks).toBeGreaterThanOrEqual(16);
+  });
+
+  it("boosts at or after 26 weeks, then waits at least 3 years for adult core boosters", () => {
+    const sixMonth = schedule.find((e) => e.id === "sixMonth")!;
+    const adult = schedule.find((e) => e.id === "adult")!;
+    expect(sixMonth.fromWeeks).toBeGreaterThanOrEqual(26);
+    expect(adult.fromWeeks - sixMonth.toWeeks).toBeGreaterThanOrEqual(156);
+  });
+});
+
+describe.each([
+  ["en", en],
+  ["pt-BR", ptBR],
+])("FeLV text in %s", (_, messages) => {
+  const cat = messages.vaccines.events.cat;
+
+  it("revaccinates every kitten at one year, then only at-risk adults", () => {
+    expect(cat.year.items.some((i) => i.startsWith("FeLV"))).toBe(true);
+    expect(cat.adult.items.some((i) => i.startsWith("FeLV"))).toBe(true);
+  });
 });
 
 describe("scheduleFor", () => {
