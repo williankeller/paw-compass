@@ -2,8 +2,8 @@
   "name": "Cenouras",
   "note": {
     "dog": "Um dos melhores petiscos de baixa caloria para cães, cru ou cozido.",
-    "cat": "Segura cozida e macia; cenoura crua é um risco de engasgo para gatos."
+    "cat": "Segura em pedacinhos cozidos."
   },
-  "symptoms": ["Pedaços grandes crus: risco de engasgo para pets pequenos"],
-  "detail": "A cenoura tem poucas calorias, é crocante e faz bem de verdade aos cães; muitos adestradores usam como petisco para pets de dieta. Para gatos e cães pequenos, cozinhe ou rale: um pedaço duro e cru engolido inteiro pode causar engasgo. Cenouras inteiras congeladas também são um mordedor calmante para filhotes na troca de dentes."
+  "symptoms": ["Pedaços grandes crus: risco de engasgo para cães pequenos"],
+  "detail": "A cenoura tem poucas calorias, é crocante e faz bem de verdade aos cães; muitos adestradores usam como petisco para pets de dieta. Para gatos, ofereça pedacinhos cozidos. Para cães pequenos, cozinhe ou rale: um pedaço duro e cru engolido inteiro pode causar engasgo. Cenouras inteiras congeladas também são um mordedor calmante para filhotes na troca de dentes."
 }

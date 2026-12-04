@@ -1,9 +1,9 @@
 {
   "name": "Catnip",
   "note": {
-    "dog": "Harmless to dogs, mildly calming if anything.",
-    "cat": "The famous high is safe; a big feast may loosen the stomach."
+    "dog": "ASPCA lists catnip as toxic to cats but does not list it as toxic to dogs.",
+    "cat": "The catnip high is harmless, but eating a lot can cause vomiting and diarrhea."
   },
-  "symptoms": ["Large amounts: mild vomiting or diarrhea"],
-  "detail": "Catnip's rolling, rubbing euphoria is a safe, short-lived response that about two-thirds of cats inherit. Eating a large amount can cause mild stomach upset, which cats almost never do voluntarily. Grow it with pride."
+  "symptoms": ["Large amounts: vomiting or diarrhea"],
+  "detail": "Catnip's rolling and rubbing response is harmless and short-lived: some cats get playful, others get sleepy. Eating a lot of the plant is different, because it can cause vomiting and diarrhea, which is why ASPCA lists catnip as toxic to cats. Offer it in small amounts and keep the plant where your cat cannot eat it in bulk."
 }

@@ -1,15 +1,16 @@
 {
   "name": "Nutmeg",
   "note": {
-    "dog": "Toxic in quantity: myristicin causes disorientation, racing heart and seizures.",
-    "cat": "Toxic for the same reason. Keep spiced baked goods away."
+    "dog": "A recipe amount is unlikely to cause harm. Eating a very large amount, such as from the spice jar, can cause serious signs.",
+    "cat": "Same as dogs: spiced baked goods are unlikely to be a problem, but keep the spice jar out of reach."
   },
   "symptoms": [
+    "Stomach upset from small amounts",
     "Disorientation",
-    "Racing heart",
+    "Fast heart rate",
     "High blood pressure",
     "Dry mouth",
-    "Seizures in large doses"
+    "Seizures (very large amounts)"
   ],
-  "detail": "Nutmeg contains myristicin, a compound that in more than a sprinkle can cause hallucination-like disorientation, elevated heart rate and seizures in dogs and cats. A pet licking a slice of spiced cake is usually fine; a dog eating from the spice jar or a whole spiced loaf is a poison-control call. Eggnog and pumpkin pie season is when it happens."
+  "detail": "Nutmeg contains myristicin. Serious signs such as disorientation, a fast heart rate, high blood pressure and seizures need a very large amount, like a dog eating from the spice jar. The amount used in a recipe is unlikely to cause toxicity, though small amounts may cause stomach upset. If your pet ate a lot of nutmeg, call your vet or a poison-control hotline. Eggnog and pumpkin pie season is when it happens."
 }

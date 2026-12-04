@@ -1,9 +1,9 @@
 {
   "name": "Wisteria",
   "note": {
-    "dog": "The seeds and pods can cause severe vomiting; a few seeds matter.",
-    "cat": "Risky, though cats rarely chew the pods."
+    "dog": "The seeds and pods can cause severe vomiting.",
+    "cat": "Toxic to cats too: severe vomiting (sometimes with blood), diarrhea, dehydration, weakness and collapse."
   },
   "symptoms": ["Severe vomiting", "Diarrhea", "Dehydration", "Depression"],
-  "detail": "Wisteria's seed pods look like pea pods and drop where dogs forage; the seeds contain lectins that cause severe, persistent vomiting. A couple of seeds are enough to make a dog seriously ill. Rake up fallen pods in season."
+  "detail": "Wisteria's seed pods look like pea pods and drop where dogs forage; the seeds contain lectins that cause severe, persistent vomiting. Cats are at risk too, with the same signs. Rake up fallen pods in season."
 }

@@ -1,9 +1,9 @@
 {
   "name": "Holly",
   "note": {
-    "dog": "Berries and spiny leaves both cause trouble: vomiting, mouth injury.",
-    "cat": "Same for cats: GI upset plus mechanical irritation."
+    "dog": "Saponins can cause vomiting and diarrhea; the leaves and berries are low toxicity.",
+    "cat": "Same for cats."
   },
-  "symptoms": ["Vomiting", "Diarrhea", "Drooling", "Lip smacking from spiny leaves"],
-  "detail": "Holly delivers a double insult: mildly toxic saponins in the berries and physically spiky leaves that damage the mouth on the way down. Holiday garlands shed berries where floor-level foragers find them. Persistent vomiting is your signal to call."
+  "symptoms": ["Vomiting", "Diarrhea", "Depression"],
+  "detail": "Holly contains saponins that can cause vomiting, diarrhea and depression, though ASPCA rates the leaves and berries as low toxicity. Holiday garlands shed berries where floor-level foragers find them. Persistent vomiting is your signal to call."
 }

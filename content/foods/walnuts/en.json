@@ -1,9 +1,12 @@
 {
   "name": "Walnuts",
   "note": {
-    "dog": "Avoid. Moldy walnuts cause tremors and seizures; fresh ones are fatty and can block.",
-    "cat": "Avoid: fatty, choke-sized, and with the same mold risk."
+    "dog": "Avoid. Black walnuts and moldy walnuts or hulls can cause tremors and seizures; plain English walnuts are fatty and can cause a blockage.",
+    "cat": "Avoid: fatty, choke-sized, and moldy nuts or hulls carry the same risk."
   },
-  "symptoms": ["Moldy: tremors, seizures", "Fresh: vomiting, stomach upset, blockage"],
-  "detail": "Walnuts, especially black walnuts and any nut that has sat outside, can carry molds that produce tremorgenic mycotoxins: tremors and seizures in dogs. Even clean English walnuts are high-fat, choking-sized and gut-blocking. There is no version of a walnut worth sharing with a pet, so this one sits at avoid."
+  "symptoms": [
+    "Black or moldy walnuts: tremors, seizures",
+    "English walnuts: vomiting, stomach upset, blockage"
+  ],
+  "detail": "The real danger is black walnuts and any walnut or hull that has gone moldy, including nuts that have sat outside: the molds can produce tremorgenic mycotoxins, which cause tremors and seizures in dogs. Ordinary English walnuts are not necessarily toxic, according to the AKC, but they are high in fat and a choking and blockage risk, so they are still not a treat."
 }

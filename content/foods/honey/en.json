@@ -4,6 +4,6 @@
     "dog": "Safe for healthy adult dogs in small amounts; skip for puppies and diabetic dogs.",
     "cat": "Not toxic, but pure sugar with no benefit for a carnivore."
   },
-  "symptoms": ["Excess: soft stool, weight gain, dental wear"],
-  "detail": "A small lick of honey is safe for healthy adult dogs, and it sometimes features in home remedies. It is essentially sugar, so diabetic and overweight pets should skip it, and very young puppies are traditionally excluded because of the same rare botulism-spore caution that applies to human infants. Cats gain nothing from it."
+  "symptoms": ["Excess: soft stool, weight gain, tooth decay"],
+  "detail": "A small lick of honey is safe for healthy adult dogs, and it sometimes features in home remedies. It is essentially sugar, so diabetic and overweight pets should skip it. The AKC advises avoiding raw honey for puppies because it may contain botulism spores. Cats gain nothing from it."
 }

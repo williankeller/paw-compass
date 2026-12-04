@@ -1,7 +1,7 @@
 {
   "verdict": {
     "dog": "danger",
-    "cat": "caution"
+    "cat": "danger"
   },
   "sources": [
     {

@@ -2,7 +2,7 @@
   "name": "Lily of the valley",
   "note": {
     "dog": "Cardiac glycosides: not a true lily but still an emergency.",
-    "cat": "Dangerous to the heart, though it spares the kidneys unlike true lilies."
+    "cat": "Just as dangerous to the heart for cats."
   },
   "symptoms": ["Vomiting", "Diarrhea", "Slowed heart rate", "Arrhythmia", "Seizures"],
   "detail": "Lily of the valley is not a true lily, but it contains cardiac glycosides similar to foxglove, so it earns its danger rating a different way. All parts are toxic, including the little red berries. Any ingestion is a vet call, for dogs and cats alike."

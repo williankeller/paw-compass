@@ -3,8 +3,14 @@
   "aka": "Dracaena, pau-d'água, bambu-da-sorte, dragoeiro, corn plant, lucky bamboo, dragon tree",
   "note": {
     "dog": "Saponinas: vômito, às vezes com sangue, e salivação.",
-    "cat": "Gatos também têm pupilas dilatadas e falta de equilíbrio."
+    "cat": "Gatos têm vômito, salivação, apatia e pupilas dilatadas."
   },
-  "symptoms": ["Vômito", "Salivação excessiva", "Perda de apetite", "Pupilas dilatadas em gatos"],
-  "detail": "Toda a família das dracenas, incluindo o \"bambu-da-sorte\" vendido em escritórios por toda parte, contém saponinas que quase sempre irritam o estômago dos pets. Nos gatos, os sinais são mais intensos do que nos cães. Os sinais costumam passar, mas vômito persistente merece uma ligação."
+  "symptoms": [
+    "Vômito",
+    "Salivação excessiva",
+    "Perda de apetite",
+    "Apatia",
+    "Pupilas dilatadas em gatos"
+  ],
+  "detail": "Toda a família das dracenas, incluindo o \"bambu-da-sorte\" vendido em escritórios por toda parte, contém saponinas que quase sempre irritam o estômago dos pets. Os gatos também podem ficar com as pupilas dilatadas. Os sinais costumam passar, mas vômito persistente merece uma ligação."
 }

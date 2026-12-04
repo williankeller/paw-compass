@@ -1,12 +1,13 @@
 {
   "name": "Potatoes",
   "note": {
-    "dog": "Plain cooked potato is fine. Raw or green potatoes contain solanine.",
-    "cat": "Cooked plain potato is safe but pointless for a carnivore; raw and green are toxic."
+    "dog": "Plain cooked potato is fine. Green potatoes and sprouts contain solanine, and raw potato is hard to digest.",
+    "cat": "Cooked plain potato is safe but pointless for a carnivore; skip green, sprouted or raw potato."
   },
   "symptoms": [
-    "Raw or green: vomiting, weakness, confusion",
+    "Green potatoes or sprouts: vomiting, diarrhea, lethargy, weakness",
+    "Raw chunks: choking risk",
     "Fried: stomach upset from fat and salt"
   ],
-  "detail": "Cooked, plain potato (boiled or baked, no butter, salt or toppings) is safe for dogs and cats in modest amounts. Raw potatoes, peels and any potato with green tint contain solanine, the same toxin as green tomatoes. Fries and chips fail on fat and salt rather than toxicity, but they still fail."
+  "detail": "Cooked, plain potato (boiled or baked, no butter, salt or toppings) is safe for dogs and cats in modest amounts. Solanine is the concern in green potatoes, sprouts and the potato plant itself, which is why Pet Poison Helpline calls potato mildly poisonous. Raw potato is mainly hard to digest and a choking risk. Fries and chips fail on fat and salt rather than toxicity, but they still fail."
 }

@@ -1,9 +1,9 @@
 {
   "name": "Girassol",
   "note": {
-    "dog": "Não é tóxico, sementes inclusive (sem sal e sem casca).",
+    "dog": "Não é tóxico para cães.",
     "cat": "Não é tóxico para gatos."
   },
   "symptoms": ["Sementes com casca: leve irritação gastrointestinal"],
-  "detail": "Os girassóis não são tóxicos para cães e gatos, das pétalas às folhas. Sementes simples, sem casca, são até um petisco razoável com moderação; sementes salgadas de petisco e cascas pontudas são os únicos cuidados. Um jeito seguro para pets de encher um canteiro ensolarado."
+  "detail": "Os girassóis não são tóxicos para cães e gatos, das pétalas às folhas. Um jeito seguro para pets de encher um canteiro ensolarado."
 }

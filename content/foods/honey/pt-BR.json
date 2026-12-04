@@ -4,6 +4,6 @@
     "dog": "Seguro para cães adultos saudáveis em pequenas quantidades; evite para filhotes e cães diabéticos.",
     "cat": "Não é tóxico, mas é puro açúcar, sem benefício para um carnívoro."
   },
-  "symptoms": ["Em excesso: fezes amolecidas, ganho de peso, desgaste dos dentes"],
-  "detail": "Uma lambidinha de mel é segura para cães adultos saudáveis, e às vezes ele aparece em remédios caseiros. É basicamente açúcar, então pets diabéticos e acima do peso devem evitar, e filhotes muito novos tradicionalmente ficam de fora pela mesma precaução com os raros esporos de botulismo que vale para bebês humanos. Os gatos não ganham nada com ele."
+  "symptoms": ["Em excesso: fezes amolecidas, ganho de peso, cáries"],
+  "detail": "Uma lambidinha de mel é segura para cães adultos saudáveis, e às vezes ele aparece em remédios caseiros. É basicamente açúcar, então pets diabéticos e acima do peso devem evitar. O AKC recomenda não dar mel cru para filhotes, porque ele pode conter esporos de botulismo. Os gatos não ganham nada com ele."
 }

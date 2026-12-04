@@ -1,12 +1,12 @@
 {
   "name": "Nozes",
   "note": {
-    "dog": "Evite. Nozes mofadas causam tremores e convulsões; as frescas são gordurosas e podem causar obstrução.",
-    "cat": "Evite: são gordurosas, do tamanho certo para engasgar e têm o mesmo risco de mofo."
+    "dog": "Evite. Nozes-pretas e nozes ou cascas mofadas podem causar tremores e convulsões; nozes comuns são gordurosas e podem causar obstrução.",
+    "cat": "Evite: são gordurosas, do tamanho certo para engasgar, e nozes ou cascas mofadas têm o mesmo risco."
   },
   "symptoms": [
-    "Mofadas: tremores, convulsões",
-    "Frescas: vômito, mal-estar no estômago, obstrução"
+    "Nozes-pretas ou mofadas: tremores, convulsões",
+    "Nozes comuns: vômito, mal-estar no estômago, obstrução"
   ],
-  "detail": "As nozes, principalmente as nozes-pretas (black walnuts) e qualquer noz que ficou ao ar livre, podem ter mofos que produzem micotoxinas tremorgênicas: tremores e convulsões em cães. Mesmo nozes comuns (English walnuts) limpas são ricas em gordura, do tamanho certo para engasgar e podem obstruir o intestino. Não existe versão de noz que valha a pena compartilhar com um pet, então esta fica em evitar."
+  "detail": "O perigo de verdade são as nozes-pretas (black walnuts) e qualquer noz ou casca que mofou, inclusive nozes que ficaram ao ar livre: o mofo pode produzir micotoxinas tremorgênicas, que causam tremores e convulsões em cães. Nozes comuns (English walnuts) não são necessariamente tóxicas, segundo o AKC, mas são ricas em gordura e trazem risco de engasgo e obstrução, então continuam não sendo petisco."
 }

@@ -1,12 +1,13 @@
 {
   "name": "Batatas",
   "note": {
-    "dog": "Batata cozida e sem tempero não faz mal. Batatas cruas ou verdes contêm solanina.",
-    "cat": "Batata cozida e sem tempero é segura, mas inútil para um carnívoro; crua e verde são tóxicas."
+    "dog": "Batata cozida e sem tempero não faz mal. Batatas verdes e brotos contêm solanina, e batata crua é difícil de digerir.",
+    "cat": "Batata cozida e sem tempero é segura, mas inútil para um carnívoro; evite batata verde, brotada ou crua."
   },
   "symptoms": [
-    "Crua ou verde: vômito, fraqueza, confusão",
+    "Batata verde ou brotos: vômito, diarreia, letargia, fraqueza",
+    "Pedaços crus: risco de engasgo",
     "Frita: mal-estar no estômago pela gordura e pelo sal"
   ],
-  "detail": "Batata cozida e sem tempero (cozida ou assada, sem manteiga, sal ou coberturas) é segura para cães e gatos em quantidades moderadas. Batatas cruas, cascas e qualquer batata com tom esverdeado contêm solanina, a mesma toxina dos tomates verdes. Batata frita e chips são reprovadas pela gordura e pelo sal, não pela toxicidade, mas continuam reprovadas."
+  "detail": "Batata cozida e sem tempero (cozida ou assada, sem manteiga, sal ou coberturas) é segura para cães e gatos em quantidades moderadas. A solanina é a preocupação nas batatas verdes, nos brotos e na própria planta da batata, e por isso o Pet Poison Helpline considera a batata levemente venenosa. Batata crua é principalmente difícil de digerir e traz risco de engasgo. Batata frita e chips são reprovadas pela gordura e pelo sal, não pela toxicidade, mas continuam reprovadas."
 }

@@ -5,6 +5,6 @@
     "dog": "Toxinas cardíacas e desconforto gastrointestinal. Planta comum de presente.",
     "cat": "O mesmo risco cardíaco vale para gatos."
   },
-  "symptoms": ["Vômito", "Diarreia", "Salivação excessiva", "Arritmia em quantidades maiores"],
-  "detail": "O kalanchoe é uma suculenta florida e alegre que contém bufadienolídeos, a mesma classe de toxina cardíaca da espirradeira, só que menos concentrada. Pequenas mordidas costumam causar desconforto gastrointestinal; quantidades maiores podem afetar o coração. Não vale a pena deixar ao alcance."
+  "symptoms": ["Vômito", "Diarreia", "Salivação excessiva", "Arritmia (rara)"],
+  "detail": "O kalanchoe é uma suculenta florida e alegre que contém bufadienolídeos, toxinas que afetam o coração. Na maioria dos casos, o problema é desconforto gastrointestinal; problemas no ritmo do coração são raros, mas podem acontecer. Não vale a pena deixar ao alcance."
 }

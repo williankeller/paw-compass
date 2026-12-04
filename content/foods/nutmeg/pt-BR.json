@@ -1,15 +1,16 @@
 {
   "name": "Noz-moscada",
   "note": {
-    "dog": "Tóxica em grande quantidade: a miristicina causa desorientação, coração acelerado e convulsões.",
-    "cat": "Tóxica pelo mesmo motivo. Mantenha doces e bolos com especiarias longe."
+    "dog": "A quantidade usada em receitas dificilmente faz mal. Comer uma quantidade muito grande, como direto do pote de especiaria, pode causar sinais graves.",
+    "cat": "Igual aos cães: doces com especiarias dificilmente são um problema, mas mantenha o pote de especiaria fora do alcance."
   },
   "symptoms": [
+    "Mal-estar no estômago em pequenas quantidades",
     "Desorientação",
     "Coração acelerado",
     "Pressão alta",
     "Boca seca",
-    "Convulsões em doses altas"
+    "Convulsões (quantidades muito grandes)"
   ],
-  "detail": "A noz-moscada contém miristicina, um composto que, em mais do que uma pitada, pode causar desorientação parecida com alucinação, aumento dos batimentos cardíacos e convulsões em cães e gatos. Um pet lambendo uma fatia de bolo com especiarias geralmente fica bem; um cão comendo do pote de especiaria ou um bolo inteiro com especiarias exige ligação para um centro de intoxicação. Isso acontece muito na época de gemada (eggnog) e torta de abóbora."
+  "detail": "A noz-moscada contém miristicina. Sinais graves como desorientação, coração acelerado, pressão alta e convulsões exigem uma quantidade muito grande, como um cão comendo direto do pote de especiaria. A quantidade usada em receitas dificilmente causa intoxicação, mas pequenas quantidades podem causar mal-estar no estômago. Se o seu pet comeu muita noz-moscada, ligue para o veterinário ou para um centro de intoxicação. Isso acontece muito na época de gemada (eggnog) e torta de abóbora."
 }

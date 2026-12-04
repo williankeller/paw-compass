@@ -1,9 +1,9 @@
 {
   "name": "Glicínia",
   "note": {
-    "dog": "As sementes e vagens podem causar vômito intenso; poucas sementes já fazem diferença.",
-    "cat": "Arriscada, embora gatos raramente mastiguem as vagens."
+    "dog": "As sementes e vagens podem causar vômito intenso.",
+    "cat": "Também é tóxica para gatos: vômito intenso (às vezes com sangue), diarreia, desidratação, fraqueza e colapso."
   },
   "symptoms": ["Vômito intenso", "Diarreia", "Desidratação", "Apatia"],
-  "detail": "As vagens da glicínia parecem vagens de ervilha e caem onde os cães fuçam; as sementes contêm lectinas que causam vômito intenso e persistente. Duas sementes bastam para deixar um cão gravemente doente. Recolha as vagens caídas na época."
+  "detail": "As vagens da glicínia parecem vagens de ervilha e caem onde os cães fuçam; as sementes contêm lectinas que causam vômito intenso e persistente. Os gatos também correm risco, com os mesmos sinais. Recolha as vagens caídas na época."
 }

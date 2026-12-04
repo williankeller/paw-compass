@@ -1,9 +1,13 @@
 {
   "name": "Canela",
   "note": {
-    "dog": "Uma pitada é inofensiva; canela em pó em grande quantidade irrita a boca e os pulmões.",
-    "cat": "Evite: os gatos são mais sensíveis aos compostos da canela e aos óleos essenciais."
+    "dog": "Canela em pó nas quantidades usadas na comida não é considerada tóxica. O pó inalado e o óleo de canela são os riscos de verdade.",
+    "cat": "Só nas quantidades usadas na comida. Os gatos são mais sensíveis a óleos essenciais, incluindo o óleo de canela, então mantenha o óleo longe."
   },
-  "symptoms": ["Tosse ou engasgo com o pó", "Irritação na boca", "Vômito em grande quantidade"],
-  "detail": "A canela não é gravemente tóxica, o que surpreende muitos tutores, mas também não é petisco: o pó inalado irrita as vias respiratórias, uma colherada irrita a boca e o intestino, e o óleo essencial de canela é muito mais concentrado e deve ficar longe das duas espécies. No caso do rolinho de canela (cinnamon roll), o problema geralmente são as passas e a massa, não a especiaria."
+  "symptoms": [
+    "Tosse ou dificuldade para respirar ao inalar o pó",
+    "Irritação na boca",
+    "Vômito em grande quantidade"
+  ],
+  "detail": "A ASPCA lista a canela como não tóxica, e a canela em pó nas quantidades usadas na comida não é considerada tóxica. Mesmo assim, não é petisco. Os principais riscos são inalar o pó, que pode causar tosse e dificuldade para respirar, e o óleo de canela concentrado, que deve ficar longe das duas espécies. No caso do rolinho de canela (cinnamon roll), o problema geralmente são as passas e a massa, não a especiaria."
 }

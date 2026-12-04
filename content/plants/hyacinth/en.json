@@ -1,9 +1,16 @@
 {
   "name": "Hyacinth",
   "note": {
-    "dog": "Mild from leaves and flowers; concerning if the bulb is eaten.",
-    "cat": "Same bulb warning for cats."
+    "dog": "Can cause intense vomiting and diarrhea; the bulb is the most toxic part.",
+    "cat": "The same signs and bulb warning apply to cats."
   },
-  "symptoms": ["Drooling", "Vomiting", "Diarrhea", "Irritated mouth"],
-  "detail": "Like tulips and daffodils, hyacinths keep their strongest irritants in the bulb. Casual leaf-chewing is usually a mild event; bulb ingestion deserves a call to the vet. The fragrant flowers tempt curious noses, so placement matters."
+  "symptoms": [
+    "Intense vomiting",
+    "Diarrhea, occasionally with blood",
+    "Drooling",
+    "Irritated mouth",
+    "Depression",
+    "Tremors"
+  ],
+  "detail": "Hyacinths can cause intense vomiting and diarrhea, occasionally with blood, along with depression and tremors. The toxin is most concentrated in the bulb, so a pet that digs up or chews a bulb deserves a call to the vet. The fragrant flowers tempt curious noses, so placement matters."
 }

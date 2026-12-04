@@ -1,9 +1,13 @@
 {
   "name": "Cinnamon",
   "note": {
-    "dog": "A dusting is harmless; powdered cinnamon in quantity irritates the mouth and lungs.",
-    "cat": "Avoid: cats are more sensitive to cinnamon compounds and essential oils."
+    "dog": "Ground cinnamon in food amounts is not considered toxic. Inhaled powder and cinnamon oil are the real risks.",
+    "cat": "Keep it to food amounts. Cats are more sensitive to essential oils, including cinnamon oil, so keep the oil away."
   },
-  "symptoms": ["Coughing or choking on powder", "Mouth irritation", "Vomiting in quantity"],
-  "detail": "Cinnamon is not seriously toxic, which surprises many owners, but it is not a treat either: inhaled powder irritates airways, a spoonful irritates the mouth and gut, and cinnamon essential oil is much more concentrated and worth keeping away from both species. The cinnamon roll problem is usually the raisins and the dough, not the spice."
+  "symptoms": [
+    "Coughing or trouble breathing from inhaled powder",
+    "Mouth irritation",
+    "Vomiting in quantity"
+  ],
+  "detail": "The ASPCA lists cinnamon as non-toxic, and ground cinnamon in the amounts used in food is not considered toxic. It is still not a treat. The main risks are inhaling the powder, which can cause coughing and trouble breathing, and concentrated cinnamon oil, which is worth keeping away from both species. The cinnamon roll problem is usually the raisins and the dough, not the spice."
 }

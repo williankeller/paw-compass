@@ -1,9 +1,9 @@
 {
   "name": "Mushrooms",
   "note": {
-    "dog": "Plain store-bought mushrooms are safe. Wild yard mushrooms can be lethal: treat as an emergency.",
-    "cat": "Store-bought are safe cooked plain; wild mushrooms are a poison-control call."
+    "dog": "Plain, cooked store mushrooms are generally considered safe. Treat any mushroom picked outdoors as toxic: it is an emergency.",
+    "cat": "If you share a store mushroom, keep it small and plain. Wild mushrooms are a poison-control call."
   },
   "symptoms": ["Wild varieties: vomiting, drooling, stumbling, jaundice, seizures"],
-  "detail": "Washed white button, cremini and portobello mushrooms from the store are safe for dogs and cats when cooked plain. The danger is the yard and the trail: some wild mushrooms (notably Amanita species) cause liver failure, and identifying them from a chewed fragment is unreliable. If your pet ate an unknown wild mushroom, call a poison hotline immediately and bring a sample."
+  "detail": "Plain, cooked mushrooms from the grocery store (such as white button, cremini and portobello) are generally considered safe for dogs. For cats, keep it small and plain. The danger is the yard and the trail: some wild mushrooms (notably Amanita species) cause liver failure, and identifying them from a chewed fragment is unreliable, so treat any mushroom picked outdoors as toxic until an expert identifies it. If your pet ate an unknown wild mushroom, call a poison hotline immediately and bring a sample."
 }

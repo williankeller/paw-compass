@@ -5,6 +5,6 @@
     "dog": "Cardiac toxins plus GI upset. A common gift plant.",
     "cat": "The same cardiac risk applies to cats."
   },
-  "symptoms": ["Vomiting", "Diarrhea", "Drooling", "Abnormal heart rhythm in larger amounts"],
-  "detail": "Kalanchoe is a cheerful flowering succulent that contains bufadienolides, the same class of heart toxin as in oleander, just less concentrated. Small nibbles usually mean GI upset; larger amounts can affect the heart. Not worth keeping within reach."
+  "symptoms": ["Vomiting", "Diarrhea", "Drooling", "Abnormal heart rhythm (rare)"],
+  "detail": "Kalanchoe is a cheerful flowering succulent that contains bufadienolides, which are heart toxins. Most cases are stomach upset; heart rhythm problems are rare, but they can happen. Not worth keeping within reach."
 }

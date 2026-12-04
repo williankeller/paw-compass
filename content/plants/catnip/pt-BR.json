@@ -2,9 +2,9 @@
   "name": "Erva-dos-gatos (catnip)",
   "aka": "gateira, nepeta, catnip",
   "note": {
-    "dog": "Inofensiva para cães, no máximo um pouco calmante.",
-    "cat": "O famoso \"barato\" é seguro; um banquete grande pode soltar o intestino."
+    "dog": "A ASPCA lista a erva-dos-gatos como tóxica para gatos, mas não como tóxica para cães.",
+    "cat": "O famoso \"barato\" é inofensivo, mas comer muito pode causar vômito e diarreia."
   },
-  "symptoms": ["Grandes quantidades: vômito ou diarreia leves"],
-  "detail": "A euforia da erva-dos-gatos, com o gato rolando e se esfregando, é uma reação segura e passageira que cerca de dois terços dos gatos herdam. Comer uma grande quantidade pode causar um leve desconforto no estômago, algo que os gatos quase nunca fazem por conta própria. Pode plantar sem medo."
+  "symptoms": ["Grandes quantidades: vômito ou diarreia"],
+  "detail": "A reação à erva-dos-gatos, com o gato rolando e se esfregando, é inofensiva e passageira: alguns gatos ficam agitados, outros ficam sonolentos. Comer muito da planta já é outra história, porque pode causar vômito e diarreia, e é por isso que a ASPCA lista a erva-dos-gatos como tóxica para gatos. Ofereça em pequenas quantidades e deixe a planta onde o gato não consiga comer muito."
 }

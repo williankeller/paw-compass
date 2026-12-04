@@ -2,8 +2,8 @@
   "name": "Carrots",
   "note": {
     "dog": "One of the best low-calorie dog treats, raw or cooked.",
-    "cat": "Safe cooked and soft; raw carrot is a choking risk for cats."
+    "cat": "Safe as small cooked pieces."
   },
-  "symptoms": ["Large raw chunks: choking risk for small pets"],
-  "detail": "Carrots are low-calorie, crunchy and genuinely good for dogs; many trainers use them as treats for weight-watching pets. For cats and small dogs, cook or grate them: a hard raw chunk swallowed whole can choke. Frozen whole carrots also make a soothing chew for teething puppies."
+  "symptoms": ["Large raw chunks: choking risk for small dogs"],
+  "detail": "Carrots are low-calorie, crunchy and genuinely good for dogs; many trainers use them as treats for weight-watching pets. For cats, offer small cooked pieces. For small dogs, cook or grate them: a hard raw chunk swallowed whole can choke. Frozen whole carrots also make a soothing chew for teething puppies."
 }

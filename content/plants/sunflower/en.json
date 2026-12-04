@@ -1,9 +1,9 @@
 {
   "name": "Sunflower",
   "note": {
-    "dog": "Non-toxic, seeds and all (unsalted, shelled).",
+    "dog": "Non-toxic to dogs.",
     "cat": "Non-toxic to cats."
   },
   "symptoms": ["Whole seed shells: mild GI irritation"],
-  "detail": "Sunflowers are cheerfully non-toxic for dogs and cats, from petals to leaves. Plain shelled seeds are even a reasonable treat in moderation; salted snack seeds and sharp shells are the only caveats. A pet-safe way to fill a sunny border."
+  "detail": "Sunflowers are cheerfully non-toxic for dogs and cats, from petals to leaves. A pet-safe way to fill a sunny border."
 }
