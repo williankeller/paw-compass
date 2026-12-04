@@ -2,5 +2,24 @@
   "verdict": {
     "dog": "caution",
     "cat": "caution"
-  }
+  },
+  "sources": [
+    {
+      "name": "ASPCA Animal Poison Control: cinnamon",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cinnamon"
+    },
+    {
+      "name": "ASPCA: when pumpkin spice is not so nice",
+      "url": "https://www.aspca.org/news/when-pumpkin-spice-not-so-nice"
+    },
+    {
+      "name": "Pet Poison Helpline: essential oils and cats",
+      "url": "https://www.petpoisonhelpline.com/uncategorized/essential-oils-cats/"
+    },
+    {
+      "name": "AKC: can dogs eat cinnamon?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-cinnamon/"
+    }
+  ],
+  "reviewed": "2026-12-03"
 }

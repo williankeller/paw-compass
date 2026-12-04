@@ -2,5 +2,20 @@
   "verdict": {
     "dog": "danger",
     "cat": "danger"
-  }
+  },
+  "sources": [
+    {
+      "name": "ASPCA Animal Poison Control: marijuana",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/marijuana"
+    },
+    {
+      "name": "Pet Poison Helpline: marijuana",
+      "url": "https://www.petpoisonhelpline.com/poison/marijuana/"
+    },
+    {
+      "name": "Merck Veterinary Manual: THC toxicosis in dogs and cats",
+      "url": "https://www.merckvetmanual.com/toxicology/toxicoses-from-human-recreational-drugs/toxicosis-in-dogs-and-cats-from-tetrahydrocannabinol-thc"
+    }
+  ],
+  "reviewed": "2026-12-03"
 }

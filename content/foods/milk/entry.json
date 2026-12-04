@@ -2,5 +2,20 @@
   "verdict": {
     "dog": "caution",
     "cat": "caution"
-  }
+  },
+  "sources": [
+    {
+      "name": "ASPCA Animal Poison Control: people foods to avoid",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets"
+    },
+    {
+      "name": "Cornell Feline Health Center: feeding your cat",
+      "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feeding-your-cat"
+    },
+    {
+      "name": "AKC: can dogs drink milk?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-drink-milk/"
+    }
+  ],
+  "reviewed": "2026-12-03"
 }

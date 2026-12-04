@@ -2,5 +2,16 @@
   "verdict": {
     "dog": "safe",
     "cat": "safe"
-  }
+  },
+  "sources": [
+    {
+      "name": "ASPCA Animal Poison Control: parlor palm",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/parlor-palm"
+    },
+    {
+      "name": "ASPCA Animal Poison Control: areca palm",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/areca-palm"
+    }
+  ],
+  "reviewed": "2026-12-03"
 }

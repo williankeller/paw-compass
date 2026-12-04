@@ -2,5 +2,16 @@
   "verdict": {
     "dog": "danger",
     "cat": "danger"
-  }
+  },
+  "sources": [
+    {
+      "name": "Pet Poison Helpline: caffeine",
+      "url": "https://www.petpoisonhelpline.com/poison/caffeine/"
+    },
+    {
+      "name": "ASPCA Animal Poison Control: people foods to avoid",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets"
+    }
+  ],
+  "reviewed": "2026-12-03"
 }

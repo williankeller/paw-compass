@@ -2,5 +2,12 @@
   "verdict": {
     "dog": "safe",
     "cat": "safe"
-  }
+  },
+  "sources": [
+    {
+      "name": "ASPCA Animal Poison Control: bottle palm (ponytail palm)",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bottle-palm"
+    }
+  ],
+  "reviewed": "2026-12-03"
 }

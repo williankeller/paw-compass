@@ -2,5 +2,12 @@
   "verdict": {
     "dog": "caution",
     "cat": "caution"
-  }
+  },
+  "sources": [
+    {
+      "name": "ASPCA: these houseplants can cause trouble for your pets",
+      "url": "https://www.aspca.org/news/these-houseplants-can-cause-trouble-your-pets"
+    }
+  ],
+  "reviewed": "2026-12-03"
 }

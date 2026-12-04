@@ -2,5 +2,16 @@
   "verdict": {
     "dog": "caution",
     "cat": "caution"
-  }
+  },
+  "sources": [
+    {
+      "name": "ASPCA Animal Poison Control: heartleaf philodendron",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/heartleaf-philodendron"
+    },
+    {
+      "name": "Pet Poison Helpline: philodendron",
+      "url": "https://www.petpoisonhelpline.com/poison/philodendron/"
+    }
+  ],
+  "reviewed": "2026-12-03"
 }

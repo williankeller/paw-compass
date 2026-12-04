@@ -2,5 +2,20 @@
   "verdict": {
     "dog": "caution",
     "cat": "caution"
-  }
+  },
+  "sources": [
+    {
+      "name": "Pet Poison Helpline: green potato",
+      "url": "https://www.petpoisonhelpline.com/poison/potato-green/"
+    },
+    {
+      "name": "Pet Poison Helpline: nightshade",
+      "url": "https://www.petpoisonhelpline.com/poison/nightshade/"
+    },
+    {
+      "name": "AKC: can dogs eat potatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-potatoes/"
+    }
+  ],
+  "reviewed": "2026-12-03"
 }

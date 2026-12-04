@@ -2,5 +2,16 @@
   "verdict": {
     "dog": "danger",
     "cat": "danger"
-  }
+  },
+  "sources": [
+    {
+      "name": "ASPCA Animal Poison Control: foxglove",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/foxglove"
+    },
+    {
+      "name": "Pet Poison Helpline: foxglove",
+      "url": "https://www.petpoisonhelpline.com/poison/foxglove/"
+    }
+  ],
+  "reviewed": "2026-12-03"
 }

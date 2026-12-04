@@ -2,5 +2,20 @@
   "verdict": {
     "dog": "caution",
     "cat": "caution"
-  }
+  },
+  "sources": [
+    {
+      "name": "Merck Veterinary Manual: bread dough toxicosis in animals",
+      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/bread-dough-toxicosis-in-animals"
+    },
+    {
+      "name": "Pet Poison Helpline: bread dough",
+      "url": "https://www.petpoisonhelpline.com/poison/bread-dough/"
+    },
+    {
+      "name": "ASPCA Animal Poison Control: people foods to avoid",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets"
+    }
+  ],
+  "reviewed": "2026-12-03"
 }

@@ -2,5 +2,20 @@
   "verdict": {
     "dog": "caution",
     "cat": "caution"
-  }
+  },
+  "sources": [
+    {
+      "name": "ASPCA Animal Poison Control: tomato plant",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/tomato-plant"
+    },
+    {
+      "name": "Pet Poison Helpline: are tomatoes bad for dogs?",
+      "url": "https://www.petpoisonhelpline.com/uncategorized/are-tomatoes-poisonous-to-dogs/"
+    },
+    {
+      "name": "AKC: can dogs eat tomatoes?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-tomatoes/"
+    }
+  ],
+  "reviewed": "2026-12-03"
 }

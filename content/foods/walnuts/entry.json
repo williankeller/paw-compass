@@ -2,5 +2,20 @@
   "verdict": {
     "dog": "danger",
     "cat": "caution"
-  }
+  },
+  "sources": [
+    {
+      "name": "ASPCA Animal Poison Control: black walnut",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/black-walnut"
+    },
+    {
+      "name": "ASPCA Animal Poison Control: people foods to avoid",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets"
+    },
+    {
+      "name": "AKC: can dogs eat walnuts?",
+      "url": "https://www.akc.org/expert-advice/advice/can-dogs-eat-walnuts/"
+    }
+  ],
+  "reviewed": "2026-12-03"
 }

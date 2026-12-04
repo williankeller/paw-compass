@@ -2,5 +2,20 @@
   "verdict": {
     "dog": "danger",
     "cat": "danger"
-  }
+  },
+  "sources": [
+    {
+      "name": "ASPCA Animal Poison Control: sago palm",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sago-palm"
+    },
+    {
+      "name": "Pet Poison Helpline: sago palm",
+      "url": "https://www.petpoisonhelpline.com/poison/sago-palm/"
+    },
+    {
+      "name": "Merck Veterinary Manual: houseplants and ornamentals toxic to animals",
+      "url": "https://www.merckvetmanual.com/toxicology/poisonous-plants/houseplants-and-ornamentals-toxic-to-animals"
+    }
+  ],
+  "reviewed": "2026-12-03"
 }

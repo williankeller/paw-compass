@@ -2,5 +2,20 @@
   "verdict": {
     "dog": "caution",
     "cat": "caution"
-  }
+  },
+  "sources": [
+    {
+      "name": "ASPCA Animal Poison Control: orange",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/orange"
+    },
+    {
+      "name": "ASPCA Animal Poison Control: people foods to avoid",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets"
+    },
+    {
+      "name": "AKC: can dogs eat oranges?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-oranges/"
+    }
+  ],
+  "reviewed": "2026-12-03"
 }

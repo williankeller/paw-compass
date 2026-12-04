@@ -2,5 +2,20 @@
   "verdict": {
     "dog": "safe",
     "cat": "safe"
-  }
+  },
+  "sources": [
+    {
+      "name": "Pet Poison Helpline: foods safe to feed pets",
+      "url": "https://www.petpoisonhelpline.com/pet-safety-tips/what-are-some-foods-safe-to-feed-pets/"
+    },
+    {
+      "name": "ASPCA: foods you can safely share with your pet",
+      "url": "https://www.aspca.org/news/sharing-caring-foods-you-can-safely-share-your-pet"
+    },
+    {
+      "name": "AKC: can dogs eat blueberries?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-blueberries/"
+    }
+  ],
+  "reviewed": "2026-12-03"
 }

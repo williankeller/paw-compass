@@ -2,5 +2,16 @@
   "verdict": {
     "dog": "caution",
     "cat": "caution"
-  }
+  },
+  "sources": [
+    {
+      "name": "AKC: can dogs eat cashews?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-cashews/"
+    },
+    {
+      "name": "ASPCA Animal Poison Control: people foods to avoid",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets"
+    }
+  ],
+  "reviewed": "2026-12-03"
 }

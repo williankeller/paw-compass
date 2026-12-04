@@ -2,5 +2,12 @@
   "verdict": {
     "dog": "safe",
     "cat": "safe"
-  }
+  },
+  "sources": [
+    {
+      "name": "ASPCA Animal Poison Control: African violet",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/african-violet"
+    }
+  ],
+  "reviewed": "2026-12-03"
 }

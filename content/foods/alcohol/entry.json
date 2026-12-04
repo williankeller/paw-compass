@@ -2,5 +2,20 @@
   "verdict": {
     "dog": "danger",
     "cat": "danger"
-  }
+  },
+  "sources": [
+    {
+      "name": "Merck Veterinary Manual: toxicoses from alcohols in animals",
+      "url": "https://www.merckvetmanual.com/toxicology/toxicoses-from-household-hazards/toxicoses-from-alcohols-in-animals"
+    },
+    {
+      "name": "Pet Poison Helpline: alcohol",
+      "url": "https://www.petpoisonhelpline.com/poison/alcohol/"
+    },
+    {
+      "name": "ASPCA Animal Poison Control: people foods to avoid",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets"
+    }
+  ],
+  "reviewed": "2026-12-03"
 }

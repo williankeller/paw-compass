@@ -2,5 +2,20 @@
   "verdict": {
     "dog": "caution",
     "cat": "caution"
-  }
+  },
+  "sources": [
+    {
+      "name": "ASPCA Animal Poison Control: American mistletoe",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/mistletoe-american"
+    },
+    {
+      "name": "Pet Poison Helpline: mistletoe",
+      "url": "https://www.petpoisonhelpline.com/poison/mistletoe/"
+    },
+    {
+      "name": "Merck Veterinary Manual: houseplants and ornamentals toxic to animals",
+      "url": "https://www.merckvetmanual.com/toxicology/poisonous-plants/houseplants-and-ornamentals-toxic-to-animals"
+    }
+  ],
+  "reviewed": "2026-12-03"
 }

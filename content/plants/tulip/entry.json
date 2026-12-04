@@ -2,5 +2,16 @@
   "verdict": {
     "dog": "caution",
     "cat": "caution"
-  }
+  },
+  "sources": [
+    {
+      "name": "ASPCA Animal Poison Control: tulip",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/tulip"
+    },
+    {
+      "name": "Pet Poison Helpline: tulips and hyacinths",
+      "url": "https://www.petpoisonhelpline.com/poison/tulip/"
+    }
+  ],
+  "reviewed": "2026-12-03"
 }

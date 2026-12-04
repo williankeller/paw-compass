@@ -2,5 +2,16 @@
   "verdict": {
     "dog": "safe",
     "cat": "safe"
-  }
+  },
+  "sources": [
+    {
+      "name": "AKC: can dogs eat eggs?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-eggs/"
+    },
+    {
+      "name": "ASPCA Animal Poison Control: people foods to avoid",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets"
+    }
+  ],
+  "reviewed": "2026-12-03"
 }

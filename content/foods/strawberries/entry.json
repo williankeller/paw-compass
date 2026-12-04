@@ -2,5 +2,20 @@
   "verdict": {
     "dog": "safe",
     "cat": "safe"
-  }
+  },
+  "sources": [
+    {
+      "name": "ASPCA Animal Poison Control: strawberry",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/strawberry"
+    },
+    {
+      "name": "ASPCA: foods you can safely share with your pet",
+      "url": "https://www.aspca.org/news/sharing-caring-foods-you-can-safely-share-your-pet"
+    },
+    {
+      "name": "AKC: can dogs eat strawberries?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-strawberries/"
+    }
+  ],
+  "reviewed": "2026-12-03"
 }

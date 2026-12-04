@@ -2,5 +2,20 @@
   "verdict": {
     "dog": "danger",
     "cat": "caution"
-  }
+  },
+  "sources": [
+    {
+      "name": "Merck Veterinary Manual: macadamia nut toxicosis in dogs",
+      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/macadamia-nut-toxicosis-in-dogs"
+    },
+    {
+      "name": "Pet Poison Helpline: macadamia nuts",
+      "url": "https://www.petpoisonhelpline.com/poison/macadamia-nuts/"
+    },
+    {
+      "name": "ASPCA Animal Poison Control: people foods to avoid",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets"
+    }
+  ],
+  "reviewed": "2026-12-03"
 }

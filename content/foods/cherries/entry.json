@@ -2,5 +2,16 @@
   "verdict": {
     "dog": "caution",
     "cat": "caution"
-  }
+  },
+  "sources": [
+    {
+      "name": "ASPCA Animal Poison Control: cherry",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/cherry"
+    },
+    {
+      "name": "Pet Poison Helpline: cherry",
+      "url": "https://www.petpoisonhelpline.com/poison/cherry/"
+    }
+  ],
+  "reviewed": "2026-12-03"
 }

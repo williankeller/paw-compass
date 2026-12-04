@@ -2,5 +2,16 @@
   "verdict": {
     "dog": "danger",
     "cat": "danger"
-  }
+  },
+  "sources": [
+    {
+      "name": "Pet Poison Helpline: nutmeg and cinnamon toxicity",
+      "url": "https://www.petpoisonhelpline.com/poisons/nutmeg/"
+    },
+    {
+      "name": "AKC: can my dog eat nutmeg?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-my-dog-eat-nutmeg/"
+    }
+  ],
+  "reviewed": "2026-12-03"
 }

@@ -2,5 +2,16 @@
   "verdict": {
     "dog": "danger",
     "cat": "danger"
-  }
+  },
+  "sources": [
+    {
+      "name": "ASPCA Animal Poison Control: azalea",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/azalea"
+    },
+    {
+      "name": "Pet Poison Helpline: azalea",
+      "url": "https://www.petpoisonhelpline.com/poison/azalea/"
+    }
+  ],
+  "reviewed": "2026-12-03"
 }

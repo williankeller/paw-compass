@@ -2,5 +2,16 @@
   "verdict": {
     "dog": "danger",
     "cat": "danger"
-  }
+  },
+  "sources": [
+    {
+      "name": "ASPCA Animal Poison Control: cyclamen",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/cyclamen"
+    },
+    {
+      "name": "Pet Poison Helpline: cyclamen",
+      "url": "https://www.petpoisonhelpline.com/poison/cyclamen/"
+    }
+  ],
+  "reviewed": "2026-12-03"
 }

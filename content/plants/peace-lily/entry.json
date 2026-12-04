@@ -2,5 +2,16 @@
   "verdict": {
     "dog": "caution",
     "cat": "caution"
-  }
+  },
+  "sources": [
+    {
+      "name": "ASPCA Animal Poison Control: peace lily",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/peace-lily"
+    },
+    {
+      "name": "ASPCA: which lilies are toxic to pets?",
+      "url": "https://www.aspca.org/news/which-lilies-are-toxic-pets"
+    }
+  ],
+  "reviewed": "2026-12-03"
 }

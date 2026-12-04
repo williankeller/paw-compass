@@ -2,5 +2,20 @@
   "verdict": {
     "dog": "caution",
     "cat": "caution"
-  }
+  },
+  "sources": [
+    {
+      "name": "ASPCA Animal Poison Control: people foods to avoid",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets"
+    },
+    {
+      "name": "ASPCA: internet myths and rumors, pet toxin edition (almonds)",
+      "url": "https://www.aspca.org/news/internet-myths-and-rumors-pet-toxin-edition"
+    },
+    {
+      "name": "AKC: can dogs eat almonds?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-almonds/"
+    }
+  ],
+  "reviewed": "2026-12-03"
 }

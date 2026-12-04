@@ -2,5 +2,16 @@
   "verdict": {
     "dog": "caution",
     "cat": "caution"
-  }
+  },
+  "sources": [
+    {
+      "name": "ASPCA Animal Poison Control: aloe",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/aloe"
+    },
+    {
+      "name": "Pet Poison Helpline: aloe vera",
+      "url": "https://www.petpoisonhelpline.com/poison/aloe/"
+    }
+  ],
+  "reviewed": "2026-12-03"
 }

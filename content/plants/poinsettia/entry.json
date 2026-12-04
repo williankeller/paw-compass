@@ -2,5 +2,20 @@
   "verdict": {
     "dog": "caution",
     "cat": "caution"
-  }
+  },
+  "sources": [
+    {
+      "name": "ASPCA Animal Poison Control: poinsettia",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/poinsettia"
+    },
+    {
+      "name": "Pet Poison Helpline: poinsettia",
+      "url": "https://www.petpoisonhelpline.com/poison/poinsettia/"
+    },
+    {
+      "name": "Merck Veterinary Manual: houseplants and ornamentals toxic to animals",
+      "url": "https://www.merckvetmanual.com/toxicology/poisonous-plants/houseplants-and-ornamentals-toxic-to-animals"
+    }
+  ],
+  "reviewed": "2026-12-03"
 }

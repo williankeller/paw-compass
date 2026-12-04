@@ -2,5 +2,16 @@
   "verdict": {
     "dog": "danger",
     "cat": "danger"
-  }
+  },
+  "sources": [
+    {
+      "name": "ASPCA Animal Poison Control: autumn crocus",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/autumn-crocus"
+    },
+    {
+      "name": "Pet Poison Helpline: autumn crocus",
+      "url": "https://www.petpoisonhelpline.com/poison/autumn-crocus/"
+    }
+  ],
+  "reviewed": "2026-12-03"
 }

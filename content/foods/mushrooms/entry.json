@@ -2,5 +2,20 @@
   "verdict": {
     "dog": "caution",
     "cat": "caution"
-  }
+  },
+  "sources": [
+    {
+      "name": "Merck Veterinary Manual: overview of mushrooms toxic to animals",
+      "url": "https://www.merckvetmanual.com/toxicology/poisonous-mushrooms/overview-of-mushrooms-toxic-to-animals"
+    },
+    {
+      "name": "Pet Poison Helpline: mushrooms",
+      "url": "https://www.petpoisonhelpline.com/poison/mushrooms/"
+    },
+    {
+      "name": "AKC: can dogs eat mushrooms?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-mushrooms/"
+    }
+  ],
+  "reviewed": "2026-12-03"
 }

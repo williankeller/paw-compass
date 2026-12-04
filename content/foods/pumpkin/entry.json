@@ -2,5 +2,20 @@
   "verdict": {
     "dog": "safe",
     "cat": "safe"
-  }
+  },
+  "sources": [
+    {
+      "name": "ASPCA: foods you can safely share with your pet",
+      "url": "https://www.aspca.org/news/sharing-caring-foods-you-can-safely-share-your-pet"
+    },
+    {
+      "name": "ASPCA: toxic seasonal plants (pumpkins non-toxic to dogs and cats)",
+      "url": "https://www.aspca.org/news/5-toxic-seasonal-plants-you-dont-want-your-pet-fall"
+    },
+    {
+      "name": "AKC: best foods to soothe your dog's upset stomach",
+      "url": "https://www.akc.org/expert-advice/nutrition/food-for-dogs-stomach-upset/"
+    }
+  ],
+  "reviewed": "2026-12-03"
 }

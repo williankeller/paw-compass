@@ -2,5 +2,20 @@
   "verdict": {
     "dog": "danger",
     "cat": "danger"
-  }
+  },
+  "sources": [
+    {
+      "name": "ASPCA Animal Poison Control: oleander",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/oleander"
+    },
+    {
+      "name": "Pet Poison Helpline: oleander",
+      "url": "https://www.petpoisonhelpline.com/poison/oleander/"
+    },
+    {
+      "name": "Merck Veterinary Manual: houseplants and ornamentals toxic to animals",
+      "url": "https://www.merckvetmanual.com/toxicology/poisonous-plants/houseplants-and-ornamentals-toxic-to-animals"
+    }
+  ],
+  "reviewed": "2026-12-03"
 }

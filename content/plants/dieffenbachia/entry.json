@@ -2,5 +2,16 @@
   "verdict": {
     "dog": "caution",
     "cat": "caution"
-  }
+  },
+  "sources": [
+    {
+      "name": "ASPCA Animal Poison Control: dieffenbachia",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/dieffenbachia"
+    },
+    {
+      "name": "Pet Poison Helpline: dieffenbachia",
+      "url": "https://www.petpoisonhelpline.com/poison/dieffenbachia/"
+    }
+  ],
+  "reviewed": "2026-12-03"
 }

@@ -2,5 +2,16 @@
   "verdict": {
     "dog": "danger",
     "cat": "danger"
-  }
+  },
+  "sources": [
+    {
+      "name": "ASPCA Animal Poison Control: amaryllis",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/amaryllis"
+    },
+    {
+      "name": "Pet Poison Helpline: amaryllis",
+      "url": "https://www.petpoisonhelpline.com/poison/amaryllis/"
+    }
+  ],
+  "reviewed": "2026-12-03"
 }

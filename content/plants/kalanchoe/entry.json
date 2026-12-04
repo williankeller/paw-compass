@@ -2,5 +2,16 @@
   "verdict": {
     "dog": "danger",
     "cat": "danger"
-  }
+  },
+  "sources": [
+    {
+      "name": "ASPCA Animal Poison Control: kalanchoe",
+      "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/kalanchoe"
+    },
+    {
+      "name": "Pet Poison Helpline: kalanchoe",
+      "url": "https://www.petpoisonhelpline.com/poison/kalanchoe/"
+    }
+  ],
+  "reviewed": "2026-12-03"
 }

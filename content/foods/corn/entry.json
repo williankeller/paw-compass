@@ -2,5 +2,20 @@
   "verdict": {
     "dog": "caution",
     "cat": "safe"
-  }
+  },
+  "sources": [
+    {
+      "name": "AKC: can dogs eat corn?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-corn/"
+    },
+    {
+      "name": "Cornell Riney Canine Health Center: gastrointestinal foreign body obstruction in dogs",
+      "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/gastrointestinal-foreign-body-obstruction-dogs"
+    },
+    {
+      "name": "ASPCA: healthy, safe snacks to help your pet slim down",
+      "url": "https://www.aspca.org/news/healthy-safe-snacks-help-your-pet-slim-down"
+    }
+  ],
+  "reviewed": "2026-12-03"
 }

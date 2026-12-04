@@ -2,5 +2,16 @@
   "verdict": {
     "dog": "caution",
     "cat": "caution"
-  }
+  },
+  "sources": [
+    {
+      "name": "AKC: can dogs eat honey?",
+      "url": "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-honey/"
+    },
+    {
+      "name": "ASPCA: foods you can safely share with your pet",
+      "url": "https://www.aspca.org/news/sharing-caring-foods-you-can-safely-share-your-pet"
+    }
+  ],
+  "reviewed": "2026-12-03"
 }
