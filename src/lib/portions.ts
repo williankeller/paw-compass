@@ -4,8 +4,8 @@
 // Veterinary Manual's point values. Merck gives 1.4 for obesity-prone dogs;
 // the "inactive" 1.3 sits inside the Pet Nutrition Alliance's 1.2-1.4 range,
 // and the weight-loss factors (1.0 dogs, 0.8 cats) are the Pet Nutrition
-// Alliance's, applied to the pet's ideal weight. The "active" 2.5 is not from
-// these sources and is labeled for working dogs, to check with a vet. A
+// Alliance's, applied to the pet's ideal weight. Working and
+// sporting dogs are left out: the sources give no factor for them. A
 // starting point, not a prescription: body condition and the vet always win.
 
 import type { Source } from "./content/schemas";
@@ -22,7 +22,6 @@ export const DOG_FACTORS: LifeFactor[] = [
   { slug: "intact", factor: 1.8 },
   { slug: "inactive", factor: 1.3 },
   { slug: "loss", factor: 1.0 },
-  { slug: "active", factor: 2.5 },
   { slug: "puppy-young", factor: 3.0 },
   { slug: "puppy", factor: 2.0 },
 ];

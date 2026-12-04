@@ -4,6 +4,8 @@
     "dog": "Não é tóxico para cães.",
     "cat": "Não é tóxico para gatos."
   },
-  "symptoms": ["Sementes com casca: leve irritação gastrointestinal"],
+  "symptoms": [
+    "Comer muita planta de qualquer tipo: possível vômito ou desconforto gastrointestinal"
+  ],
   "detail": "Os girassóis não são tóxicos para cães e gatos, das pétalas às folhas. Um jeito seguro para pets de encher um canteiro ensolarado."
 }

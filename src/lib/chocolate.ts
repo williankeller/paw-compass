@@ -44,7 +44,7 @@ export type RiskLevel = "minimal" | "mild" | "moderate" | "high" | "emergency";
 
 // Labels and advice live in content/ui/<locale>.json under chocolate.risk.
 export const RISK_TONE: Record<RiskLevel, "safe" | "caution" | "danger"> = {
-  minimal: "safe",
+  minimal: "caution",
   mild: "caution",
   moderate: "caution",
   high: "danger",
